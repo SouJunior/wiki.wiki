@@ -14,4 +14,4 @@ Para entrar no projeto como Mentor:
 * **Precisa** ter pelo menos 1 ano de experiência na profissão.
 * **Precisa** ter tempo de no mínimo 30 minutos por dia para interagir no projeto. 
   * Lembrar que todo o tipo de reunião é em comum acordo com time. 
-* **Precisa** gostar orientar e ajudar os Juniors.
+* **Precisa** gostar de orientar e ajudar os Juniors.
