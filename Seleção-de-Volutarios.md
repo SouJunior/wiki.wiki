@@ -7,7 +7,7 @@ Para entrar no projeto como Junior, requisitos:
   * Freelancer
 * **Pode** ter experiência em outras areas(transição de carreira).
 * **Pode** ter experiência em outras areas tech, exemplo: hoje é desenvolvedor e quer migrar para scrum master.
-* Precisa ter experiência na tecnologia, exemplo React, precisa ter pelo menos um curso.
+* **Precisa** ter experiência na tecnologia, exemplo React, precisa ter pelo menos um curso.
 
 ## Mentores
 Para entrar no projeto como Mentor:
