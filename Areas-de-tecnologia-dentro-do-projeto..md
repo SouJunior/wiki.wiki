@@ -6,6 +6,6 @@
 * DevOps
 * Data
 * Desenvolvimento
-  * Front end React
+  * Frontend React
   * Backend NodeJS
-  * 
+  * Mobile React native
