@@ -9,3 +9,6 @@
   * Frontend React
   * Backend NodeJS
   * Mobile React native
+* Social Midia
+* Mentores
+* BI
