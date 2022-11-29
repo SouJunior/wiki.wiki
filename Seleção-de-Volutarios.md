@@ -15,3 +15,8 @@ Para entrar no projeto como Mentor:
 * **Precisa** ter tempo de no mínimo 30 minutos por dia para interagir no projeto. 
   * Lembrar que todo o tipo de reunião é em comum acordo com time. 
 * **Precisa** gostar de orientar e ajudar os Juniors.
+
+## Heads
+
+* **Precisa** ser indicado por algum membro do projeto do SouJunior
+* **Precisa** ser aprovado por CEO Junior.
