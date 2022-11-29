@@ -1,23 +1,35 @@
-A Cultura no mercado de TI.
-A cultura no mercado de TI, mais especifico no desenvolvimento de sistemas, sempre foi acolhedora, pois muito dos profissionais da area acabam levando trabalho para casa, como hobby, lazer ou até mesmo missão de vida, por isso existe comunidade de tudo o que é tecnologia online, com muita gente comprometida em ajudar o próximo em suas duvidas com tecnologia, vemos o caso claro do stackoverflow uma comunidade gigantesca de ajuda mutua.
+## A Cultura no mercado de TI
 
-Eu, Wouerner cresci nessa cultura acreditando que o correto era ajudar as pessoas nessas duvidas, orientar e aconselhar os novos membros na comunidade de TI no melhor caminho.
+A cultura no mercado de TI, mais especifico no desenvolvimento de sistemas, sempre foi acolhedora, pois muito dos profissionais da area acabam levando trabalho para casa, como hobby, lazer ou até mesmo missão de vida, por isso existe comunidade de tudo o que é tecnologia online, com muita gente comprometida em ajudar o próximo em suas duvidas com tecnologia, vemos o caso claro do stackoverflow uma comunidade gigantesca de ajuda mutua.  
 
-Mas o mundo é muito dinâmico, e na area de tecnologia tudo é ainda mais acelerado, por isso uma coisa me incomodou nos anos recentes, que mudança da cultura do "cola nesse grupo e-mail, lá todos vão te ajudar." para uma concentração de influencer TECH que tem a única finalidade de parecer que vai te ajudar e no fim venderão um curso para você. Vender cursos não seria o problema se o preço não fosse um absurdo completo.
+Eu, Wouerner cresci nessa cultura acreditando que o correto era ajudar as pessoas nessas duvidas, orientar e aconselhar os novos membros na comunidade de TI no melhor caminho. 
 
-Outro ponto interessante é quantidade de pessoas sem treino, skin in the game e paixão na area que de repente viram grandes referencias na area de tecnologia, e a única coisa que tem a oferecer é um bom video editado no YouTube.
+Mas o mundo é muito dinâmico, e na area de tecnologia tudo é ainda mais acelerado, por isso uma coisa me incomodou nos anos recentes, que mudança da cultura do "cola nesse grupo e-mail, lá todos vão te ajudar." para uma concentração de influencer TECH que tem a única finalidade de parecer que vai te ajudar e no fim venderão um curso para você. Vender cursos não seria o problema se o preço não fosse um absurdo completo.  
 
-O código aberto também conhecido como opensource é praticamente inexistente em alguns círculos, a colaboração foi esquecida.
+Outro ponto interessante é quantidade de pessoas sem treino, skin in the game e paixão na area que de repente viram grandes referencias na area de tecnologia, e a única coisa que tem a oferecer é um bom video editado no YouTube.  
 
-Então como não tenho perfil para ficar reclamando em rede socias,vamos iniciar um regate de alguns valores que parecem a vezes estarem escondidos do grande publico, principalmente dos iniciantes na area de tecnologia.
+O código aberto também conhecido como opensource é praticamente inexistente em alguns círculos, a colaboração foi esquecida.  
 
-O grande problema?
+Então como não tenho perfil para ficar reclamando em rede socias,vamos iniciar um resgate de alguns valores que parecem a vezes estarem escondidos do grande publico, principalmente dos iniciantes na area de tecnologia.  
 
-O que é o SouJunior?
+## O grande problema?
 
-Para quem é esse projeto SouJunior?
+Como conseguir entrar no mercado de TI se o mesmo só aceita pessoas com experiencia?
+Quem vai investir em um profissional no inicio da carreira se o mesmo pode abandonar a empresa rapidamente, pela alta demanda de profissionais?
 
-Porque entrar no SouJunior?
+O conflito entre empresas X estagiários/Juniors é grande, não podemos mudar o mercado/empresas, mas como profissionais podemos tentar melhorar e nos adaptar as circunstanciais.
 
-Quem é o fundador?
+Temos algumas alternativas:
+- Freelancer.
+- Estagio obrigatorio (Depende das faculdades).
+- Trabalho voluntario.
+- Sorte de receber um indicação.
+
+## O que é o SouJunior?
+
+## Para quem é esse projeto SouJunior?
+
+## Porque entrar no SouJunior?
+
+## Quem é o fundador?
 
