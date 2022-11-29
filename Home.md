@@ -1,5 +1,15 @@
 A Cultura no mercado de TI.
+A cultura no mercado de TI, mais especifico no desenvolvimento de sistemas, sempre foi acolhedora, pois muito dos profissionais da area acabam levando trabalho para casa, como hobby, lazer ou até mesmo missão de vida, por isso existe comunidade de tudo o que é tecnologia online, com muita gente comprometida em ajudar o próximo em suas duvidas com tecnologia, vemos o caso claro do stackoverflow uma comunidade gigantesca de ajuda mutua.
 
+Eu, Wouerner cresci nessa cultura acreditando que o correto era ajudar as pessoas nessas duvidas, orientar e aconselhar os novos membros na comunidade de TI no melhor caminho.
+
+Mas o mundo é muito dinâmico, e na area de tecnologia tudo é ainda mais acelerado, por isso uma coisa me incomodou nos anos recentes, que mudança da cultura do "cola nesse grupo e-mail, lá todos vão te ajudar." para uma concentração de influencer TECH que tem a única finalidade de parecer que vai te ajudar e no fim venderão um curso para você. Vender cursos não seria o problema se o preço não fosse um absurdo completo.
+
+Outro ponto interessante é quantidade de pessoas sem treino, skin in the game e paixão na area que de repente viram grandes referencias na area de tecnologia, e a única coisa que tem a oferecer é um bom video editado no YouTube.
+
+O código aberto também conhecido como opensource é praticamente inexistente em alguns círculos, a colaboração foi esquecida.
+
+Então como não tenho perfil para ficar reclamando em rede socias,vamos iniciar um regate de alguns valores que parecem a vezes estarem escondidos do grande publico, principalmente dos iniciantes na area de tecnologia.
 
 O grande problema?
 
