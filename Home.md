@@ -21,11 +21,17 @@ O conflito entre empresas X estagiários/Juniors é grande, não podemos mudar o
 
 Temos algumas alternativas:
 - Freelancer.
-- Estagio obrigatorio (Depende das faculdades).
+- Estagio obrigatório (Depende das faculdades).
 - Trabalho voluntario.
 - Sorte de receber um indicação.
 
 ## O que é o SouJunior?
+
+SouJunior é:
+- Juniors que tem como objetivo primário ganhar experiência de trabalho nas areas de tecnologia.
+- Mentores com objetivo de ajudar as novas mentes criativas a encontrar seu caminho no mar de informação atual.
+
+Somos um HUB de criação, desenvolvimento e implantação de projetos, com diversas areas envolvidas,com muita vontade de somar na realidade brasileira para que todos tenham oportunidade de aprender na pratica.
 
 ## Para quem é esse projeto SouJunior?
 
