@@ -33,9 +33,20 @@ SouJunior é:
 
 Somos um HUB de criação, desenvolvimento e implantação de projetos, com diversas areas envolvidas,com muita vontade de somar na realidade brasileira para que todos tenham oportunidade de aprender na pratica.
 
-## Para quem é esse projeto SouJunior?
+## Para quem é o projeto SouJunior?
+- Para pessoas com experiencia na area de tecnologia, que querem fazer trabalho voluntario.
+- Para pessoas que estão na busca pela primeira vaga no mercado de trabalho.
 
 ## Porque entrar no SouJunior?
+- Trabalho em projetos reais
+- Networking co mtodos do projeto.
+- Participar de uma comunidade super legal.
+- Indicação para trabalhos e freelas que buscam talentos no projeto.
 
-## Quem é o fundador?
+## O que o SouJunior não é?
+- Não somos uma empresa, todo trabalho no projeto e voluntario.
+- Não somos uma escola/bootcamp/empresa de ensino de areas TECH.
+- Não somos uma empresa de RH.
+
+
 
