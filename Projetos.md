@@ -6,11 +6,6 @@ Código:
 * Mobile: https://github.com/SouJunior/mobile_SJ
 * Data: https://github.com/SouJunior/crawler_linkedin_jobs_info
 
-![SouJunior Organizational_vagas](https://user-images.githubusercontent.com/287287/204619901-503da5f5-c150-4d22-9ee8-033339b906f4.jpg)
-
-
-
-
 ## Site
 Quadro do Produto: https://github.com/orgs/SouJunior/projects/3  
 Código:  
