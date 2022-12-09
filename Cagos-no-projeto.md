@@ -1,4 +1,4 @@
-## CEO:
+## CEO
 - Coordenação de todo o projeto.
 - Avaliação das atividades do projeto.
 - Seleção dos Heads de area.
