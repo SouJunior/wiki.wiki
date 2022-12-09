@@ -20,7 +20,13 @@ Instagram: https://www.instagram.com/soujunior.tech/
 Twitch: https://www.twitch.tv/soujuniortech   
 Youtube: https://www.youtube.com/channel/UC3qp3wN75rI8TW7o5eGilYQ   
 Twitter: https://mobile.twitter.com/SouJunior_Tech    
-Telegram: https://t.me/soujuniortech   
+
+### Telegram: 
+Nome: SouJunior Chat
+link: https://t.me/soujuniortech   
+Objetivos:
+- promover conversas e avisos para comunidade do SouJunior.
+
 LinkTree : https://linktr.ee/soujunior.tech  
 
 ### Agenda de eventos:
