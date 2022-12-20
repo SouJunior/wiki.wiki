@@ -20,10 +20,15 @@ Metas:
 
 ## Jornada dos **Juniors**
 
-1. Encontrar o **SouJunior** na redes sociais.
-2. Registrar no Discord.
-3. Preencher os cargos, para ficar mais fácil de ser encontrado.
-4. Buscar projetos que gostaria de participar.
-5. Pedir para participar do projeto.
-  5.1 Pode também abrir um projeto próprio.
+ 1. Encontrar o **SouJunior** na redes sociais.
+ 2. Registrar no Discord.
+ 3. Preencher os cargos, para ficar mais fácil de ser encontrado.
+ 4. Buscar projetos que gostaria de participar.
+ 5. Pedir para participar do projeto.  
+   5.1 Pode também abrir um projeto próprio.  
+ 6. iniciar os trabalhos no projeto selecionados.
+
+
+
+
 
