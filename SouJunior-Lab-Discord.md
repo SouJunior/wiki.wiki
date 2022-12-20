@@ -8,12 +8,12 @@ Nos teremos o diferencial de incentivar fortemente a criação de projetos reais
 
 Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
 
-Objetivos:
+### Objetivos:
 - Criar um ecossistema que incentiva projetos dentro da comunidade.
 - Guiar os Juniors para conseguir uma colocação de trabalho.
 - Promover eventos e links com parceiros.
 
-Metas: 
+### Metas: 
 - ter 5 projetos orientados pelo SouJunior Team.
 - 4 eventos por mês. (Ligados a Twitch)
 - Promover 2 parceiro por mês.
