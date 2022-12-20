@@ -28,7 +28,13 @@ Metas:
    5.1 Pode também abrir um projeto próprio.  
  6. iniciar os trabalhos no projeto selecionados.
 
-
-
+## Jornada Mentor
+ 1. Encontrar o **SouJunior** na redes sociais.
+ 2. Registrar no Discord.
+ 3. Preencher os cargos, para ficar mais fácil de ser encontrado.
+ 4. Buscar projetos para mentorar
+ 5. Solicitar entrada no projeto.
+    5.1 Pode criar um projeto.
+ 6. Iniciar mentorando os projetos.
 
 
