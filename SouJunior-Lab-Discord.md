@@ -17,7 +17,9 @@ Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
 ### Metas: 
 - ter 5 projetos orientados pelo SouJunior Team.
 - 4 eventos por mês. (Ligados a Twitch)
-- Promover 2 parceiro por mês.
+- Promover 2 projetos feitos dentro do SouJunior Lab.
+  - Caso o projeto se enquadre nos criterios do **SouJunior Projects** tera a opção de ser patrocinado, assim como os projetos que já existem.
+  - Caso o projeto não entre nos criterios, vamos incentivar com brindes, e divulgação nas rede sociais apenas.
 
 ## Jornada dos **Juniors**
 
