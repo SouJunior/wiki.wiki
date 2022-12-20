@@ -1,6 +1,6 @@
 Estratégia para rede social Discord.
 
-Nome do projeto: **SouJunior Lab**
+Nome do projeto: **SouJunior Lab**  
 Link do servidor: https://discord.gg/soujunior-community-759176734460346423
 
 **Porque mais um servidor no discord de programação?**  
