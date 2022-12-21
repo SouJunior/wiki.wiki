@@ -24,7 +24,7 @@ Para entrar no projeto como Mentor:
 
 # Perfil para Recrutamento
 
-## Mentores
+## 🧠 Mentores
 ### Data | Data Engineer | 
 * Conhecimentos básicos em Python.
 * Noção de SQL.
@@ -41,7 +41,7 @@ Para entrar no projeto como Mentor:
 ### DevOps
 ### Tech Recruiter
 
-## Juniors
+## 💙 Juniors
 
 ### Product
 ### Agile
