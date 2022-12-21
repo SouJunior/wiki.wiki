@@ -20,3 +20,15 @@ Para entrar no projeto como Mentor:
 
 * **Precisa** ser indicado por algum membro do projeto do SouJunior
 * **Precisa** ser aprovado por CEO Junior.
+
+
+# Perfil para Recrutamento
+
+## Mentores
+### Data | Data Engineer | 
+* Conhecimentos básicos em Python.
+* Noção de SQL.
+* Noção de ETL.
+
+
+
