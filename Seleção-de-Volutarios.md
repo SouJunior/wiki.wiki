@@ -30,5 +30,28 @@ Para entrar no projeto como Mentor:
 * Noção de SQL.
 * Noção de ETL.
 
+### Product
+### Agile
+### UX
+### UI
+### Mobile
+### Frontend
+### Backend
+### QA
+### DevOps
+### Tech Recruiter
+
+## Juniors
+
+### Product
+### Agile
+### UX
+### UI
+### Mobile
+### Frontend
+### Backend
+### QA
+### DevOps
+### Tech Recruiter
 
 
