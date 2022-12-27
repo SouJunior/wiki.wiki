@@ -40,4 +40,43 @@ Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
     5.1 Pode criar um projeto.
  6. Iniciar mentorando os projetos.
 
+#  Como criar um projeto no SouJunior Lab
 
+PORQUE?
+
+    Treinar em um ambiente mais próximo do real.
+
+Times
+
+    Tente encontrar pessoas com horários semelhantes ao seus.
+    Tente encontrar pessoas com habilidade diferentes da sua.
+    Tente encontrar um mentor para ajudar.
+    Tente encontrar alguém com habilidades de gerenciamento e liderança.
+
+Regras
+
+    Todos os repositórios do projeto devem possuir o tópico "SouJunior Lab" no GitHub;
+    Todos os repositórios devem ter uma licença open source;
+    Projeto precisa de pelo menos 2 membros ativos, para ser considerado uma equipe.
+    O objetivo do projeto precisa ser claro e possível de ser executado, nada de construir foguetes imaginários.
+    Preencher o [formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A)
+    Enviar o projeto para a lista de projetos no link https://github.com/SouJunior/soujunior-lab , através de um fork/PR.
+
+Aprovação
+
+Com a aprovação do seu projeto, você recebe:
+
+    Um canal especifico do seu projeto no servidor.
+    Um cargo especifico do seu projeto.
+    Possibilidade de marcar cargos para achar os membros do projeto.
+    Entra na lista de projeto ativos no github do SouJunior.
+    Solicitar Mentores.
+
+Como manter o projeto ativo
+
+    O papel do lider/Scrum master/Produto é essencial nessa função.
+    Temos que ter em mente que projeto está sendo criado para um fim especifico.
+    Sempre publicar nas redes sociais os marcos importantes do projeto.
+    Ser cordial com os companheiros.
+    Conte com dicas do SouJunior para trocar experiências de como manter o projetos ativos.
+    Foco e persistência.
