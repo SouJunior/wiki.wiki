@@ -25,13 +25,13 @@ Para entrar no projeto como Mentor:
 # Perfil para Recrutamento
 
 ## 🧠 Mentores
-### Data | Data Engineer | 
+### Data | Data Engineer | Data Analytics | Data Science 
 * Conhecimentos básicos em Python.
 * Noção de SQL.
 * Noção de ETL.
 
-### Product
-### Agile
+### Product Manager | Product Owner
+### Agile | Scrum Master
 ### UX
 ### UI
 ### Mobile
@@ -43,15 +43,26 @@ Para entrar no projeto como Mentor:
 
 ## 💙 Juniors
 
-### Product
-### Agile
+### APM - Associate Product Manager
+Descrição do perfil:  
+
+### Team Leader
+Descrição do perfil:  
 ### UX
+Descrição do perfil:  
 ### UI
+Descrição do perfil:  
 ### Mobile
+Descrição do perfil:  
 ### Frontend
+Descrição do perfil:  
 ### Backend
-### QA
+Descrição do perfil:  
+### QA - Quality Assurance
+Descrição do perfil:  
 ### DevOps
+Descrição do perfil:  
 ### Tech Recruiter
+Descrição do perfil:  
 
 
