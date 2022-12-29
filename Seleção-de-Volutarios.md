@@ -1,4 +1,4 @@
-## Juniors
+## 💙 Juniors
 
 Para entrar no projeto como Junior, requisitos:
 * **Não pode** ter mais que 1 ano de experiência profissional na area alvo, o que conta como experiência:
@@ -9,14 +9,14 @@ Para entrar no projeto como Junior, requisitos:
 * **Pode** ter experiência em outras areas tech, exemplo: hoje é desenvolvedor e quer migrar para scrum master.
 * **Precisa** ter experiência na tecnologia, exemplo React, precisa ter pelo menos um curso.
 
-## Mentores
+## 🧠 Mentores
 Para entrar no projeto como Mentor:
 * **Precisa** ter pelo menos 1 ano de experiência na profissão.
 * **Precisa** ter tempo de no mínimo 30 minutos por dia para interagir no projeto. 
   * Lembrar que todo o tipo de reunião é em comum acordo com time. 
 * **Precisa** gostar de orientar e ajudar os Juniors.
 
-## Heads
+## 🤯 Heads
 
 * **Precisa** ser indicado por algum membro do projeto do SouJunior
 * **Precisa** ser aprovado por CEO Junior.
