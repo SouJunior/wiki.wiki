@@ -14,7 +14,7 @@ Principais passos para abrir um projeto no Lab, vamos colocar as ideias fora do 
 https://github.com/SouJunior/soujunior-lab/blob/main/README.md  
 Quer participar de algum projeto? Venha para o discord.  
 
-* Quer se inscrever no SouJunior Projects? 
+* Quer se inscrever no SouJunior Projects?   
 https://docs.google.com/forms/d/e/1FAIpQLScvTFXKZcesbcyy5obWKg5nzVv2-1vegkr6CswfNPLhPBBD-A/viewform  
 Você quer participar do projects? Então faça sua inscrição e vamos entrar em contato.  
 
