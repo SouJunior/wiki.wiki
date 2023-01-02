@@ -1,4 +1,5 @@
-* O que é o "SouJunior Projects" e o "SouJunior Lab"?  
+## Passos
+* O que é o **SouJunior Projects** e o **SouJunior Lab**?  
 https://youtu.be/EUZ7ft498kI  
 Nesse video falamos a diferença entre o Lab e Projects.  
 
@@ -21,3 +22,7 @@ Você quer participar do projects? Então faça sua inscrição e vamos entrar e
 * Como encontrar pessoas para o seu projeto no **SouJunior Lab**?  
 https://youtu.be/rsdNspGnRzM   
 Dicas de como podemos encontrar pessoas para os projetos, vamos fazer um networking.  
+
+## Duvidas? 
+
+Entra no canal de duvidas no discord do [SouJunior Lab](https://discord.gg/soujunior-community-759176734460346423) e faça sua pergunta.
