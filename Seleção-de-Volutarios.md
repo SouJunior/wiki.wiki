@@ -57,8 +57,9 @@ Para entrar no projeto como Mentor:
 * Noções em Git/Github.
 ### Frontend 
 * Conhecimentos básicos em Java.
-* Conhecimentos básicos em ReactJS, NodeJS.
-* Conhecimentos básicos em CSS, HTML.
+* Conhecimentos básicos em ReactJS.
+* Conhecimentos básicos em NodeJS.
+* Conhecimentos básicos em CSS e HTML.
 * Noções em Integrações (API).
 * Noções em Git.
 ### Backend
