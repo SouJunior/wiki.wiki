@@ -27,9 +27,9 @@ Para entrar no projeto como Mentor:
 ## 🧠 Mentores
 ### Data | Data Engineer | Data Analytics | Data Science 
 * Conhecimentos básicos em Python.
-* Noção de SQL.
-* Noção de ETL.
-* Noção de API.
+* Noções em  SQL.
+* Noções em  ETL.
+* Noções em  API.
 
 ### Product Manager | Product Owner
 ### Agile | Scrum Master
@@ -40,7 +40,7 @@ Para entrar no projeto como Mentor:
 * Conhecimentos básicos em Design System.
 * Conhecimentos básicos em elaboração de Styleguide.
 * Conhecimentos básicos em Prototipação.
-* Noção de Benchmarking.
+* Noções em  Benchmarking.
 ### UI
 * Conhecimentos básicos em Pesquisas.
 * Conhecimentos básicos em Testes de Usabilidade.
@@ -48,8 +48,13 @@ Para entrar no projeto como Mentor:
 * Conhecimentos básicos em Design System.
 * Conhecimentos básicos em elaboração de Styleguide.
 * Conhecimentos básicos em Prototipação.
-* Noção de Benchmarking.
+* Noções em  Benchmarking.
 ### Mobile
+* Conhecimentos básicos em React-Native.
+* Conhecimentos básicos em Navigation.
+* Conhecimentos básicos em Styled-componnents.
+* Noções em Hooks.
+* Noções em Git/Github.
 ### Frontend 
 * Conhecimentos básicos em Java.
 * Conhecimentos básicos em ReactJS, NodeJS.
@@ -59,6 +64,11 @@ Para entrar no projeto como Mentor:
 ### Backend
 ### QA
 ### DevOps
+* Conhecimentos básicos em Linux.
+* Conhecimentos básicos em Git.
+* Conhecimentos básicos em AWS (EC2 e S3).
+* Noções em Docker (Dockerfile, Compose, Build).
+* Noções em Terraform.
 ### Tech Recruiter
 
 ## 💙 Juniors
