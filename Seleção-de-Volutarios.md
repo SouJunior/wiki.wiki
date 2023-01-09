@@ -34,42 +34,12 @@ Para entrar no projeto como Mentor:
 ### Product Manager | Product Owner
 ### Agile | Scrum Master
 ### UX
-* Conhecimentos básicos em Pesquisas.
-* Conhecimentos básicos em Testes de Usabilidade.
-* Conhecimentos básicos em Design Thinking.
-* Conhecimentos básicos em Design System.
-* Conhecimentos básicos em elaboração de Styleguide.
-* Conhecimentos básicos em Prototipação.
-* Noções em  Benchmarking.
 ### UI
-* Conhecimentos básicos em Pesquisas.
-* Conhecimentos básicos em Testes de Usabilidade.
-* Conhecimentos básicos em Design Thinking.
-* Conhecimentos básicos em Design System.
-* Conhecimentos básicos em elaboração de Styleguide.
-* Conhecimentos básicos em Prototipação.
-* Noções em  Benchmarking.
 ### Mobile
-* Conhecimentos básicos em React-Native.
-* Conhecimentos básicos em Navigation.
-* Conhecimentos básicos em Styled-componnents.
-* Noções em Hooks.
-* Noções em Git/Github.
 ### Frontend 
-* Conhecimentos básicos em Java.
-* Conhecimentos básicos em ReactJS.
-* Conhecimentos básicos em NodeJS.
-* Conhecimentos básicos em CSS e HTML.
-* Noções em Integrações (API).
-* Noções em Git.
 ### Backend
 ### QA
 ### DevOps
-* Conhecimentos básicos em Linux.
-* Conhecimentos básicos em Git.
-* Conhecimentos básicos em AWS (EC2 e S3).
-* Noções em Docker (Dockerfile, Compose, Build).
-* Noções em Terraform.
 ### Tech Recruiter
 
 ## 💙 Juniors
@@ -79,21 +49,62 @@ Descrição do perfil:
 
 ### Team Leader
 Descrição do perfil:  
+
 ### UX
 Descrição do perfil:  
+* Conhecimentos básicos em Pesquisas.
+* Conhecimentos básicos em Testes de Usabilidade.
+* Conhecimentos básicos em Design Thinking.
+* Conhecimentos básicos em Design System.
+* Conhecimentos básicos em elaboração de Styleguide.
+* Conhecimentos básicos em Prototipação.
+* Noções em  Benchmarking.
+
 ### UI
 Descrição do perfil:  
+* Conhecimentos básicos em Pesquisas.
+* Conhecimentos básicos em Testes de Usabilidade.
+* Conhecimentos básicos em Design Thinking.
+* Conhecimentos básicos em Design System.
+* Conhecimentos básicos em elaboração de Styleguide.
+* Conhecimentos básicos em Prototipação.
+* Noções em  Benchmarking.
+
 ### Mobile
 Descrição do perfil:  
+* Conhecimentos básicos em React-Native.
+* Conhecimentos básicos em Navigation.
+* Conhecimentos básicos em Styled-componnents.
+* Noções em Hooks.
+* Noções em Git/Github.
+
 ### Frontend
 Descrição do perfil:  
+* Conhecimentos básicos em Java.
+* Conhecimentos básicos em ReactJS.
+* Conhecimentos básicos em NodeJS.
+* Conhecimentos básicos em CSS e HTML.
+* Noções em Integrações (API).
+* Noções em Git.
+
 ### Backend
 Descrição do perfil:  
+
 ### QA - Quality Assurance
 Descrição do perfil:  
+
 ### DevOps
 Descrição do perfil:  
+* Conhecimentos básicos em Linux.
+* Conhecimentos básicos em Git.
+* Conhecimentos básicos em AWS (EC2 e S3).
+* Noções em Docker (Dockerfile, Compose, Build).
+* Noções em Terraform.
+
 ### Tech Recruiter
 Descrição do perfil:  
 
-
+### Data | Data Engineer | Data Analytics | Data Science 
+* Noções em  SQL.
+* Noções em  ETL.
+* Noções em  API.
