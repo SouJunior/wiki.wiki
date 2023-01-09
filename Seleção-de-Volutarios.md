@@ -29,13 +29,33 @@ Para entrar no projeto como Mentor:
 * Conhecimentos básicos em Python.
 * Noção de SQL.
 * Noção de ETL.
+* Noção de API.
 
 ### Product Manager | Product Owner
 ### Agile | Scrum Master
 ### UX
+* Conhecimentos básicos em Pesquisas.
+* Conhecimentos básicos em Testes de Usabilidade.
+* Conhecimentos básicos em Design Thinking.
+* Conhecimentos básicos em Design System.
+* Conhecimentos básicos em elaboração de Styleguide.
+* Conhecimentos básicos em Prototipação.
+* Noção de Benchmarking.
 ### UI
+* Conhecimentos básicos em Pesquisas.
+* Conhecimentos básicos em Testes de Usabilidade.
+* Conhecimentos básicos em Design Thinking.
+* Conhecimentos básicos em Design System.
+* Conhecimentos básicos em elaboração de Styleguide.
+* Conhecimentos básicos em Prototipação.
+* Noção de Benchmarking.
 ### Mobile
-### Frontend
+### Frontend 
+* Conhecimentos básicos em Java.
+* Conhecimentos básicos em ReactJS, NodeJS.
+* Conhecimentos básicos em CSS, HTML.
+* Noções em Integrações (API).
+* Noções em Git.
 ### Backend
 ### QA
 ### DevOps
