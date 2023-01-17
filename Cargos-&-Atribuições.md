@@ -22,3 +22,24 @@
 > ## **Juniores**
 - Garantem o cumprimento das demandas de área, dentre atividades, reuniões e/ou outras ações que se fizerem necessárias;
 - Identificam as necessidades, impedimentos e potenciais melhorias no operacional a fim de reportar à equipe de gestão;
+
+## Cargos dos Juniors
+* Associate Product Manager
+* UX Writer Junior
+* UX Research Junior
+* UX Design Junior
+* UI Junior
+* Team Lead Junior
+* Project Manager Junior
+* Software Engineer Frontend Junior
+* Software Engineer Backend Junior
+* Software Engineer Mobile Junior
+* Quality Assurance Junior
+* DevOps Junior
+* Data Engineer Junior
+* Data Analyst Junior
+* Data Science Junior
+* Marketing Junior
+
+
+
