@@ -92,6 +92,11 @@ Descrição do perfil:
 
 ### QA - Quality Assurance
 Descrição do perfil:  
+* Conhecimentos básicos para Testes Funcionais.
+* Conhecimentos básicos em  Escrita de Cenário.
+* Conhecimentos básicos em  Testes API.
+* Conhecimentos básicos em  Testes Web e Mobile.
+* Saber analisar e registrar bugs.
 
 ### DevOps
 Descrição do perfil:  
@@ -102,9 +107,26 @@ Descrição do perfil:
 * Noções em Terraform.
 
 ### Tech Recruiter
-Descrição do perfil:  
+Descrição do perfil: 
+* Noções em  Recrutamento e Seleção.
+* Noções em  Entrevista.
+* Controle de vagas abertas.
+* Triagem de voluntário, abordagem e onboarding.
+* Acompanhamento e suporte dos voluntários no projeto.
 
-### Data | Data Engineer | Data Analytics | Data Science 
-* Noções em  SQL.
-* Noções em  ETL.
-* Noções em  API.
+### Data Engineer 
+Descrição do perfil:  
+* Conhecimentos básicos em  SQL.
+* Conhecimentos básicos em  ETL.
+* Conhecimentos básicos em  API.
+
+### Data Analytics 
+Descrição do perfil: 
+* Conhecimentos básicos em  Power BI.
+* Conhecimentos básicos em  SQL.
+
+### Data Science
+Descrição do perfil:  
+* Conhecimentos básicos em  Python.
+* Conhecimentos básicos em  R.
+* Noções em  Web Scrapping.
