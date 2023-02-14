@@ -26,11 +26,6 @@ Para entrar no projeto como Mentor:
 
 ## 🧠 Mentores
 ### Data | Data Engineer | Data Analytics | Data Science 
-* Conhecimentos básicos em Python.
-* Noções em  SQL.
-* Noções em  ETL.
-* Noções em  API.
-
 ### Product Manager | Product Owner
 ### Agile | Scrum Master
 ### UX
