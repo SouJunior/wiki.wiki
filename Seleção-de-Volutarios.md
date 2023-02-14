@@ -25,53 +25,50 @@ Para entrar no projeto como Mentor:
 # Perfil para Recrutamento
 
 ## 🧠 Mentores
-### Data | Data Engineer | Data Analytics | Data Science 
-### Product Manager | Product Owner
 ### Agile | Scrum Master
-### UX
-### UI
-### Mobile
-### Frontend 
 ### Backend
-### QA
+### Data | Data Analytics | Data Engineer | Data Science 
 ### DevOps
+### Frontend 
+### Mobile
+### Product Manager | Product Owner
+### QA
 ### Tech Recruiter
+### UI
+### UX
 
 ## 💙 Juniors
 
 ### APM - Associate Product Manager
 Descrição do perfil:  
 
-### Team Leader
+### Backend
 Descrição do perfil:  
 
-### UX
-Descrição do perfil:  
-* Conhecimentos básicos em Pesquisas.
-* Conhecimentos básicos em Testes de Usabilidade.
-* Conhecimentos básicos em Design Thinking.
-* Conhecimentos básicos em Design System.
-* Conhecimentos básicos em elaboração de Styleguide.
-* Conhecimentos básicos em Prototipação.
-* Noções em  Benchmarking.
+### Data Analytics 
+Descrição do perfil: 
+* Conhecimentos básicos em  Power BI.
+* Conhecimentos básicos em  SQL.
 
-### UI
+### Data Engineer 
 Descrição do perfil:  
-* Conhecimentos básicos em Pesquisas.
-* Conhecimentos básicos em Testes de Usabilidade.
-* Conhecimentos básicos em Design Thinking.
-* Conhecimentos básicos em Design System.
-* Conhecimentos básicos em elaboração de Styleguide.
-* Conhecimentos básicos em Prototipação.
-* Noções em  Benchmarking.
+* Conhecimentos básicos em  SQL.
+* Conhecimentos básicos em  ETL.
+* Conhecimentos básicos em  API.
 
-### Mobile
+### Data Science
 Descrição do perfil:  
-* Conhecimentos básicos em React-Native.
-* Conhecimentos básicos em Navigation.
-* Conhecimentos básicos em Styled-componnents.
-* Noções em Hooks.
-* Noções em Git/Github.
+* Conhecimentos básicos em  Python.
+* Conhecimentos básicos em  R.
+* Noções em  Web Scrapping.
+
+### DevOps
+Descrição do perfil:  
+* Conhecimentos básicos em Linux.
+* Conhecimentos básicos em Git.
+* Conhecimentos básicos em AWS (EC2 e S3).
+* Noções em Docker (Dockerfile, Compose, Build).
+* Noções em Terraform.
 
 ### Frontend
 Descrição do perfil:  
@@ -82,8 +79,13 @@ Descrição do perfil:
 * Noções em Integrações (API).
 * Noções em Git.
 
-### Backend
+### Mobile
 Descrição do perfil:  
+* Conhecimentos básicos em React-Native.
+* Conhecimentos básicos em Navigation.
+* Conhecimentos básicos em Styled-componnents.
+* Noções em Hooks.
+* Noções em Git/Github.
 
 ### QA - Quality Assurance
 Descrição do perfil:  
@@ -93,13 +95,8 @@ Descrição do perfil:
 * Conhecimentos básicos em  Testes Web e Mobile.
 * Saber analisar e registrar bugs.
 
-### DevOps
+### Team Leader
 Descrição do perfil:  
-* Conhecimentos básicos em Linux.
-* Conhecimentos básicos em Git.
-* Conhecimentos básicos em AWS (EC2 e S3).
-* Noções em Docker (Dockerfile, Compose, Build).
-* Noções em Terraform.
 
 ### Tech Recruiter
 Descrição do perfil: 
@@ -109,19 +106,26 @@ Descrição do perfil:
 * Triagem de voluntário, abordagem e onboarding.
 * Acompanhamento e suporte dos voluntários no projeto.
 
-### Data Engineer 
+### UI / UX
 Descrição do perfil:  
-* Conhecimentos básicos em  SQL.
-* Conhecimentos básicos em  ETL.
-* Conhecimentos básicos em  API.
+* Conhecimentos básicos em Pesquisas.
+* Conhecimentos básicos em Testes de Usabilidade.
+* Conhecimentos básicos em Design Thinking.
+* Conhecimentos básicos em Design System.
+* Conhecimentos básicos em elaboração de Styleguide.
+* Conhecimentos básicos em Prototipação.
+* Noções em  Benchmarking.
 
-### Data Analytics 
-Descrição do perfil: 
-* Conhecimentos básicos em  Power BI.
-* Conhecimentos básicos em  SQL.
 
-### Data Science
-Descrição do perfil:  
-* Conhecimentos básicos em  Python.
-* Conhecimentos básicos em  R.
-* Noções em  Web Scrapping.
+
+
+
+
+
+
+
+
+
+
+
+
