@@ -40,10 +40,17 @@ Para entrar no projeto como Mentor:
 ## 💙 Juniors
 
 ### APM - Associate Product Manager
-Descrição do perfil:  
+Descrição do perfil: 
+* Escrever 1 User Story por semana. 
 
 ### Backend
-Descrição do perfil:  
+Descrição do perfil:   
+* Conhecimentos básicos em Node. 
+* Conhecimentos básicos em Nest.js.
+* Conhecimentos básicos em Git.
+* Conhecimentos básicos em Docker.
+* Noções em Insomnia.
+* Noções em Postman.
 
 ### Data Analytics 
 Descrição do perfil: 
@@ -100,11 +107,10 @@ Descrição do perfil:
 
 ### Tech Recruiter
 Descrição do perfil: 
-* Noções em  Recrutamento e Seleção.
-* Noções em  Entrevista.
-* Controle de vagas abertas.
-* Triagem de voluntário, abordagem e onboarding.
-* Acompanhamento e suporte dos voluntários no projeto.
+* Conhecimentos básicos em  Recrutamento e Seleção.
+* Conhecimentos básicos em  Abordagem e Entrevista.
+* Noções em Trello.
+* Noções em Excel.
 
 ### UI / UX
 Descrição do perfil:  
@@ -114,7 +120,7 @@ Descrição do perfil:
 * Conhecimentos básicos em Design System.
 * Conhecimentos básicos em elaboração de Styleguide.
 * Conhecimentos básicos em Prototipação.
-* Noções em  Benchmarking.
+* Noções em Benchmarking.
 
 
 
