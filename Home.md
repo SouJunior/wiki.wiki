@@ -39,7 +39,7 @@ Somos um HUB de criação, desenvolvimento e implantação de projetos, com dive
 
 ## Porque entrar no SouJunior?
 - Trabalho em projetos reais
-- Networking co mtodos do projeto.
+- Networking com todos do projeto.
 - Participar de uma comunidade super legal.
 - Indicação para trabalhos e freelas que buscam talentos no projeto.
 
