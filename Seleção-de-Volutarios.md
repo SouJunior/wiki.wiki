@@ -41,11 +41,11 @@ Para entrar no projeto como Mentor:
 
 ### Agile Junior  
 
-*Scrum Guide e Kanban
-*Objectives and Key Results (OKR)
-*Métricas ágeis (cycletime, leadtime, WIP)
-*Engenharia de Software 
-*Management 3.0
+* Scrum Guide e Kanban
+* Objectives and Key Results (OKR)
+* Métricas ágeis (cycletime, leadtime, WIP)
+* Engenharia de Software 
+* Management 3.0
 
 ### APM - Associate Product Manager
 Descrição do perfil: 
