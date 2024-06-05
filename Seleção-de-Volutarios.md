@@ -39,6 +39,14 @@ Para entrar no projeto como Mentor:
 
 ## 💙 Juniors
 
+### Agile Junior  
+
+*Scrum Guide e Kanban
+*Objectives and Key Results (OKR)
+*Métricas ágeis (cycletime, leadtime, WIP)
+*Engenharia de Software 
+*Management 3.0
+
 ### APM - Associate Product Manager
 Descrição do perfil: 
 * Escrever 1 User Story por semana. 
@@ -101,9 +109,6 @@ Descrição do perfil:
 * Conhecimentos básicos em  Testes API.
 * Conhecimentos básicos em  Testes Web e Mobile.
 * Saber analisar e registrar bugs.
-
-### Team Leader
-Descrição do perfil:  
 
 ### Tech Recruiter
 Descrição do perfil: 
