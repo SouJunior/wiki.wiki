@@ -24,12 +24,12 @@
 - Identificam as necessidades, impedimentos e potenciais melhorias no operacional a fim de reportar à equipe de gestão;
 
 ## Cargos dos Juniors
+* Agile Junior
 * Associate Product Manager
 * UX Writer Junior
 * UX Research Junior
 * UX Design Junior
 * UI Junior
-* Team Lead Junior
 * Project Manager Junior
 * Software Engineer Frontend Junior
 * Software Engineer Backend Junior
