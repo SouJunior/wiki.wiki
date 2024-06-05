@@ -41,7 +41,9 @@ Para entrar no projeto como Mentor:
 
 ### Agile Junior  
 Descrição do perfil:
-Conhecimentos teóricos nos seguintes temas
+
+Conhecimentos teóricos nos seguintes temas:
+
 * Scrum Guide e Kanban
 * Objectives and Key Results (OKR)
 * Métricas ágeis (cycletime, leadtime, WIP)
