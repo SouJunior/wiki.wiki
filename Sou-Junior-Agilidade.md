@@ -12,7 +12,7 @@ Ainda bem que você veio, tenho vários itens para te apresentar!
 
 * Clokify –  Ferramenta para apontamento de horas do trabalho voluntário. Pré-requisito para certificado a permanência e lançamentos de horas por 3 meses. O 💙Junior também é responsável pela conferência dos apontamentos de horas dos membros de sua Squad. 
 
-* GitHub – Ferramenta na qual fica disponibilizado o Board (quadro Kanban) da Squad onde são criadas as User Stories e as Tasks para registro do trabalho em andamento no projeto. O 💙Junior é responsável por inspecionar o Board, da direita para esquerda, para zelar por sua atualização.
+* GitHub – Ferramenta na qual fica disponibilizado o Board (quadro Kanban) da Squad onde são criadas as User Stories e as Tasks para registro do trabalho em andamento no projeto. O 💙Junior é responsável por inspecionar a gestão do fluxo através do Board, da direita para esquerda, para zelar por sua atualização.
 
 ## Premissas pós Onboarding
 
