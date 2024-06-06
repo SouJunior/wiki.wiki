@@ -5,10 +5,10 @@ https://github.com/SouJunior/labs-api
 https://github.com/SouJunior/labs-webapp  
 
 ### Site
-https://github.com/SouJunior/site-soujunior  
+https://github.com/SouJunior/site-webapp 
 
 
 ### Vagas
 
-https://github.com/SouJunior/vagas-frontend 
-https://github.com/SouJunior/vagas-backend
+https://github.com/SouJunior/vagas-webapp 
+https://github.com/SouJunior/vagas-api
