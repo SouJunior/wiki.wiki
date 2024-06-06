@@ -16,7 +16,9 @@ https://github.com/SouJunior/vagas-api
 ### Ferramentas
 
 Github Actions  
-AWS   
-Postgres e MySQL
+AWS : AppRunner   
+Vultr: Postgres e MySQL  
+Netlify  
+CRM Brevo : transacional emails.
 
 
