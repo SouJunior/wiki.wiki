@@ -1,6 +1,6 @@
 Ainda bem que você veio, tenho vários itens para te apresentar!
 
-## Seja bem-vindo (a) ao capítulo de Agilidade da Sou Junior😊
+## Seja bem-vindo (a) ao capítulo de Agilidade da SouJunior😊
 
 💙Como Agile Junior aqui você terá acesso a uma experiência totalmente prática, é mão na massa mesmo: conduzir eventos Scrum, controlar o quadro Kanban, zelar pelo andamento do projeto no Board, fazer reports para Head e muito mais. 
 
