@@ -5,18 +5,38 @@ https://github.com/SouJunior/labs-api
 https://github.com/SouJunior/labs-webapp  
 
 ### Site
+https://www.soujunior.tech 
 https://github.com/SouJunior/site-webapp 
 
 ### Vagas
-Homologação (hmg): 
+#### Homologação (hmg): 
 https://hmg--vagas-front-end.netlify.app/
 
-Produção (prod) : 
+#### Produção (prod) : 
 https://vagas.soujunior.tech 
+
 
 Repositorios:  
 https://github.com/SouJunior/vagas-webapp  
 https://github.com/SouJunior/vagas-api  
+
+### Stars
+#### Produção 
+https://stars.soujunior.tech
+
+### mentores
+sem ambiente ainda.
+
+### SJ Learn
+sem ambiente
+
+
+### Dashboard
+sem ambiente
+
+
+
+
 
 ### Ferramentas
 
