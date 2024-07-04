@@ -7,12 +7,16 @@ https://github.com/SouJunior/labs-webapp
 ### Site
 https://github.com/SouJunior/site-webapp 
 
-
 ### Vagas
-Homologação: https://hmg--vagas-front-end.netlify.app/
+Homologação (hmg): 
+https://hmg--vagas-front-end.netlify.app/
 
+Produção (prod) : 
+https://vagas.soujunior.tech 
+
+Repositorios:  
 https://github.com/SouJunior/vagas-webapp  
-https://github.com/SouJunior/vagas-api
+https://github.com/SouJunior/vagas-api  
 
 ### Ferramentas
 
