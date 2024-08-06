@@ -1,0 +1,2 @@
+Squads da SouJunior
+* Manutenção
