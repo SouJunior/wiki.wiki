@@ -5,5 +5,11 @@ Objetivo geral de manter os projetos ativos e atuar de forma rápida no bugs e p
 * PM
 * UX
 * Devs
+  * https://github.com/wouerner
 * QA
 * DevOps
+
+Boards: [https://github.com/orgs/SouJunior/projects/3](https://github.com/orgs/SouJunior/projects/3)
+
+Time :[ https://github.com/orgs/SouJunior/teams/manutencao]( https://github.com/orgs/SouJunior/teams/manutencao)
+
