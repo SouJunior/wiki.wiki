@@ -1,3 +1,9 @@
+## Index
+* [Squad](https://github.com/SouJunior/wiki/wiki/Squad)
+* [Vertical](https://github.com/SouJunior/wiki/wiki/Vertical)
+
+
+
 ## A Cultura no mercado de TI
 
 A cultura no mercado de TI, mais especifico no desenvolvimento de sistemas, sempre foi acolhedora, pois muito dos profissionais da area acabam levando trabalho para casa, como hobby, lazer ou até mesmo missão de vida, por isso existe comunidade de tudo o que é tecnologia online, com muita gente comprometida em ajudar o próximo em suas duvidas com tecnologia, vemos o caso claro do stackoverflow uma comunidade gigantesca de ajuda mutua.  
