@@ -2,9 +2,9 @@ Ainda bem que você veio, tenho vários itens para te apresentar!
 
 ## Seja bem-vindo (a) ao capítulo de Agilidade da SouJunior😊
 
-💙Como Agile Junior aqui você terá acesso a uma experiência totalmente prática, é mão na massa mesmo: conduzir eventos Scrum, controlar o quadro Kanban, zelar pelo andamento do projeto no Board, fazer reports para Head e muito mais. 
+💙Como Agilista Junior aqui você terá acesso a uma experiência totalmente prática, é mão na massa mesmo: conduzir eventos Scrum, controlar o quadro Kanban, zelar pelo andamento do projeto no Board, fazer reports para Head e muito mais. 
 
-🧠Como Mentor de Agile você terá um ou dois mentorados para ajudar a conduzir os eventos, indicar melhores práticas baseadas na sua experiência, eventos com Head para alinhamento das diretrizes. Aqui seu principal objetivo é ajudar o Junior a se **desenvolver como profissional de agilidade e conseguir o SIM**. 
+\o. Como Mentor de Agile você terá um ou dois mentorados para ajudar a conduzir os eventos, indicar melhores práticas baseadas na sua experiência, eventos com Head para alinhamento das diretrizes. Aqui seu principal objetivo é ajudar o Junior a se **desenvolver como profissional de agilidade e conseguir o SIM**. 
 
 ## Ferramentas de Trabalho
 
@@ -43,6 +43,6 @@ Quem providencia? Head.
 
 Estamos cientes de que hoje não temos uma ferramenta de gestão de projetos tradicional de mercado, por isso quero convidá-los a seguir uma premissa do **Kanban**: comece com o que você tem. Este é o seu primeiro desafio. 
 
-Uma das coisas mais importantes do trabalho do Agile 💙Junior é aplicar os pilares do **Scrum** transparência, inspeção e adaptação com respeito e seriedade, ao longo do caminho junto ao time. 
+Uma das coisas mais importantes do trabalho do Agilista 💙Junior é aplicar os pilares do **Scrum** transparência, inspeção e adaptação com respeito e seriedade, ao longo do caminho junto ao time. 
 
 Logo, esperamos que você lidere o processo do time e facilite a vida dos integrantes de sua Squad, bem como zele pelas diretrizes da Sou Junior em relação a atuação e presença de todos os membros nos eventos e no chat da Squad. 
