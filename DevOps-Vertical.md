@@ -14,10 +14,10 @@ Frontend: https://hmg--vagas-front-end.netlify.app/
 Backend: https://7pxsna3tku.us-east-1.awsapprunner.com/  
 
 #### Produção (prod) : 
-https://vagas.soujunior.tech 
-Backend: https://gzj2h7qwdb.us-east-1.awsapprunner.com 
+Frontend: https://vagas.soujunior.tech  
+Backend: https://gzj2h7qwdb.us-east-1.awsapprunner.com  
 
-Repositorios:  
+Repositórios:  
 https://github.com/SouJunior/vagas-webapp  
 https://github.com/SouJunior/vagas-api  
 
