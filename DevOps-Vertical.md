@@ -8,9 +8,7 @@ https://github.com/SouJunior/labs-webapp
 https://www.soujunior.tech 
 https://github.com/SouJunior/site-webapp 
 
-### Vagas
-
-**Booard:** https://github.com/orgs/SouJunior/projects/3/views/31   
+### Vagas  
 
 #### Homologação (hmg) : 
 ##### Frontend:
