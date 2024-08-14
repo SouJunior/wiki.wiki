@@ -6,6 +6,8 @@ Objetivo geral de manter os projetos ativos e atuar de forma rápida no bugs e p
 * UX
 * Devs
   * https://github.com/wouerner
+  * Frontend: João Gabirel, Ricardo Ribeiro , Mentor : Alex Branco.
+  * Backend: Kaique Santiago, Bruno Almeida.
 * QA
 * DevOps
 
