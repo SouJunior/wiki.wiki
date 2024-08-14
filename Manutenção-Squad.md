@@ -9,7 +9,7 @@ Objetivo geral de manter os projetos ativos e atuar de forma rápida no bugs e p
 * QA
 * DevOps
 
-**Booard:** [https://github.com/orgs/SouJunior/projects/3/views/31](https://github.com/orgs/SouJunior/projects/3/views/31)
+**Board:** [https://github.com/orgs/SouJunior/projects/3/views/31](https://github.com/orgs/SouJunior/projects/3/views/31)
 
 Time :[ https://github.com/orgs/SouJunior/teams/manutencao]( https://github.com/orgs/SouJunior/teams/manutencao)
 
