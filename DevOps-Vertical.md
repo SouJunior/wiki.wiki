@@ -10,6 +10,8 @@ https://github.com/SouJunior/site-webapp
 
 ### Vagas
 
+**Booard:** https://github.com/orgs/SouJunior/projects/3/views/31   
+
 #### Homologação (hmg) : 
 ##### Frontend:
 Deploy feito atraves da plataforma do Netlify   
