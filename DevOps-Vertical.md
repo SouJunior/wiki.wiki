@@ -9,12 +9,13 @@ https://www.soujunior.tech
 https://github.com/SouJunior/site-webapp 
 
 ### Vagas
-#### Homologação (hmg): 
-https://hmg--vagas-front-end.netlify.app/
+#### Homologação (hmg) : 
+Frontend: https://hmg--vagas-front-end.netlify.app/  
+Backend: https://7pxsna3tku.us-east-1.awsapprunner.com/  
 
 #### Produção (prod) : 
 https://vagas.soujunior.tech 
-
+Backend: https://gzj2h7qwdb.us-east-1.awsapprunner.com 
 
 Repositorios:  
 https://github.com/SouJunior/vagas-webapp  
