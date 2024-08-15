@@ -1,11 +1,12 @@
 Objetivo geral de manter os projetos ativos e atuar de forma rápida no bugs e problemas das plataforma da SJ.
 
 * Tech Lead
+  * [Wouerner Brandão](https://github.com/wouerner)
 * Scrum Master
 * PM
 * UX
 * Devs
-  * https://github.com/wouerner
+  
   * Frontend: [João Gabirel](https://github.com/orgs/SouJunior/people/JGabriel12), [Ricardo](https://github.com/orgs/SouJunior/people/RicardoRibeiroJunior) , Mentor : Alex Branco.
   * Backend: [Kaique Santiago](https://github.com/orgs/SouJunior/people/kSantiagoP), [Bruno Almeida](https://github.com/orgs/SouJunior/people/brunosilvade).
 * QA
