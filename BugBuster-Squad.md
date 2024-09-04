@@ -1,3 +1,7 @@
+
+
+<img src="https://github.com/user-attachments/assets/2d74cd2b-3944-4664-b944-33931235861e" width="100">
+
 Objetivo geral de manter os projetos ativos e atuar de forma rápida no bugs e problemas das plataforma da SJ.
 
 * Tech Lead
