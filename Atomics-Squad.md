@@ -18,7 +18,8 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
              [Amanda Murta](https://github.com/amandamurta)
 
 * UX
-   * NA
+   * Junior:
+     NA
     
 * Devs
    * Frontend
