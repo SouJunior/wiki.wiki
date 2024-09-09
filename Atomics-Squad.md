@@ -15,37 +15,25 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
      [Thais Escobar](https://github.com/thaisescobarf), 
      [Lívia Figueiredo](https://github.com/liviafigueiredof), 
      [Andrezza Resende](https://github.com/andrezzamg), 
-Mentor:[Amanda Murta](https://github.com/amandamurta)
+Mentor: [Amanda Murta](https://github.com/amandamurta)
 
 * UX
-   Mentor:
-     NA
-   Junior:
-     NA
+   * NA
     
 * Devs
    Frontend
-     Mentor:
-       NA
-     Junior:
-       [Djhonantan Parreira](https://github.com/djhonantanparreira)
+     * Junior: [Djhonantan Parreira](https://github.com/djhonantanparreira), Mentor: NA
 
    Backend:
-      Mentor:
-        NA
-      Junior:
-        [Leandro Thurler](https://github.com/lthurler)
+      * Junior:
+        [Leandro Thurler](https://github.com/lthurler), Mentor: NA
    
 * QA
-   Mentor:
-     NA
-   Junior:
+  * Junior:
      NA
  
 * DevOps
-   Mentor:
-     NA
-   Junior:
+   * Junior:
      NA
 
 Board: https://github.com/orgs/SouJunior/projects/36/views/1
