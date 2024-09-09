@@ -8,10 +8,8 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
 * Tech Lead
 
 * Scrum Master
-     Mentor:
-     [João Pampolha](https://github.com/joaopampolha)
    Junior:
-     [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral)
+     [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral), Mentor: [João Pampolha](https://github.com/joaopampolha)
 
 * PM
    Mentor:
