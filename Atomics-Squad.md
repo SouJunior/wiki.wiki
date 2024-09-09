@@ -8,16 +8,14 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
 * Tech Lead
 
 * Scrum Master
-   Junior:
-     [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral), Mentor: [João Pampolha](https://github.com/joaopampolha)
+   * Junior:[Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral), Mentor: [João Pampolha](https://github.com/joaopampolha)
 
 * PM
-   Mentor:
-     [Amanda Murta](https://github.com/amandamurta)
-   Junior:
-     [Thais Escobar](https://github.com/thaisescobarf)
-     [Lívia Figueiredo](https://github.com/liviafigueiredof)
-     [Andrezza Resende](https://github.com/andrezzamg)
+   * Junior:
+     [Thais Escobar](https://github.com/thaisescobarf), 
+     [Lívia Figueiredo](https://github.com/liviafigueiredof), 
+     [Andrezza Resende](https://github.com/andrezzamg), 
+Mentor:[Amanda Murta](https://github.com/amandamurta)
 
 * UX
    Mentor:
