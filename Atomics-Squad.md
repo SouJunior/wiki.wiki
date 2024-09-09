@@ -22,10 +22,12 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
     
 * Devs
    * Frontend
-     * Junior: [Djhonantan Parreira](https://github.com/djhonantanparreira), Mentor: NA
+     * Junior: [Djhonantan Parreira](https://github.com/djhonantanparreira), 
+     * Mentor: NA
 
    * Backend:
-     * Junior: [Leandro Thurler](https://github.com/lthurler), Mentor: NA
+     * Junior: [Leandro Thurler](https://github.com/lthurler), 
+     * Mentor: NA
    
 * QA
   * Junior:
