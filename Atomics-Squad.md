@@ -19,7 +19,7 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
    Junior:
      [Thais Escobar](https://github.com/thaisescobarf)
      [Lívia Figueiredo](https://github.com/liviafigueiredof)
-     [Andrezza Resende] (https://github.com/andrezzamg)
+     [Andrezza Resende](https://github.com/andrezzamg)
 
 * UX
    Mentor:
@@ -35,10 +35,10 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
        [Djhonantan Parreira](https://github.com/djhonantanparreira)
 
    Backend:
-     Mentor:
-       NA
-     Junior:
-       [Leandro Thurler](https://github.com/lthurler)
+      Mentor:
+        NA
+      Junior:
+        [Leandro Thurler](https://github.com/lthurler)
    
 * QA
    Mentor:
