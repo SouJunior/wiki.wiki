@@ -21,12 +21,11 @@ Mentor: [Amanda Murta](https://github.com/amandamurta)
    * NA
     
 * Devs
-   Frontend
+   * Frontend
      * Junior: [Djhonantan Parreira](https://github.com/djhonantanparreira), Mentor: NA
 
-   Backend:
-      * Junior:
-        [Leandro Thurler](https://github.com/lthurler), Mentor: NA
+   * Backend:
+     * Junior: [Leandro Thurler](https://github.com/lthurler), Mentor: NA
    
 * QA
   * Junior:
