@@ -37,7 +37,8 @@ Mentor: [Amanda Murta](https://github.com/amandamurta)
 
 </br>
 Board: https://github.com/orgs/SouJunior/projects/36/views/1
-<br/>
+</br>
+
 Reuniões: 
-  Planning = Segundas as 20:30
-  Review/Retro = Sábados as 10:30
+  * Planning = Segundas as 20:30
+  * Review/Retro = Sábados as 10:30
