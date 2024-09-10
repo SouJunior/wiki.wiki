@@ -1,7 +1,7 @@
 
 
 
-**Objetivo:** Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores, que buscam sua inserção no mercado de trabalho, com empresas dispostas a contratarem pessoas com essa senioridade.
+**Objetivo:** Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas dispostas a contratarem pessoas com essa senioridade.
 
 
 
