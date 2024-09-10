@@ -8,11 +8,11 @@ Apresentação do Time:
 ​
 * Agilista/Scrum Master
  
- *  Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
+> Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
 
- * Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
+> Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
 
- * Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/ 
+> Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/ 
 
 
 * APM  
