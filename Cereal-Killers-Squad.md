@@ -7,12 +7,11 @@
 Apresentação do Time:
 ​
 * Agilista/Scrum Master
- 
 > Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
 
 > Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
 
-> Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/ 
+> Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/
 
 
 * APM  
@@ -55,6 +54,9 @@ Apresentação do Time:
 
 > Mentora: Ariadna Morais - https://www.linkedin.com/feed/ - https://github.com/ariadnamorais 
    
+
+
+
 
 **Board:** https://github.com/orgs/SouJunior/projects/3/views/1 
 
