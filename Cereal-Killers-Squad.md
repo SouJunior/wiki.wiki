@@ -9,7 +9,9 @@ Apresentação do Time:
 Agilista/Scrum Master
  
 Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
+
 Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
+
 Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/ 
 
 
@@ -19,6 +21,7 @@ Camila Igne - https://www.linkedin.com/in/camila-igne
 
 Product Growth 
 Gabriel Silva - https://www.linkedin.com/notifications/?filter=all -  https://github.com/gabrielahau 
+
 Mentora: Jessica Castelo Branco Teixeira Azevedo 
 
 
@@ -28,19 +31,25 @@ UX
 
 Frontend: 
 Marley Martins - https://br.linkedin.com/in/marley-martins-206829258 - https://github.com/marleypm16 
+
 João Victor Ragazzi - https://www.linkedin.com/in/jvragazzi/ - https://github.com/jvragazzi 
+
 Mentor: Marcelo Andre 
  
 
 Backend: 
-Gabriel Santana - https://www.linkedin.com/in/gabriel-santana0/ - https://github.com/gapesasi 
+Gabriel Santana - https://www.linkedin.com/in/gabriel-santana0/ - https://github.com/gapesasi
+ 
 Gustavo Nóbrega - https://www.linkedin.com/in/gustavonobregab/ - https://github.com/Gustavonobregab  
+
 Mentor: Winston Spencer Sonnesen - https://github.com/sonnesen 
 
 
 QA:  
 Aline Frecceiro - https://www.linkedin.com/in/alinefrecceiro/ - https://github.com/Aline-Frecceiro 
+
 Isadora Furtado Menezes -  https://www.linkedin.com/in/isadora-furtado/ - https://github.com/isafurtado 
+
 Mentora: Ariadna Morais - https://www.linkedin.com/feed/ - https://github.com/ariadnamorais 
    
 
