@@ -6,7 +6,7 @@
 
 Apresentação do Time:
 ​
-* Agilista/Scrum Master
+*** Agilista/Scrum Master**
 > Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
 
 > Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
@@ -14,21 +14,21 @@ Apresentação do Time:
 > Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/
 
 
-* APM  
+*** APM ** 
 > Camila Igne - https://www.linkedin.com/in/camila-igne 
  
 
-* Product Growth 
+*** Product Growth **
 > Gabriel Silva - https://www.linkedin.com/notifications/?filter=all -  https://github.com/gabrielahau 
 
 > Mentora: Jessica Castelo Branco Teixeira Azevedo 
 
 
-* UX  
+*** UX  **
  
  
 
-* Frontend:
+*** Frontend:**
  
 > Marley Martins - https://br.linkedin.com/in/marley-martins-206829258 - https://github.com/marleypm16 
 
@@ -37,7 +37,7 @@ Apresentação do Time:
 > Mentor: Marcelo Andre 
  
 
-* Backend: 
+*** Backend: **
 
 > Gabriel Santana - https://www.linkedin.com/in/gabriel-santana0/ - https://github.com/gapesasi
  
@@ -46,7 +46,7 @@ Apresentação do Time:
 > Mentor: Winston Spencer Sonnesen - https://github.com/sonnesen 
 
 
-* QA:  
+*** QA:  **
 
 > Aline Frecceiro - https://www.linkedin.com/in/alinefrecceiro/ - https://github.com/Aline-Frecceiro 
 
