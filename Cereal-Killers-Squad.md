@@ -23,8 +23,9 @@
 > Mentora: Jessica Castelo Branco Teixeira Azevedo 
 
 
-* UX  
- 
+* UX
+> 
+> Mentora: Bruna Graziele Duarte
  
 
 * Frontend
