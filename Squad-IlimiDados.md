@@ -1,15 +1,15 @@
-Objetivo geral da Squad:
+# Objetivo geral da Squad:
 Desenvolver produtos de dados como plataformas de dados, dashboards, análises, reports e engenharia de dados. Estruturar, organizar e disponibilizar dados de forma consistente e com boa qualidade para consumo.
 
-Agilista/Scrum Master:
+## Agilista/Scrum Master:
 
-Head: 
+### Head: 
  - Camila Timm - https://www.linkedin.com/in/camilatimm/
 
-Mentora:
+### Mentora:
  - A definir
 
-Juninhos: 
+### Juninhos: 
  - Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
 Desenvolvedores e Mentores
