@@ -12,25 +12,25 @@ Desenvolver produtos de dados como plataformas de dados, dashboards, análises, 
 ### Juninhos: 
  - Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
-Desenvolvedores e Mentores
+## Desenvolvedores 
 
-Frontend:
+### Frontend:
 Não especificado
 
-Backend:
+### Backend:
 Não especificado
 
-Engenharia de Dados:
+## Engenharia de Dados:
 
-Head:
+### Head:
  - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
-Mentores:
+### Mentores:
  - Thiago H Arruda
  - Glayson Silva
  - Amanda Alves
 
-Juniores:
+### Juniores:
  - Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
  - Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
  - Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
@@ -39,29 +39,32 @@ Juniores:
 
 Ferramentas Utilizadas: Python, MySQL
 
-Business Intelligence (BI):
+## Business Intelligence (BI):
 
-Mentor: 
+### Mentor: 
  - Glayson Silva
 
-Juniores: 
+### Juniores: 
  - Ana Carolina
  - Graziele Justina
 
 Ferramentas Utilizadas: Power BI, SQL
 
-QA: Não especificado
+## QA: 
+Head: A Definir
+Mentor: A Definir
+Juniores: A Definir
 
-Board:
+## Board:
 https://github.com/orgs/SouJunior/projects/14
 
-Repositórios do Projeto:
+## Repositórios do Projeto:
 https://github.com/SouJunior/Ilimidados-Dashboards
 
-Time:
+## Time:
 https://github.com/orgs/SouJunior/teams/ilimidados
 
-Reunião:
+## Reunião:
 
 Sprint Planning: Segunda-Feira às 19:00
 Sprint Review e Retrospective: Quinta-Feira às 19:00
