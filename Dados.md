@@ -38,7 +38,8 @@ O BI é uma função voltada para o negócio, focada em criar visualizações, i
 - [Graziele Justina](https://www.linkedin.com/in/grazielejustina/)
 
 ## Reuniões:
-**!BUILDING!**
+- [Sprint Planning](Segunda-Feira as 19:00)
+- [Sprint Review e Retrospective](Quinta-Feira as 19:00)
 
 ## O que o mentor faz?
 - Orientação técnica
