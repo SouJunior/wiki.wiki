@@ -26,7 +26,7 @@ Não especificado
  - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
 ### Mentores:
- - Thiago H Arruda
+ - Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda
  - Glayson Silva
  - Amanda Alves
 
