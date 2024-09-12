@@ -5,7 +5,8 @@ Agilista/Scrum Master:
 
 Head: 
  - Camila Timm - https://www.linkedin.com/in/camilatimm/
-Mentora: A definir
+Mentora:
+ - A definir
 Juninhos: 
  - Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
