@@ -3,7 +3,7 @@
 Objetivo Geral: Criar um site de relacionamento para conectar os mentores com os junior.
 
  Agilidade: 
- Head:      Camila Timm               **Linkedin**: [https://www.linkedin.com/in/camilatimm/]
+ Head:      Camila Timm               **Linkedin**: https://www.linkedin.com/in/camilatimm/
 Agilista:   Isabella França           **Linkedin**: [https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/] **GitHub**[https://github.com/IsabellaF]
                                              
 
