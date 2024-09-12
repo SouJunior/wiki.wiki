@@ -51,9 +51,9 @@ Ferramentas Utilizadas: Python, MySQL
 Ferramentas Utilizadas: Power BI, SQL
 
 ## QA: 
-Head: A Definir
-Mentor: A Definir
-Juniores: A Definir
+### Head: A Definir
+### Mentor: A Definir
+### Juniores: A Definir
 
 ## Board:
 https://github.com/orgs/SouJunior/projects/14
