@@ -66,5 +66,5 @@ https://github.com/orgs/SouJunior/teams/ilimidados
 
 ## Reunião:
 
-Sprint Planning: Segunda-Feira às 19:00
-Sprint Review e Retrospective: Quinta-Feira às 19:00
+### Sprint Planning: Segunda-Feira às 19:00
+### Sprint Review e Retrospective: Quinta-Feira às 19:00
