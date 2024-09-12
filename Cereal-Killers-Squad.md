@@ -24,7 +24,8 @@
 
 
 * UX
-> 
+> Liliane Soares - https://www.linkedin.com/in/soareslil/ - https://github.com/soareslil
+
 > Mentora: Bruna Graziele Duarte
  
 
