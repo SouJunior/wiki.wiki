@@ -5,6 +5,7 @@ Principais temas abordados:
 * Definição de processos entre verticais.
 * Mentoria dos mentores do projeto.
 * Acompanhamento das métricas do projeto.
+* Votar nos temas do propostos pelo CEO.
 
 Verticais: 
 * Produtos
@@ -21,3 +22,16 @@ REUNIÕES:
 1 Reunião mensal toda a segunda segunda-feira de cada mês
 
 ATIVIDADES:
+Definir vide Head.  
+
+Dia a dia:  
+* Responder no grupo de head do discord.
+* Responder mentores no discord.
+
+Reuniões de planejamento.  
+* demonstrar os planejamentos.
+
+Reuniões de Status.
+* demonstrar resultados
+
+1:1 com mentores.
