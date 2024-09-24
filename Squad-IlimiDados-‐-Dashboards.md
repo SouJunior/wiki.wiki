@@ -32,9 +32,13 @@ Mentores:
 
 Juniores:
 > Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
+
 > Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
+
 > Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
+
 > Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
+
 > Ana Carolina
 
 Ferramentas Utilizadas: Python, MySQL
