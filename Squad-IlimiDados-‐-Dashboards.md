@@ -18,7 +18,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 * UX
 
-> A definir
+> Samara Costa - http://linkedin.com/in/samara-costahm | https://github.com/samycosta1
 
 * Frontend:
 
