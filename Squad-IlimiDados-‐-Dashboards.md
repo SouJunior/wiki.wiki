@@ -4,7 +4,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
-> Daphane Godinho
+> Daphane Godinho - https://www.linkedin.com/in/daphane-da-cruz-e-silva-godinho-62440518a/
 
 > Mentora: Camila Timm - https://www.linkedin.com/in/camilatimm/
 
