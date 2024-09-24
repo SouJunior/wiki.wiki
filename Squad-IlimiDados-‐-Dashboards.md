@@ -10,7 +10,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 * APM
 
-> A definir
+> Drew Rosa - https://www.linkedin.com/in/drewroza/ | https://github.com/Drewroza
 
 * Product Growth
 
@@ -20,7 +20,11 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Samara Costa - http://linkedin.com/in/samara-costahm | https://github.com/samycosta1
 
+> Shaddai Muriel - https://www.linkedin.com/in/shaddaimuriel/ | https://github.com/shaddaimuriel
+
 > Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
+
+> Mentor: Leonardo Abreu
 
 * Frontend:
 
