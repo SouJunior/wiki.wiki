@@ -34,8 +34,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 * Dados
 
-> Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
-
 > Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
 
 > Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
@@ -48,7 +46,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Amanda Alves
 
-> Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva
+> Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
 * QA: 
 
