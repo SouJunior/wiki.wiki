@@ -2,13 +2,11 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 * Agilista/Scrum Master:
 
-> Camila Timm - https://www.linkedin.com/in/camilatimm/
-
 > Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
 > Daphane Godinho
 
-> Mentor: A definir
+> Mentora: Camila Timm - https://www.linkedin.com/in/camilatimm/
 
 * APM
 
