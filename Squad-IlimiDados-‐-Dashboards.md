@@ -1,4 +1,3 @@
-# Objetivo geral da Squad:
 Desenvolver produtos de dados como plataformas de dados, dashboards, análises, reports e engenharia de dados. Estruturar, organizar e disponibilizar dados de forma consistente e com boa qualidade para consumo.
 
 ## Agilista/Scrum Master:
