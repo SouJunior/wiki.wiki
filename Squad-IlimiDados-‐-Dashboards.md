@@ -2,45 +2,41 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 * Agilista/Scrum Master:
 
-Head: 
-
 > Camila Timm - https://www.linkedin.com/in/camilatimm/
-
-Mentora:
-
-> A definir
-
-Juninhos: 
 
 > Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 
 > Daphane Godinho
 
-* Desenvolvedores 
+> Mentor: A definir
 
-Frontend:
-
-> A definir
-
-Backend:
+* APM
 
 > A definir
 
-* Engenharia de Dados:
+* Product Growth
 
-Head:
+> A definir
+
+* UX
+
+> A definir
+
+* Frontend:
+
+> A definir
+
+* Backend:
+
+> A definir
+
+* QA
+
+> A definir
+
+* Dados
 
 > Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
-
-Mentores:
-
-> Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda
-
-> Glayson Silva
-
-> Amanda Alves
-
-Juniores:
 
 > Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
 
@@ -52,21 +48,9 @@ Juniores:
 
 > Ana Carolina
 
-Ferramentas Utilizadas: Python, MySQL
+> Amanda Alves
 
-* Business Intelligence (BI):
-
-Mentor: 
-
-> Glayson Silva
-
-### Juniores: 
-
-> Ana Carolina
-
-> Graziele Justina
-
-Ferramentas Utilizadas: Power BI, SQL
+Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva
 
 * QA: 
 
@@ -76,20 +60,10 @@ Ferramentas Utilizadas: Power BI, SQL
 
 > Juniores: A Definir
 
-* Board:
+* Board: https://github.com/orgs/SouJunior/projects/14
 
-> https://github.com/orgs/SouJunior/projects/14
+* Repositórios do Projeto: https://github.com/SouJunior/Ilimidados-Dashboards
 
-* Repositórios do Projeto:
+* Time: https://github.com/orgs/SouJunior/teams/ilimidados
 
-> https://github.com/SouJunior/Ilimidados-Dashboards
-
-* Time:
-
-> https://github.com/orgs/SouJunior/teams/ilimidados
-
-* Reunião:
-
-> Sprint Planning: Segunda-Feira às 19:00
-
-> Sprint Review e Retrospective: Quinta-Feira às 19:00
+* Reunião: Sprint Planning: Segunda-Feira às 19:00 e Sprint Review e Retrospective: Quinta-Feira às 19:00
