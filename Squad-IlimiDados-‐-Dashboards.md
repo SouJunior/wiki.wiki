@@ -12,10 +12,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Drew Rosa - https://www.linkedin.com/in/drewroza/ | https://github.com/Drewroza
 
-* Product Growth
-
-> A definir
-
 * UX
 
 > Samara Costa - http://linkedin.com/in/samara-costahm | https://github.com/samycosta1
@@ -25,14 +21,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 > Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
 
 > Mentor: Leonardo Abreu
-
-* Frontend:
-
-> A definir
-
-* Backend:
-
-> A definir
 
 * Dados
 
@@ -44,16 +32,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Amanda Alves - https://github.com/Amandlsp | https://www.linkedin.com/in/amandaalvespacheco/ 
 
-
 > Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva - https://www.linkedin.com/in/glayson-silva-38524890/ | https://github.com/glaysonbk  - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
-
-* QA: 
-
-> Head: A Definir
-
-> Mentor: A Definir
-
-> Juniores: A Definir
 
 * Board: https://github.com/orgs/SouJunior/projects/14
 
