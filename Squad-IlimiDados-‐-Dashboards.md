@@ -20,11 +20,11 @@ Juninhos:
 
 Frontend:
 
-> Não especificado
+> A definir
 
 Backend:
 
-> Não especificado
+> A definir
 
 * Engenharia de Dados:
 
