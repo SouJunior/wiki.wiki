@@ -46,9 +46,10 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
 
-> Ana Carolina
+> Ana Carolina - https://github.com/CarolinaVivian
 
-> Amanda Alves
+> Amanda Alves - https://github.com/Amandlsp | https://www.linkedin.com/in/amandaalvespacheco/ 
+
 
 > Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva - https://www.linkedin.com/in/glayson-silva-38524890/ | https://github.com/glaysonbk  - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
