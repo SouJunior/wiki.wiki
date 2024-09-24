@@ -38,8 +38,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
 
-> Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
-
 > Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
 
 > Ana Carolina - https://github.com/CarolinaVivian
