@@ -20,6 +20,8 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Samara Costa - http://linkedin.com/in/samara-costahm | https://github.com/samycosta1
 
+> Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
+
 * Frontend:
 
 > A definir
@@ -39,8 +41,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 > Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
 
 > Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
-
-> Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
 
 > Ana Carolina
 
