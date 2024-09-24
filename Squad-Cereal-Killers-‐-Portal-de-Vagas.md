@@ -6,15 +6,15 @@
 
 
 * Agilista/Scrum Master
-> Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ 
+> Myrella da S. Pinto - https://www.linkedin.com/in/mysilva/ - Github: não possui
 
-> Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ 
+> Robison Emmanuel  - https://www.linkedin.com/in/robisonartur/ - Github: não possui
 
-> Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/
+> Mentor: Emerson Silva - https://www.linkedin.com/in/emnsilva/ 
 
 
 * APM  
-> Camila Igne - https://www.linkedin.com/in/camila-igne 
+> Camila Igne - https://www.linkedin.com/in/camila-igne - Github: não possui
  
 
 * Product Growth 
