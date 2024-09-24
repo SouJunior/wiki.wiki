@@ -34,10 +34,6 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > A definir
 
-* QA
-
-> A definir
-
 * Dados
 
 > Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
