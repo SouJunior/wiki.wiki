@@ -12,59 +12,59 @@ Juninhos:
 > Gabriel Pimenta - https://www.linkedin.com/in/gabriel-pimenta-293202232
 > Daphane Godinho
 
-## Desenvolvedores 
+* Desenvolvedores 
 
-### Frontend:
-Não especificado
+Frontend:
+> Não especificado
 
-### Backend:
-Não especificado
+Backend:
+> Não especificado
 
-## Engenharia de Dados:
+* Engenharia de Dados:
 
-### Head:
- - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
+Head:
+> Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
-### Mentores:
- - Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda
- - Glayson Silva
- - Amanda Alves
+Mentores:
+> Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda
+> Glayson Silva
+> Amanda Alves
 
-### Juniores:
- - Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
- - Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
- - Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
- - Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
- - Ana Carolina
+Juniores:
+> Giovani Ribeiro - https://www.linkedin.com/in/giovani-ribeirob | https://github.com/G1chesss
+> Gabriel Moscarde - https://www.linkedin.com/in/moscarde/
+> Patrícia Queiroz - https://www.linkedin.com/in/patricia-queiroz-67467921a/
+> Graziele Justina - https://www.linkedin.com/in/grazielejustina/ | https://github.com/grazielejustina
+> Ana Carolina
 
 Ferramentas Utilizadas: Python, MySQL
 
-## Business Intelligence (BI):
+* Business Intelligence (BI):
 
-### Mentor: 
- - Glayson Silva
+Mentor: 
+> Glayson Silva
 
 ### Juniores: 
- - Ana Carolina
- - Graziele Justina
+> Ana Carolina
+> Graziele Justina
 
 Ferramentas Utilizadas: Power BI, SQL
 
-## QA: 
-### Head: A Definir
-### Mentor: A Definir
-### Juniores: A Definir
+* QA: 
+> Head: A Definir
+> Mentor: A Definir
+> Juniores: A Definir
 
-## Board:
-https://github.com/orgs/SouJunior/projects/14
+* Board:
+> https://github.com/orgs/SouJunior/projects/14
 
-## Repositórios do Projeto:
-https://github.com/SouJunior/Ilimidados-Dashboards
+* Repositórios do Projeto:
+> https://github.com/SouJunior/Ilimidados-Dashboards
 
-## Time:
-https://github.com/orgs/SouJunior/teams/ilimidados
+* Time:
+> https://github.com/orgs/SouJunior/teams/ilimidados
 
-## Reunião:
+* Reunião:
 
-### Sprint Planning: Segunda-Feira às 19:00
-### Sprint Review e Retrospective: Quinta-Feira às 19:00
+> Sprint Planning: Segunda-Feira às 19:00
+> Sprint Review e Retrospective: Quinta-Feira às 19:00
