@@ -46,7 +46,7 @@ Objetivo: Desenvolver produtos de dados como plataformas de dados, dashboards, a
 
 > Amanda Alves
 
-> Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
+> Mentores: Thiago H Arruda - https://www.linkedin.com/in/thiago-henrique-reis-arruda/ | https://github.com/ThiagoHArruda - Glayson Silva - https://www.linkedin.com/in/glayson-silva-38524890/ | https://github.com/glaysonbk  - Pedro Fogaça - https://www.linkedin.com/in/pedrohfogacas/
 
 * QA: 
 
