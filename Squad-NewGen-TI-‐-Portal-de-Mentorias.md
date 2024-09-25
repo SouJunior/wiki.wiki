@@ -1,15 +1,16 @@
 
 
->  **Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
+>**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
-> **Agilidade**
+>**Agilidade**
 
->  **Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
->  **APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
+>**Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
+
+>**APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
 Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
->   **Frontend**       
+>**Frontend**       
 >  *  Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
 
 >    **Backend** 
