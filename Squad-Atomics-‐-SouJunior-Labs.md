@@ -11,7 +11,7 @@
 
 > [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral) - [LinkedIn](https://www.linkedin.com/in/jhonatancostaamaral/)
  
-> Mentor: [João Pampolha](https://github.com/joaopampolha)
+> Mentor: [João Pampolha](https://github.com/joaopampolha) - [LinkedIn](https://www.linkedin.com/in/joaopampolha/)
 
 * PM
 
@@ -21,7 +21,7 @@
 
 > [Andrezza Resende](https://github.com/andrezzamg) 
 
-> Mentor: [Amanda Murta](https://github.com/amandamurta)
+> Mentor: [Amanda Murta](https://github.com/amandamurta) - [LinkedIn](https://www.linkedin.com/in/amurta/)
 
 
 * UX
@@ -30,7 +30,7 @@
     
 * Frontend
 
-> [Djhonantan Parreira](https://github.com/djhonantanparreira)
+> [Djhonantan Parreira](https://github.com/djhonantanparreira) - [LinkedIn](https://www.linkedin.com/in/djhonantanparreira/)
  
 > Mentor: Deivison
 
