@@ -12,9 +12,9 @@ Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 >Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
 
 >**Backend** 
->**Mentor:** Thiago 
+>**Mentor:** Thiago (não possui)
 
-> **Portal de Mentorias:** 
+>**Portal de Mentorias:** 
 >**Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
   
 > **QA**   
@@ -22,11 +22,11 @@ Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 >Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
 >Gabriele Ferreira LinkedIn: https://www.linkedin.com/in/mgabrielef/GitHub: https://github.com/mgabrielef/
 
-> **Board:** https://github.com/orgs/SouJunior/projects/11/views/1
+>**Board:** https://github.com/orgs/SouJunior/projects/11/views/1
 
-> **Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
+>**Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
 
-> **Reunião: Data e hora das cerimônias** **Planning NewGen TI:** A cada segunda-feira quinzenalmente. **Review|Retro NewGen TI:** A cada quinta feira quinzenalmente. Ambiente|Local das cerimônias: **Reunião 03 no Discord.** 
+>**Reunião: Data e hora das cerimônias** **Planning NewGen TI:** A cada segunda-feira quinzenalmente. **Review|Retro NewGen TI:** A cada quinta feira quinzenalmente. Ambiente|Local das cerimônias: **Reunião 03 no Discord.** 
                             
 
 
