@@ -1,6 +1,6 @@
 
 
-A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em participar da  SouJunior.
+**Objetivo:** A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em participar da  SouJunior.
 
  com o intuito principal de fortalecer e aumentar o background profissional, a iniciativa  SouJunior Labs surgiu como forma de atender esta demanda.  Como missão de incentivar o desenvolvimento de novos produtos e contribuir com o crescimento profissional dos membros, o core business do Labs é promover um ambiente dinâmico, colaborativo e voluntário para a concepção de novos produtos.
 
@@ -47,12 +47,10 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
 > NA
 
 
-Board: https://github.com/orgs/SouJunior/projects/36/views/1
+**Board**: https://github.com/orgs/SouJunior/projects/36/views/1
 
-Reuniões: 
-  * Planning = Segundas as 20:30
-  * Review/Retro = Sábados as 10:30
-
+**Reuniões**: Segundas e Sextas as 20:30
+  
 
 
 ​
