@@ -29,7 +29,7 @@ Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
 >**Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
 
->**Reunião: Data e hora das cerimônias** **Planning NewGen TI:** A cada segunda-feira quinzenalmente. **Review|Retro NewGen TI:** A cada quinta feira quinzenalmente. Ambiente|Local das cerimônias: **Reunião 03 no Discord.** 
+>**Reunião: Segunda-feira | Quinta feira quinzenalmente. Horário: 20h00 
                             
 
 
