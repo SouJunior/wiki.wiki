@@ -2,26 +2,26 @@
 
 >  **Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
-> > **Agilidade**
+> **Agilidade**
 
 
 
- > > * * **Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
-> > > > * * **APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
+> * * **Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
+> * * **APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
 Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
-> >   **Frontend**       
-> > > > * *  Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
+>   **Frontend**       
+> * *  Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
 
-> >    **Backend** 
-> > > > * *    **Mentor:** Thiago 
+>    **Backend** 
+> * *    **Mentor:** Thiago 
 
-> >   **Portal de Mentorias:** 
-> > > > * *    **Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
+>   **Portal de Mentorias:** 
+> * *    **Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
   
-> > **QA**   
-> > > > * * **Head:**       Juliana Martins **Linkedin**:  https://www.linkedin.com/in/juliana-martins-ribeiro/
+> **QA**   
+> * * **Head:**       Juliana Martins **Linkedin**:  https://www.linkedin.com/in/juliana-martins-ribeiro/
 > > > > * * **Mentor:** Heitor Rosani **Linkedin**:  https://www.linkedin.com/in/heitor-rosani/                                                      
 Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
 
