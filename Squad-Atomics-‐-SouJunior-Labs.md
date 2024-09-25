@@ -8,36 +8,43 @@ A SouJunior Labs surgiu para suprir a grande demanda de Juniores interessados em
 * Tech Lead
 
 * Scrum Master
-   * Junior: [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral), 
-   * Mentor: [João Pampolha](https://github.com/joaopampolha)
+
+> [Jhonatan Costa Amaral](https://github.com/jhonatancostaamaral) - [LinkedIn](https://www.linkedin.com/in/jhonatancostaamaral/)
+ 
+> Mentor: [João Pampolha](https://github.com/joaopampolha)
 
 * PM
-   * Junior: [Thais Escobar](https://github.com/thaisescobarf), [Lívia Figueiredo](https://github.com/liviafigueiredof), [Andrezza Resende](https://github.com/andrezzamg) 
 
-   * Mentor: 
-             [Amanda Murta](https://github.com/amandamurta)
+> [Thais Escobar](https://github.com/thaisescobarf) - [LinkedIn](https://www.linkedin.com/in/thais-escobar/)
+
+> [Lívia Figueiredo](https://github.com/liviafigueiredof)
+
+> [Andrezza Resende](https://github.com/andrezzamg) 
+
+> Mentor: [Amanda Murta](https://github.com/amandamurta)
+
 
 * UX
-   * Junior:
-     NA
-    
-* Devs
-   * Frontend
-     * Junior: [Djhonantan Parreira](https://github.com/djhonantanparreira), 
-     * Mentor: NA
 
-   * Backend:
-     * Junior: [Leandro Thurler](https://github.com/lthurler), 
-     * Mentor: NA
+> [Maxwell](https://github.com/maxweu)
+    
+* Frontend
+
+> [Djhonantan Parreira](https://github.com/djhonantanparreira)
+ 
+> Mentor: Deivison
+
+* Backend:
+
+> [Leandro Thurler](https://github.com/lthurler)
+ 
+> Mentor: NA
    
 * QA
-  * Junior:
-     NA
+> NA
  
 * DevOps
-   * Junior:
-     NA
-
+> NA
 
 
 Board: https://github.com/orgs/SouJunior/projects/36/views/1
@@ -45,3 +52,7 @@ Board: https://github.com/orgs/SouJunior/projects/36/views/1
 Reuniões: 
   * Planning = Segundas as 20:30
   * Review/Retro = Sábados as 10:30
+
+
+
+​
