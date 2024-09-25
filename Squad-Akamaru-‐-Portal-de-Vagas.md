@@ -8,7 +8,7 @@ Agilidade
 
     Taciane França Condack - Linkedin : https://www.linkedin.com/in/tacianecondack/ - Github: Não Possui
                    
-    Mentor: Não Possui
+    Mentor: a definir
 
 APM
     Luiz Guilherme França - Linkedin: https://www.linkedin.com/in/luizguilhermefranca - GitHub: Não possui
