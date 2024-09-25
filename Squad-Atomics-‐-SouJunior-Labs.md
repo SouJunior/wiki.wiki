@@ -19,7 +19,7 @@
 
 > [Lívia Figueiredo](https://github.com/liviafigueiredof)
 
-> [Andrezza Resende](https://github.com/andrezzamg) 
+> [Andrezza Resende](https://github.com/andrezzamg) - [LinkedIn](https://www.linkedin.com/in/andrezza-resende-zenith/)
 
 > Mentor: [Amanda Murta](https://github.com/amandamurta) - [LinkedIn](https://www.linkedin.com/in/amurta/)
 
