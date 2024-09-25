@@ -5,8 +5,8 @@
 > > **Agilidade**
 
 
-> > > > * *  **Head:** Camila Timm **Linkedin**: https://www.linkedin.com/in/camilatimm/
-> > > > * * **Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
+
+ > > * * **Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
 > > > > * * **APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
 Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
