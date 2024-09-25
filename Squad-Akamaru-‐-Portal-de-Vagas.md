@@ -51,5 +51,3 @@ Mentor: Eduardo Hessel - Linkedin: https://www.linkedin.com/in/eduardohessel/
 Quadro: https://github.com/orgs/SouJunior/projects/3
 
 Reuniões: Segundas e quintas-feiras às 19:00 (quinzenalmente) / Quartas- feiras às 19:30 (semanalmente)
-
-​
