@@ -2,25 +2,28 @@
 
 >**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
->**Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
+> **Agilista:**   
+>Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
 
->**APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
+>**APM:** 
+>**Mentor:** Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
 Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
->**Frontend**       
->Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
+> **Frontend**  
+>**Mentor:** Ricardo Lima - Github: https://github.com/limaricardo    
+>Hudson Viana - https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
 
->**Backend** 
->**Mentor:** Thiago (não possui)
+> **Backend** 
+>**Mentor:** Thiago - Linkedin (não possui) Github (não possui)
 
 >**Portal de Mentorias:** 
->**Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
+>**Mentor:**  João Gabriel Ferreira - https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
   
 > **QA**   
->**Mentor:** Heitor Rosani **Linkedin**:  https://www.linkedin.com/in/heitor-rosani/                                                      
->Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
->Gabriele Ferreira LinkedIn: https://www.linkedin.com/in/mgabrielef/GitHub: https://github.com/mgabrielef/
+>**Mentor:** Heitor Rosani - https://www.linkedin.com/in/heitor-rosani/                                                      
+>Mayra Comelli - https://www.linkedin.com/in/mayracomelli/
+>Gabriele Ferreira - https://www.linkedin.com/in/mgabrielef/GitHub: https://github.com/mgabrielef/
 
 >**Board:** https://github.com/orgs/SouJunior/projects/11/views/1
 
