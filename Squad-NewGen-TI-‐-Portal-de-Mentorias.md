@@ -3,12 +3,12 @@
 >**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
 > * **Agilista:**   
->Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ GitHub: https://github.com/IsabellaF
+>Isabella França - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ GitHub: https://github.com/IsabellaF
 
 >* **APM:** 
->**Mentor:** Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ GitHub: https://github.com/DanielDefault1     
-Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
-Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
+>**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ GitHub: https://github.com/DanielDefault1     
+Lorena Carvalho - https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
+Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/
 
 >* **Frontend:**  
 >**Mentor:** Ricardo Lima -https://www.linkedin.com/in/ricardo-pereira-lima/  Github: https://github.com/limaricardo    
