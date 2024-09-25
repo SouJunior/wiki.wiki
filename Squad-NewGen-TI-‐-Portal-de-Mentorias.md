@@ -11,7 +11,7 @@ Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
 >* **Frontend:**  
->**Mentor:** Ricardo Lima - Github: https://github.com/limaricardo    
+>**Mentor:** Ricardo Lima -https://www.linkedin.com/in/ricardo-pereira-lima/  Github: https://github.com/limaricardo    
 >Hudson Viana - https://www.linkedin.com/in/hudson-viana/  GitHub https://github.com/hudson-viana
 
 >* **Backend:** 
