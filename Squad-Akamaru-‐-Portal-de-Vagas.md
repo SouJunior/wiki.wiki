@@ -24,7 +24,7 @@ Front-end
 
     Vanilo dos Santos Ferreira - Linkedin: https://www.linkedin.com/in/vanilo-ferreira/ -   Github: https://github.com/vanilo-ferreira
 
-Mentor: Van Reis
+Mentora: Van Reis
 
 Back-end
   Leticia Zalasik - Linkedin: https://www.linkedin.com/in/leticiazalasik/  -  Github: https://github.com/leticiazalasik
