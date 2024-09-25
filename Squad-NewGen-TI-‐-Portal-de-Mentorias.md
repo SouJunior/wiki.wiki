@@ -2,8 +2,6 @@
 
 >**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
->**Agilidade**
-
 >**Agilista:**   Isabella França **Linkedin**: https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ **GitHub**: https://github.com/IsabellaF
 
 >**APM:** **Mentor:**   Daniel Yehoshua **Linkedin**: https://www.linkedin.com/in/danielyehoshua/ **GitHub**: https://github.com/DanielDefault1     
@@ -11,17 +9,17 @@ Lorena Carvalho **Linkedin**: https://www.linkedin.com/in/lorena-carvalho-4a5444
 Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
 >**Frontend**       
->  *  Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
+>Hudson Viana    **Linkedin**: https://www.linkedin.com/in/hudson-viana/  **GitHub** https://github.com/hudson-viana
 
->    **Backend** 
-> * *    **Mentor:** Thiago 
+>**Backend** 
+>**Mentor:** Thiago 
 
->   **Portal de Mentorias:** 
-> * *    **Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
+> **Portal de Mentorias:** 
+>**Mentor:**  João Gabriel Ferreira  **Linkedin**:https://www.linkedin.com/in/jgsferreira/    **GitHub**: https://github.com/ogabrieljoao
   
 > **QA**   
-> **Mentor:** Heitor Rosani **Linkedin**:  https://www.linkedin.com/in/heitor-rosani/                                                      
->   Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
+>**Mentor:** Heitor Rosani **Linkedin**:  https://www.linkedin.com/in/heitor-rosani/                                                      
+>Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
 
 > **Board:** https://github.com/orgs/SouJunior/projects/11/views/1
 
