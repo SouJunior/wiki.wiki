@@ -1,6 +1,6 @@
 
 
-Objetivo : 
+Objetivo : Criação e manutenção do site. 
 
 Tech Lead -
 
