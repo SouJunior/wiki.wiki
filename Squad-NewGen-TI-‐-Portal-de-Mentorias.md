@@ -29,7 +29,7 @@ Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 
 >**Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
 
->**Reunião: Segunda-feira | Quinta feira quinzenalmente. Horário: 20h00 
+>**Reunião:** Segunda-feira | Quinta feira quinzenalmente. Horário: 20h00 
                             
 
 
