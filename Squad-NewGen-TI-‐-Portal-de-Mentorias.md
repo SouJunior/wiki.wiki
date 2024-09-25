@@ -20,6 +20,7 @@ Jonathan Spada  **Linkedin**: https://www.linkedin.com/in/jonathan-spada/
 > **QA**   
 >**Mentor:** Heitor Rosani **Linkedin**:  https://www.linkedin.com/in/heitor-rosani/                                                      
 >Mayra Comelli **Linkedin**:  https://www.linkedin.com/in/mayracomelli/
+>Gabriele Ferreira LinkedIn: https://www.linkedin.com/in/mgabrielef/GitHub: https://github.com/mgabrielef/
 
 > **Board:** https://github.com/orgs/SouJunior/projects/11/views/1
 
