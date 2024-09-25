@@ -17,7 +17,7 @@ APM
  
     Giselle Pessanha  -  Linkedin: https://www.linkedin.com/in/giselle-pessanha/  -  Github: Não Possui
 
-Mentor: Adriano Laurindo - Lnkedin: https://www.linkedin.com/in/adrianolaurindo/  - Github: Github: https://github.com/adrianoplaurindo
+    Mentor: Adriano Laurindo - Lnkedin: https://www.linkedin.com/in/adrianolaurindo/  - Github: Github: https://github.com/adrianoplaurindo
 
 
 Front-end
