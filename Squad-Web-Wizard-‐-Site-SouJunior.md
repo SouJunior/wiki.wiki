@@ -1,10 +1,12 @@
-
-
 Objetivo : Criação e manutenção do site. 
 
 Tech Lead -
 
-Scrum Master - Mariana, Flávio e Marilene. 
+Scrum Master - Mariana https://www.linkedin.com/in/mariana-montenegro-7a661b15a/
+
+Flávio https://www.linkedin.com/in/flaviosinfroni/
+
+Marilene https://www.linkedin.com/in/marilene-arquimimo-santos/
 
 PM:
 
@@ -26,29 +28,36 @@ https://www.linkedin.com/in/sabrina-miranda-in
 *LInkedin*
 https://www.linkedin.com/in/kethrin-weiss-38b785277/
 
-QA:
+QA-
 
+IsaacMeneguini (Mentor)
 https://www.linkedin.com/in/isaac-meneguini-a96200295 
 
-IsaacMeneguini (Mentor QA)
-
-
+CryslaineGomes 
 https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 
 
-CryslaineGomes (QA )
 
-Dev Front End:
+Dev Front End-
 
-/hiagomu (Front-end)
+/hiagomu 
 https://www.linkedin.com/in/hiago-murilo/
 
- 
-UX 
+Dev Back End- 
 
-Devs
- 
 
-DevOps
+Caique Fernandes | DeV- Back-End
+
+https://www.linkedin.com/in/caique-lima-developer/
+
+Guilherme Henrique | DeV - Back-End
+
+Gabriel | DeV - Mentor Back-End
+
+ 
+UX -
+Jayne 
+https://www.linkedin.com/in/vianajx/
+
 
 Boards :https://github.com/orgs/SouJunior/projects/9
 
