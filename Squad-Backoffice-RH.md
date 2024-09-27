@@ -1,22 +1,32 @@
 
 Objetivo: 
 
-**### Agilidade:**
+
+### **AGILIDADE**
 Caio Sandim - Agilista @Caio Sandim 
+
 Maria Eugênia - Agilista @Maria Eugênia 
+
 MENTOR : JUAN SAAVEDRA
 
-## **Produto:**
+### **PRODUTO**
 ZenithCarla - APM @zenithcarla 
+
 João - APM @João Flávio Nunes Carvalho 
 
 Mentor: VANESSA
 
-**### UXDesigners:**
+**### UX/DESIGNERS**
+
 Rilary - UX @Rilary Leppos 
+
 Stefany - UX @Stéfany Würzius Pereira 
 
-**### Desenvolvimento:**
+
+### **DESIGNERS**
+
 Pedro Barbas - Front-end @Pedro Barbas 
+
 Cecília Perles - Back-end @Cecília 
+
 Isael D Júnior - Back-end @Isael D Junior 
