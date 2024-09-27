@@ -1,7 +1,33 @@
 
+Objetivo: 
 
-Objetivo : Tech Lead Scrum Master PM UX Devs QA DevOps
+Agilista/Scrum Master
 
-Boards :
+Caio Sandim 
 
-Time :
+APM
+
+Product Growth
+
+Mentor
+
+UX
+
+Mentora
+Frontend
+
+
+
+Mentor: 
+
+Backend
+Mentor: 
+
+QA
+
+Mentora: 
+
+Board: 
+
+Reuniões: 
+
