@@ -17,7 +17,7 @@
 
 > [Thais Escobar](https://github.com/thaisescobarf) - [LinkedIn](https://www.linkedin.com/in/thais-escobar/)
 
-> [Lívia Figueiredo](https://github.com/liviafigueiredof)
+> [Lívia Figueiredo](https://github.com/liviafigueiredof) - [LinkedIn](https://www.linkedin.com/in/livia-figueiredo)
 
 > [Andrezza Resende](https://github.com/andrezzamg) - [LinkedIn](https://www.linkedin.com/in/andrezza-resende-zenith/)
 
@@ -36,7 +36,7 @@
 
 * Backend:
 
-> [Leandro Thurler](https://github.com/lthurler)
+> [Leandro Thurler](https://github.com/lthurler) - [LinkedIn](https://www.linkedin.com/in/leandro-thurler/)
  
 > Mentor: NA
    
