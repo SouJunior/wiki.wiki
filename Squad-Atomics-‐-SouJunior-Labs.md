@@ -32,7 +32,7 @@
 
 > [Djhonantan Parreira](https://github.com/djhonantanparreira) - [LinkedIn](https://www.linkedin.com/in/djhonantanparreira/)
  
-> Mentor: Deivison
+> Mentor: [Deivison](https://github.com/deivisonpimentel) - [LinkedIn](https://www.linkedin.com/in/deivisonpimentel) 
 
 * Backend:
 
