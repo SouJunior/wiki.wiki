@@ -1,5 +1,7 @@
+informação do produto 
 
 Objetivo: 
+
 
 
 ### **AGILIDADE**
@@ -30,3 +32,6 @@ Pedro Barbas - Front-end @Pedro Barbas
 Cecília Perles - Back-end @Cecília 
 
 Isael D Júnior - Back-end @Isael D Junior 
+
+
+### **Definition of done:**
