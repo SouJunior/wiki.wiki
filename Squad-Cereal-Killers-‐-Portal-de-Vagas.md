@@ -20,7 +20,7 @@
 * Product Growth 
 > Gabriel Silva - https://www.linkedin.com/in/gabriel-silvag/ - https://github.com/gabrielahau 
 
-> Mentora: Jessica Castelo Branco Teixeira Azevedo 
+> Mentora: Jessica Castelo Branco Teixeira Azevedo - https://www.linkedin.com/in/jessica-castelo-branco-18461387/
 
 
 * UX
