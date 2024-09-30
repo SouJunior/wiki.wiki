@@ -22,7 +22,13 @@ REUNIÕES:
 1 Reunião mensal toda a segunda segunda-feira de cada mês
 
 ATIVIDADES:
-Definir vide Head.  
+* Definir vice Head.  
+* Definição de processos internos da verticais.
+* Decidir sobre entrada dos Mentores.
+* Encontro mensal para passagem de conhecimento sobre um tema relevante da área.
+* Boas-vindas aos novos membros
+* Apresentação de novas regras 
+* PDI com mentores.
 
 Dia a dia:  
 * Responder no grupo de head do discord.
@@ -33,5 +39,3 @@ Reuniões de planejamento.
 
 Reuniões de Status.
 * demonstrar resultados
-
-1:1 com mentores.
