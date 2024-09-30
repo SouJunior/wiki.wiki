@@ -3,7 +3,7 @@ Time: https://github.com/orgs/SouJunior/teams/heads
 Principais responsabilidades:
 * Estratégia da organização.
 * Definição de processos entre verticais.
-* Mentoria dos [mentores](https://github.com/SouJunior/wiki/wiki/Mentores) do projeto.
+* Mentoria dos [Mentores](https://github.com/SouJunior/wiki/wiki/Mentores) do projeto.
 * Acompanhamento das métricas do projeto.
 * Votar nos temas do propostos pelo CEO.
 
@@ -24,10 +24,10 @@ REUNIÕES:
 ATIVIDADES:
 * Definir vice Head. Atividade exclusiva do Head. 
 * Definição de processos internos da verticais.
-* Recrutamento dos Mentores.
+* Recrutamento dos [Mentores](https://github.com/SouJunior/wiki/wiki/Mentores).
 * Encontro mensal para passagem de conhecimento sobre um tema relevante da vertical.
-* Boas-vindas aos novos membros
-* Apresentação de novas regras 
+* Acolhimento aos novos membros.
+* Apresentação de novas regras. 
 * PDI com mentores.
 
 ESTRUTURA: 
