@@ -1,6 +1,6 @@
 Time: https://github.com/orgs/SouJunior/teams/heads
 
-Principais temas abordados:
+Principais responsabilidades:
 * Estratégia da organização.
 * Definição de processos entre verticais.
 * Mentoria dos mentores do projeto.
@@ -19,23 +19,19 @@ Verticais:
 * Tech Recruiter
 
 REUNIÕES:
-1 Reunião mensal toda a segunda segunda-feira de cada mês
+* Reunião mensal toda a segunda segunda-feira de cada mês.
 
 ATIVIDADES:
-* Definir vice Head.  
+* Definir vice Head. Atividade exclusiva do Head. 
 * Definição de processos internos da verticais.
-* Decidir sobre entrada dos Mentores.
-* Encontro mensal para passagem de conhecimento sobre um tema relevante da área.
+* Recrutamento dos Mentores.
+* Encontro mensal para passagem de conhecimento sobre um tema relevante da vertical.
 * Boas-vindas aos novos membros
 * Apresentação de novas regras 
 * PDI com mentores.
 
-Dia a dia:  
-* Responder no grupo de head do discord.
-* Responder mentores no discord.
-
-Reuniões de planejamento.  
-* demonstrar os planejamentos.
-
-Reuniões de Status.
-* demonstrar resultados
+ESTRUTURA: 
+* 1 Head
+* 1 Vice Head
+* Mentores conforme quantidade de Juniors.
+* Juniors conforme quantidade de Produtos.
