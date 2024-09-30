@@ -3,7 +3,7 @@ Time: https://github.com/orgs/SouJunior/teams/heads
 Principais responsabilidades:
 * Estratégia da organização.
 * Definição de processos entre verticais.
-* Mentoria dos mentores do projeto.
+* Mentoria dos [mentores](https://github.com/SouJunior/wiki/wiki/Mentores) do projeto.
 * Acompanhamento das métricas do projeto.
 * Votar nos temas do propostos pelo CEO.
 
