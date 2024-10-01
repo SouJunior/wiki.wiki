@@ -25,7 +25,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Sabrina Mir ](https://github.com//SabrinaMir) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
 
-> Mentor - [Isabella Maciel ](https://github.com//IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
+> Mentora - [Isabella Maciel ](https://github.com//IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
 
 * PMM
 
@@ -35,7 +35,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 >[Jayne ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
 
-* Growth
+* Product Growth
 
 > Sergio Gravello Jr
 
