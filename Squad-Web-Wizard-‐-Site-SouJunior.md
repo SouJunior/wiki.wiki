@@ -12,11 +12,11 @@ Objetivo:
 
 * PMI
 
-> [Tay Teixeira ](github.com/tayteixeira) - [Linkedln](www.linkedin.com/in/taymara)
+> [Tay Teixeira ](github.com/tayteixeira) - [LinkedIn ](https://www.linkedin.com/in/taymara)
 
-> [Sabrina Mir](github.com/SabrinaMir ) - [Linkedln](www.linkedin.com/in/sabrina-miranda-in)
+> [Sabrina Mir](github.com/SabrinaMir ) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
 
-> Mentor - [Isabella Maciel](github.com/IsabellaMaciel) - [Linkedln](www.linkedin.com/in/isabella-maciel-br)
+> Mentor - [Isabella Maciel](github.com/IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
 
 * PMM
 
