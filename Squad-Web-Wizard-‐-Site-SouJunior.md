@@ -29,12 +29,20 @@
 * UX
 
 >[Jayne ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
+
+* Growth
+
+> Sergio Gravello Jr
+
  
 * Frontend
 
 > [Hiago](https://github.com//hiagomu) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
 
 > [Leonardo ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
+
+* Antônio Mendes
+
 
 * Backend
 
