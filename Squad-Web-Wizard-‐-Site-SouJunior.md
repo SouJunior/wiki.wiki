@@ -38,7 +38,9 @@ Objetivo:
 
 
 * QA
-> [Cryslaine Gomes ](github.com/CryslaineGomes )  [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
+
+> [Cryslaine Gomes ](github.com/CryslaineGomes ) - [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
+
 
 > Mentor - [Isaac Meneguini ](github.com/IsaacMeneguini ) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
