@@ -8,7 +8,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 **TEAM**
 
 
-* Scrum Master 
+* Agilistas
 
 > Mariana - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
 
