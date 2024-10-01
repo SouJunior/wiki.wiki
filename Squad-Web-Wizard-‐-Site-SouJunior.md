@@ -8,7 +8,7 @@ Objetivo:
 > Flavio - [Linkedln](https://www.linkedin/flaviosinfroni)
 > 
 
-> Marilene - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
+> [Marilene Arquimimo](https://github.com//MariArquimimo)- [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
 * PMI
 
