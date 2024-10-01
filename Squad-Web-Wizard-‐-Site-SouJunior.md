@@ -28,13 +28,17 @@ Objetivo:
  
 * Frontend
 
-> [Hiago](github.com/hiagomu ) - [LinkedIn](https://www.linkedin.com/in/hiago-murilo/)
+> [Hiago](github.com/hiagomu ) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
+
+> [Leonardo ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
 
 * Backend
 
-> [Caique Fernandes ](github.com/caique-lima-developer) - [Linkedln](https://www.linkedin.com/in/caique-lima-developer/)
+> [Caique Fernandes ](https://github.com/Caique-LF) - [LinkedIn ](https://www.linkedin.com/in/caique-lima-developer/)
 
-> 
+> [Guilherme ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
+
+> [Gabriel](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
 
 
 * QA
