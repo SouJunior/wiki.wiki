@@ -1,64 +1,48 @@
-Objetivo : Criação e manutenção do site. 
-
-Tech Lead -
-
-Scrum Master - Mariana https://www.linkedin.com/in/mariana-montenegro-7a661b15a/
-
-Flávio https://www.linkedin.com/in/flaviosinfroni/
-
-Marilene https://www.linkedin.com/in/marilene-arquimimo-santos/
-
-PM:
-
-*WebWizard*
-
-*Github*
-/IsabellaMaciel (Mentora PM)
-/TayTeixeira (APM)
-/SabrinaMir (APM)
-
-*LinkedIn*
-https://www.linkedin.com/in/isabella-maciel-br
-https://www.linkedin.com/in/taymara
-https://www.linkedin.com/in/sabrina-miranda-in
-
-*GitHub*
-/kethrinweiss (PMM)
-
-*LInkedin*
-https://www.linkedin.com/in/kethrin-weiss-38b785277/
-
-QA-
-
-IsaacMeneguini (Mentor)
-https://www.linkedin.com/in/isaac-meneguini-a96200295 
-
-CryslaineGomes 
-https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 
+Objetivo:
 
 
-Dev Front End-
+* Scrum Master 
 
-/hiagomu 
-https://www.linkedin.com/in/hiago-murilo/
+> Mariana - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
 
-Dev Back End- 
+> Flavio - [Linkedln](https://www.linkedin/flaviosinfroni)
+> 
+
+> Marilene - [Linkedln](https://www.linkedin/marilene-arquimimo-santos)
+
+* PMI
+
+> [Tay Teixeira ](github.com/tayteixeira) - [Linkedln](www.linkedin.com/in/taymara)
+
+> [Sabrina Mir](github.com/SabrinaMir ) - [Linkedln](www.linkedin.com/in/sabrina-miranda-in)
+
+> Mentor - [Isabella Maciel](github.com/IsabellaMaciel) - [Linkedln](www.linkedin.com/in/isabella-maciel-br)
+
+* PMM
+
+> [Kethrin Weiss](github.com/kethrinweiss ) - [Linkedln](www.linkedin.com/in/kethrin-weiss-38b785277/)
+
+* UX
+
+>[Jayne ](github.com/Jayne ) - [Linkedln](https://www.linkedin.com/in/vianajx/)
+
+* Frontend
+
+> [Hiago](github.com/hiagomu ) - [LinkedIn](https://www.linkedin.com/in/hiago-murilo/)
+
+* Backend
+
+> [Caique Fernandes ](github.com/caique-lima-developer) - [Linkedln](https://www.linkedin.com/in/caique-lima-developer/)
+
+> 
 
 
-Caique Fernandes | DeV- Back-End
+* QA
+> [Cryslaine Gomes ](github.com/CryslaineGomes )  [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
 
-https://www.linkedin.com/in/caique-lima-developer/
+> Mentor - [Isaac Meneguini ](github.com/IsaacMeneguini ) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
-Guilherme Henrique | DeV - Back-End
 
-Gabriel | DeV - Mentor Back-End
+
 
  
-UX -
-Jayne 
-https://www.linkedin.com/in/vianajx/
-
-
-Boards :https://github.com/orgs/SouJunior/projects/9
-
-Time : Web wizard
