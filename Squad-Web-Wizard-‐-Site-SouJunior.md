@@ -14,13 +14,13 @@ Objetivo:
 
 > [Tay Teixeira ](https://github.com//TayTeixeira ) - [LinkedIn ](https://www.linkedin.com/in/taymara)
 
-> [Sabrina Mir](github.com/SabrinaMir ) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
+> [Sabrina Mir ](https://github.com//SabrinaMir) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
 
-> Mentor - [Isabella Maciel](github.com/IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
+> Mentor - [Isabella Maciel ](https://github.com//IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
 
 * PMM
 
-> [Kethrin Weiss](github.com/kethrinweiss ) - [Linkedln](www.linkedin.com/in/kethrin-weiss-38b785277/)
+> [Kethrin Weiss](https://github.com//kethrinweiss) - [Linkedln](www.linkedin.com/in/kethrin-weiss-38b785277/)
 
 * UX
 
@@ -28,7 +28,7 @@ Objetivo:
  
 * Frontend
 
-> [Hiago](github.com/hiagomu ) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
+> [Hiago](https://github.com//hiagomu) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
 
 > [Leonardo ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
 
@@ -46,7 +46,7 @@ Objetivo:
 > [Cryslaine Gomes ](github.com/CryslaineGomes ) - [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
 
 
-> Mentor - [Isaac Meneguini ](github.com/IsaacMeneguini ) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
+> Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini)- [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
 
 
