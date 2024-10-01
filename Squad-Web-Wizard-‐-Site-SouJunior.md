@@ -1,4 +1,6 @@
-Objetivo:
+
+**Objetivo:** O site SouJunior tem como objetivo ser a porta de entrada na iniciativa,mostrando quem somos, nossas áreas de atuação e a possibilidade de outras pessoas se candidatar para esta iniciativa Open Source.
+
 
 
 * Scrum Master 
