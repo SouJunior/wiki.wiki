@@ -24,8 +24,8 @@ Objetivo:
 
 * UX
 
->[Jayne ](github.com/Jayne ) - [Linkedln](https://www.linkedin.com/in/vianajx/)
-
+>[Jayne ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
+ 
 * Frontend
 
 > [Hiago](github.com/hiagomu ) - [LinkedIn](https://www.linkedin.com/in/hiago-murilo/)
