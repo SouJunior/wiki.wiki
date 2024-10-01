@@ -12,7 +12,7 @@ Objetivo:
 
 * PMI
 
-> [Tay Teixeira ](github.com/tayteixeira) - [LinkedIn ](https://www.linkedin.com/in/taymara)
+> [Tay Teixeira ](https://github.com//TayTeixeira ) - [LinkedIn ](https://www.linkedin.com/in/taymara)
 
 > [Sabrina Mir](github.com/SabrinaMir ) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
 
