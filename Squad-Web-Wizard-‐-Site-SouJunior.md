@@ -50,9 +50,9 @@ Objetivo:
 
 
 
-> Board: > https://github.com/orgs/SouJunior/projects/9/views/1
+**Board**:  https://github.com/orgs/SouJunior/projects/9/views/1
 
-Reuniões : Segunda-feira 21:00 h
+**Reuniões** : Segunda-feira 21:00 h
 
 
 
