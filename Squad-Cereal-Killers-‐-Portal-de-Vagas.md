@@ -23,7 +23,9 @@
 
 
 * UX
-> Liliane Soares -[Linkedin]( https://www.linkedin.com/in/soareslil)/ - [Github](https://github.com/soareslil)
+> Liliane Soares - [Linkedin]( https://www.linkedin.com/in/soareslil/) - [Github](https://github.com/soareslil)
+
+> Isabella Alejandra - [Linkedin](https://www.linkedin.com/in/isabella-alejandra-f-153a11288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) - [Github](https://github.com/Isalejandraa)
 
 > Mentora: Bruna Graziele Duarte - [Linkedin](https://www.linkedin.com/in/brunagmsduarte/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
  
