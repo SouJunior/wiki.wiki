@@ -12,6 +12,8 @@
 
 > [Marilene Arquimimo](https://github.com//MariArquimimo)- [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
+> Mentor - Rodrigo
+
 * PMI
 
 > [Tay Teixeira ](https://github.com//TayTeixeira ) - [LinkedIn ](https://www.linkedin.com/in/taymara)
