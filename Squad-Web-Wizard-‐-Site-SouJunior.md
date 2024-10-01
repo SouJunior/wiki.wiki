@@ -1,6 +1,11 @@
 
-**Objetivo:** O site SouJunior tem como objetivo ser a porta de entrada na iniciativa,mostrando quem somos, nossas áreas de atuação e a possibilidade de outras pessoas se candidatar para esta iniciativa Open Source.
+**Objetivo:** 
+O site SouJunior tem como objetivo ser a porta de entrada na iniciativa, mostrando quem somos, nossas áreas de atuação e a possibilidade
+ de outras pessoas se candidatar para esta iniciativa Open Source.
 
+Visa democratizar as informações e atingir positivamente ações de voluntariado para o desenvolvimento pessoal e profissional, usando habilidades tecnológicas.
+
+**TEAM**
 
 
 * Scrum Master 
@@ -41,7 +46,7 @@
 
 > [Leonardo ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
 
-* Antônio Mendes
+> [Antônio Mendes](https://github.com/Antmendes) - [LinkedIn ](https://www.linkedin.com/in/antonio-mendes-junior)
 
 
 * Backend
