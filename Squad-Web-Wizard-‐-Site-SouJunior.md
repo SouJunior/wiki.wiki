@@ -55,7 +55,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Guilherme ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
 
-> [Gabriel](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
+> Mentor - [Gabriel](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
 
 
 * QA
