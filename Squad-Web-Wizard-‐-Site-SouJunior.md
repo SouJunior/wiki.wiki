@@ -53,7 +53,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Caique Fernandes ](https://github.com/Caique-LF) - [LinkedIn ](https://www.linkedin.com/in/caique-lima-developer/)
 
-> [Guilherme ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
+> [Guilherme Silva ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
 
 > Mentor - [Gabriel Oliveira](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
 
