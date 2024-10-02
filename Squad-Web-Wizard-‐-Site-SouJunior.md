@@ -42,9 +42,9 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
  
 * Frontend
 
-> [Hiago](https://github.com//hiagomu) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
+> [Hiago Murilo](https://github.com//hiagomu) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
 
-> [Leonardo ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
+> [Leonardo Laranja ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
 
 > [Antônio Mendes](https://github.com/Antmendes) - [LinkedIn ](https://www.linkedin.com/in/antonio-mendes-junior)
 
