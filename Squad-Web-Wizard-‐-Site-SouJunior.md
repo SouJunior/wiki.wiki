@@ -10,7 +10,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Agilistas
 
-> Mariana - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
+> Mariana Montenegro - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
 
 > Flavio - [Linkedln](https://www.linkedin/flaviosinfroni)
 > 
@@ -55,7 +55,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Guilherme ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
 
-> Mentor - [Gabriel](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
+> Mentor - [Gabriel Oliveira](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
 
 
 * QA
