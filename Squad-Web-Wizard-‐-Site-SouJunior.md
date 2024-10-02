@@ -33,7 +33,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * UX
 
->[Jayne ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
+>[Jayne S. Silva ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
 
 * Product Growth
 
