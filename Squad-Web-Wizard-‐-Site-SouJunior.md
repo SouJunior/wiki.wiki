@@ -15,7 +15,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 > Flavio - [Linkedln](https://www.linkedin/flaviosinfroni)
 > 
 
-> [Marilene Arquimimo](https://github.com//MariArquimimo)- [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
+> [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
 > Mentor - Rodrigo
 
@@ -63,7 +63,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 > [Cryslaine Gomes ](github.com/CryslaineGomes ) - [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
 
 
-> Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini)- [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
+> Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
 
 
