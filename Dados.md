@@ -71,3 +71,5 @@ Se você deseja contribuir para a equipe de Dados, considere as seguintes formas
 - Propostas de melhorias nos processos.
 - Colaboração em projetos de visualização de dados ou pipeline ETL.
 - Documentação de processos e melhores práticas.
+
++ sobre a contribuição dos [mentores](https://github.com/SouJunior/wiki/wiki/Mentores-de-dados)
