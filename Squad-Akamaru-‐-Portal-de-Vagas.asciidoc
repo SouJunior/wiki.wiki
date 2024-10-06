@@ -3,13 +3,13 @@ Time : Squad Akamaru
 
 Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas interessadas em contratar pessoas com essa senioridade.
 
-Agilidade
+*Agilista
 
-    Afonso Alves - Linkedin : https://www.linkedin.com/in/afonso-alves-073a41137/ - Github: https://github.com/AfonsoAlves1985/ 
+    >Afonso Alves - [Linkedin](https://www.linkedin.com/in/afonso-alves-073a41137/) [Github](https://github.com/AfonsoAlves1985/) 
 
-    Taciane França Condack - Linkedin : https://www.linkedin.com/in/tacianecondack/ - Github: Não Possui
+    >Taciane França Condack - [Linkedin](https://www.linkedin.com/in/tacianecondack/) - Github Não Possui
                    
-    Mentor: a definir
+    > Mentor: a definir
 
 APM
 
