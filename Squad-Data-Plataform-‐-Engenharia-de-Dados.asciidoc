@@ -1,13 +1,13 @@
+*Nome da Squad*
+
+
+**Objetivo:** Desenvolver e manter a Plataforma de Dados da SouJunior
 
 
 
-**Objetivo:** xxxxxxx
+* Agilista/Scrum Master 
 
-
-
-* Agilista/Scrum Master
-
-> A definir
+> Nome do agilista https://www.linkedin.com/in/teste123[Linkedin]
 
 > Mentor: x
 
@@ -30,6 +30,7 @@
 ----
 
 ----
+
 
 
 **Board:** 
