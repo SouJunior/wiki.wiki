@@ -1,56 +1,63 @@
-Time : Squad Akamaru
+*Squad Akamaru*
 
 
 Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas interessadas em contratar pessoas com essa senioridade.
 
-*Agilista
+* Agilista
 
-    >Afonso Alves - [Linkedin](https://www.linkedin.com/in/afonso-alves-073a41137/) [Github](https://github.com/AfonsoAlves1985/) 
 
-    >Taciane França Condack - [Linkedin](https://www.linkedin.com/in/tacianecondack/) - Github Não Possui
+> Afonso Alves -  https://www.linkedin.com/in/afonso-alves-073a41137[Linkedin] https://github.com/AfonsoAlves1985[Github]
+
+> Taciane França Condack - https://www.linkedin.com/in/tacianecondack/[Linkedin] - Github - Não Possui
                    
-    > Mentor: a definir
+> Mentor: a definir
 
-APM
 
-    Luiz Guilherme França - Linkedin: https://www.linkedin.com/in/luizguilhermefranca - GitHub: Não possui
+* Associate Product Manager (APM)
+
+> Luiz Guilherme França - https://www.linkedin.com/in/luizguilhermefranca[Linkedin] - Github: não possui
  
-    Giselle Pessanha  -  Linkedin: https://www.linkedin.com/in/giselle-pessanha/  -  Github: Não Possui
+> Giselle Pessanha  -  https://www.linkedin.com/in/giselle-pessanha/[Linkedin]  -  Github: não Possui
 
-    Mentor: Adriano Laurindo - Lnkedin: https://www.linkedin.com/in/adrianolaurindo/  - Github: Github: https://github.com/adrianoplaurindo
+> Mentor - Adriano Laurindo - https://www.linkedin.com/in/adrianolaurindo/[Linkedin] - https://github.com/adrianoplaurindo[Github]
 
 
-Front-end
+* Front-end
  
-    Bianca Andrade - Linkedin: https://www.linkedin.com/in/bianca-andrade-81436627b/  -  Github: https://github.com/biandradee
+> Bianca Andrade - Linkedin: https://www.linkedin.com/in/bianca-andrade-81436627b/[Linkedin]  - https://github.com/biandradee[Github]
 
-    Vanilo dos Santos Ferreira - Linkedin: https://www.linkedin.com/in/vanilo-ferreira/ -   Github: https://github.com/vanilo-ferreira
+> Vanilo dos Santos Ferreira - https://www.linkedin.com/in/vanilo-ferreira/[Linkedin] - https://github.com/vanilo-ferreira[Github]
     
-    Mentora: Van Reis
+> Mentora: Van Reis 
 
-Back-end
 
-  Leticia Zalasik - Linkedin: https://www.linkedin.com/in/leticiazalasik/  -  Github: https://github.com/leticiazalasik
+* Back-end
+
+> Leticia Zalasik - https://www.linkedin.com/in/leticiazalasik/[Linkedin]  - https://github.com/leticiazalasik[Github]
  
-  Guilherme Sanchez - Linkedin: https://www.linkedin.com/in/guilhermetds/ - Github: https://github.com/GuiTDS
+> Guilherme Sanchez - https://www.linkedin.com/in/guilhermetds/[Linkedin]  - https://github.com/GuiTDS[Github]
 
-  Mentor: Mikael Melo - Linkedin: https://www.linkedin.com/in/mikael-melo
+> Mentor: Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
 
-QA
 
-  Deys Sousa - Linkedin: https://www.linkedin.com/in/deys-sousa-9850a1ab/  -  Githb: https://github.com/deyssousa
+* QA 
+
+> Deys Sousa - https://www.linkedin.com/in/deys-sousa-9850a1ab/[Linkedin] -  https://github.com/deyssousa[Github]
   
-  Mentor: Isaac Meneguini = Linkedin: https://www.linkedin.com/in/isaac-meneguini-a96200295
+> Mentor: Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
 
-UX
+* UX
 
-  Gustavo Oszpar - Linkedin: https://www.linkedin.com/in/gustavoszpar/ - GitHub: Não possui
+> Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] - GitHub: Não possui
   
-  Gabriel Ortunho - Linkedin: https://www.linkedin.com/in/gabrielortunho/ - GitHub: Não possui
+> Gabriel Ortunho - https://www.linkedin.com/in/gabrielortunho/[Linkedin] - GitHub: Não possui
 
-  Mentor: Eduardo Hessel - Linkedin: https://www.linkedin.com/in/eduardohessel/
+> Mentor: Eduardo Hessel - https://www.linkedin.com/in/eduardohessel/[Linkedin]
 
+----
 
-Quadro: https://github.com/orgs/SouJunior/projects/3/views/29
+----
 
-Reuniões: Segundas e quintas-feiras às 19:00 (quinzenalmente) / Quartas- feiras às 19:30 (semanalmente)
+* Quadro/Board: https://github.com/orgs/SouJunior/projects/3/views/29
+
+* Cerimônias e eventos: Segundas e quintas-feiras às 19:00 (quinzenalmente) / Quartas- feiras às 19:30 (semanalmente)
