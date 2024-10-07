@@ -17,7 +17,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
-> Mentor - Rodrigo
+> Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
 
 * PMI
 
@@ -37,16 +37,17 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Product Growth
 
-> Sergio Gravello Jr
+> [Sergio Gravello Jr](https://github.com/SergioGravelloJr) - [LinkedIn ](https://www.linkedin.com/in/sergio-augusto-gravello-junior)
 
  
 * Frontend
 
-> [Hiago Murilo](https://github.com//hiagomu) - [LinkedIn ](https://www.linkedin.com/in/hiago-murilo/)
 
 > [Leonardo Laranja ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
 
 > [Antônio Mendes](https://github.com/Antmendes) - [LinkedIn ](https://www.linkedin.com/in/antonio-mendes-junior)
+
+> Mentor - Cassio Takarada
 
 
 * Backend
@@ -55,8 +56,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Guilherme Silva ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
 
-> Mentor - [Gabriel Oliveira](https://github.com/GabrielOliveira9400) - [LinkedIn ](https://www.linkedin.com/in/gabriel-oliveiraalves/)
-
+> Mentor - N/A
 
 * QA
 
@@ -69,7 +69,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 **Board**:  https://github.com/orgs/SouJunior/projects/9/views/1
 
-**Reuniões** : Segunda-feira 21:00 h
+**Reuniões** : Segundas e Quintas-feiras 21:00 h
 
 
 
