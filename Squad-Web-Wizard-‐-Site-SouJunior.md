@@ -52,9 +52,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Backend
 
-> [Guilherme Silva ](https://github.com/GuiSilva13-tech) - [LinkedIn ](https://www.linkedin.com/in/guilhermehenriquedev/)
+> N/A
 
-> Mentor - N/A
 
 * QA
 
