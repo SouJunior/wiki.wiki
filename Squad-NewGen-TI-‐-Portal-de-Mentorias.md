@@ -3,7 +3,8 @@
 >**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
 > * **Agilista:**   
->Isabella França - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ GitHub: https://github.com/IsabellaF
+>Isabella França  - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ GitHub: https://github.com/IsabellaF
+>André Nascimento - https://www.linkedin.com/in/andrevmpnascimento/ GitHub: https://github.com/Cruddiest
 
 >* **APM:** 
 >**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ GitHub: https://github.com/DanielDefault1     
@@ -29,7 +30,7 @@ Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/
 
 >**Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
 
->**Reunião:** Segunda-feira | Quinta feira quinzenalmente. Horário: 20h00 
+>**Reunião:** Segunda-feira | Sexta feira quinzenalmente. Horário: 20h00 
                             
 
 
