@@ -9,6 +9,7 @@ Os mentores de dados têm a missão de guiar tecnicamente os mentorados, funcion
 - **Propostas de Melhoria:** Sugerir ideias e melhorias para os processos, sempre alinhadas com a estratégia.
 - **Participação em Reuniões:** Estar presente nas reuniões síncronas.
 - **Realização de 1:1:** Conduzir reuniões individuais mensais com os juniores.
+- **Controle:** Controlar a participação ou não participação de seus mentorados, reportando ao Head.
 
 ## Reuniões Síncronas Obrigatórias
 
