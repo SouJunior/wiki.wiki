@@ -1,5 +1,5 @@
 ## Requisitos
-- Estar trabalhando, evitar conflito de interesses, e desistência por iniciar em um trabalho.
+- Estar trabalhando, isso para evita  desistência por iniciar em um trabalho.
 - Aprovação direto do CEO.
 - Indicação do Head anterior, se existir.
 - Mais de 2 anos na função operacional da vertical.
