@@ -23,7 +23,7 @@ https://github.com/orgs/SouJunior/teams/heads
 * [Dados](https://github.com/SouJunior/wiki/wiki/Dados)
 * QA
 * DevOps
-* Tech Recruiter
+* [Tech Recruiter](https://github.com/SouJunior/wiki/wiki/Tech-Recruiter-Vertical)
 
 ## REUNIÕES:
 * Reunião mensal toda a segunda segunda-feira de cada mês.
