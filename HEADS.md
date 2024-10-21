@@ -20,7 +20,7 @@ https://github.com/orgs/SouJunior/teams/heads
 * Agilidade
 * Frontend
 * Backend
-* Dados
+* [Dados](https://github.com/SouJunior/wiki/wiki/Dados)
 * QA
 * DevOps
 * Tech Recruiter
