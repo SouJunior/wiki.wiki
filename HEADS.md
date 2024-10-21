@@ -17,7 +17,7 @@ https://github.com/orgs/SouJunior/teams/heads
 ## Verticais: 
 * [Produtos](https://github.com/SouJunior/wiki/wiki/Produtos-Vertical)
 * [UX](https://github.com/SouJunior/wiki/wiki/UX-Vertical)
-* Agilidade
+* [Agilidade](https://github.com/SouJunior/wiki/wiki/Agilidade-Vertical)
 * Frontend
 * Backend
 * [Dados](https://github.com/SouJunior/wiki/wiki/Dados)
