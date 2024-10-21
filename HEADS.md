@@ -21,7 +21,7 @@ https://github.com/orgs/SouJunior/teams/heads
 * [Frontend](https://github.com/SouJunior/wiki/wiki/Frontend-Vertical)
 * Backend
 * [Dados](https://github.com/SouJunior/wiki/wiki/Dados)
-* QA
+* [QA](https://github.com/SouJunior/wiki/wiki/QA-Vertical)
 * DevOps
 * [Tech Recruiter](https://github.com/SouJunior/wiki/wiki/Tech-Recruiter-Vertical)
 
