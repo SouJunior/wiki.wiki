@@ -15,7 +15,7 @@ https://github.com/orgs/SouJunior/teams/heads
 * Votar nos temas do propostos pelo CEO.
 
 ## Verticais: 
-* Produtos
+* [Produtos](https://github.com/SouJunior/wiki/wiki/Produtos-Vertical)
 * [UX](https://github.com/SouJunior/wiki/wiki/UX-Vertical)
 * Agilidade
 * Frontend
