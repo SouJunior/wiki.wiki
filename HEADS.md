@@ -1,13 +1,20 @@
-Time: https://github.com/orgs/SouJunior/teams/heads
+## Requisitos
+- Estar trabalhando, evitar conflito de interesses, e desistência por iniciar em um trabalho.
+- Aprovação direto do CEO.
+- Indicação do Head anterior, se existir.
+- Mais de 2 anos na função operacional da vertical.
 
-Principais responsabilidades:
+## Time
+https://github.com/orgs/SouJunior/teams/heads
+
+## Principais responsabilidades:
 * Estratégia da organização.
 * Definição de processos entre verticais.
 * Mentoria dos [Mentores](https://github.com/SouJunior/wiki/wiki/Mentores) do projeto.
 * Acompanhamento das métricas do projeto.
 * Votar nos temas do propostos pelo CEO.
 
-Verticais: 
+## Verticais: 
 * Produtos
 * UX
 * Agilidade
@@ -18,10 +25,10 @@ Verticais:
 * DevOps
 * Tech Recruiter
 
-REUNIÕES:
+## REUNIÕES:
 * Reunião mensal toda a segunda segunda-feira de cada mês.
 
-ATIVIDADES:
+## ATIVIDADES:
 * Definir vice Head. Atividade exclusiva do Head. 
 * Definição de processos internos da verticais.
 * Recrutamento dos [Mentores](https://github.com/SouJunior/wiki/wiki/Mentores).
@@ -30,7 +37,7 @@ ATIVIDADES:
 * Apresentação de novas regras. 
 * PDI com mentores.
 
-ESTRUTURA: 
+## ESTRUTURA: 
 * 1 Head
 * 1 Vice Head
 * Mentores conforme quantidade de Juniors.
