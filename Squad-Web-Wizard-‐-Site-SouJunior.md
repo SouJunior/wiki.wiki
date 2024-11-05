@@ -12,7 +12,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mariana Montenegro - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
 
-> Flavio - [Linkedln](https://www.linkedin/flaviosinfroni)
+> [Flavio Sinfroni](https://github.com/sinfroni) - [LinkedIn ](http://www.linkedin.com/in/flaviosinfroni)
 > 
 
 > [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
