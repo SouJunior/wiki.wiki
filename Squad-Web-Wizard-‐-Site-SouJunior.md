@@ -47,6 +47,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Antônio Mendes](https://github.com/Antmendes) - [LinkedIn ](https://www.linkedin.com/in/antonio-mendes-junior)
 
+> [Ricardo Ribeiro](https://github.com/RicardoRibeiroJunior) - [LinkedIn ](https://linkedin.com/in/ricardoribeiroj7)
+
 > Mentor - Cassio Takarada
 
 
