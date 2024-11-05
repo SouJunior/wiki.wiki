@@ -61,6 +61,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Cryslaine Gomes ](github.com/CryslaineGomes ) - [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
 
+> [Thyago Augusto](https://github.com/thyagof)  - [LinkedIn ](https://www.linkedin.com/in/thyago-augusto/)
+
 
 > Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
