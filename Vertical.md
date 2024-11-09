@@ -8,4 +8,4 @@ Verticais da SouJunior
 * [QA](https://github.com/SouJunior/wiki/wiki/QA-Vertical)
 * [DevOps](https://github.com/SouJunior/wiki/wiki/DevOps-Vertical)
 * Tech Recruiter 
-* [Dados](https://github.com/SouJunior/wiki/wiki/Dados)
+* [Dados](https://github.com/SouJunior/wiki/wiki/Dados-Vertical)
