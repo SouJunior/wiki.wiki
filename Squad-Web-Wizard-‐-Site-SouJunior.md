@@ -19,17 +19,10 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
 
-* PMI
+* APM
 
-> [Tay Teixeira ](https://github.com//TayTeixeira ) - [LinkedIn ](https://www.linkedin.com/in/taymara)
+> `[Kellen Martins](https://github.com/kewng)``- [LinkedIn ](https://www.linkedin.com/in/kewmartins/)
 
-> [Sabrina Mir ](https://github.com//SabrinaMir) - [LinkedIn ](https://www.linkedin.com/in/sabrina-miranda-in)
-
-> Mentora - [Isabella Maciel ](https://github.com//IsabellaMaciel) - [LinkedIn ](https://www.linkedin.com/in/isabella-maciel-br)
-
-* PMM
-
-> [Kethrin Weiss](https://github.com//kethrinweiss) - [Linkedln](www.linkedin.com/in/kethrin-weiss-38b785277/)
 
 * UX
 
