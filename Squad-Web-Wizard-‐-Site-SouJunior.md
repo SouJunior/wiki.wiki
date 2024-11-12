@@ -23,6 +23,10 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > `[Kellen Martins](https://github.com/kewng)``- [LinkedIn ](https://www.linkedin.com/in/kewmartins/)
 
+> [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
+
+Mentor - Gabriel Botelho
+
 
 * UX
 
@@ -47,7 +51,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Backend
 
-> N/A
+> [Kaique Santiago](https://github.com/kSantiagoP) - [LinkedIn ](https://www.linkedin.com/in/kaiquesantiagop/)
 
 
 * QA
