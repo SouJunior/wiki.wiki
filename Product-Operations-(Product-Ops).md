@@ -4,7 +4,7 @@
 
 **Objetivo:** [EM CONSTRUÇÃO]
 
-**Produto:** N/A
+**Produto/Entregáveis:** [EM CONSTRUÇÃO]
 
 
 ***
