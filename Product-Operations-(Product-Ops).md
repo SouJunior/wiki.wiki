@@ -21,7 +21,8 @@
 
 [Quadro Kanban](https://github.com/orgs/SouJunior/projects/12/views/1) 
 
-[Drive ](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J)
+[Drive ](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J) 
+Discord
 
 
 
@@ -37,7 +38,7 @@ Checkpoint Semanal | Segundas-feiras às 19h
 
 
 ### Principal contato da Squad
-Talita Pereira 
+Talita Pereira (link do discord)
 
 
 ***
