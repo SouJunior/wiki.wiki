@@ -2,7 +2,7 @@
 
 **Nome da Squad:** POps
 
-**Objetivo:** [EM CONSTRUÇÃO]
+**Objetivo:** O objetivo da squad de Product Ops é criar as condições ideais para que os times de produto se concentrem em desenvolver soluções que gerem valor real para os clientes. Atuamos como facilitadores, otimizando processos, garantindo alinhamento estratégico, promovendo boas práticas e sustentando a eficiência operacional.
 
 **Produto/Entregáveis:** [EM CONSTRUÇÃO]
 
@@ -22,7 +22,8 @@
 [Quadro Kanban](https://github.com/orgs/SouJunior/projects/12/views/1) 
 
 [Drive ](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J) 
-Discord
+
+[Discord] (https://discord.gg/BnP3NvUd)
 
 
 
