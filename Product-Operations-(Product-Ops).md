@@ -12,8 +12,15 @@
 
 ### Equipe 
 
-**Product Ops:** [Talita Pereira](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/) | [Vitória Oliveira](https://www.linkedin.com/in/vitoriapaula/) | [Olavo Anselmo](https://www.linkedin.com/in/olavo-anselmo-0278a072/) <br><br> 
-**Mentor:** [Fernando Facini](https://www.linkedin.com/in/fernandofacini/)
+**Product Ops:**
+* Talita Pereira - Discord: @talitaprp | 
+* Vitória Oliveira - Discord @vitoria.olie | LinkedIn
+* Olavo Anselmo - Discord @olavo_anselmo | LinkedIn <br><br>
+
+Mentor
+* Fernando Facini - Discord: @fernandofacini | LinkedIn
+
+
 
 ***
 
@@ -39,7 +46,8 @@ Checkpoint Semanal | Segundas-feiras às 19h
 
 
 ### Principal contato da Squad
-Talita Pereira (link do discord)
+Talita Pereira | Discord: @talitaprp
+
 
 
 ***
