@@ -23,7 +23,7 @@
 
 [Drive ](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J) 
 
-[Discord] (https://discord.gg/BnP3NvUd)
+[Discord](https://discord.gg/BnP3NvUd)
 
 
 
