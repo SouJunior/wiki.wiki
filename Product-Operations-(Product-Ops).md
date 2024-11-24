@@ -14,7 +14,7 @@
 
 **Product Ops:**
 * **Talita Pereira** - Discord: @talitaprp | [LinkedIn](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/)
-* ** Vitória Oliveira** - Discord @vitoria.olie | [LinkedIn](https://www.linkedin.com/in/vitoriapaula/)
+* **Vitória Oliveira** - Discord @vitoria.olie | [LinkedIn](https://www.linkedin.com/in/vitoriapaula/)
 * **Olavo Anselmo** - Discord @olavo_anselmo | [LinkedIn](https://www.linkedin.com/in/olavo-anselmo-0278a072/) <br><br>
 
 **Mentor**
