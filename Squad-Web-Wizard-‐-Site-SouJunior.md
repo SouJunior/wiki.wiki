@@ -28,9 +28,6 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 Mentor - Gabriel Botelho
 
 
-* UX
-
->[Jayne S. Silva ](https://github.com/vianajx) - [LinkedIn ](http://linkedin.com/in/vianajx)
 
 * Product Growth
 
