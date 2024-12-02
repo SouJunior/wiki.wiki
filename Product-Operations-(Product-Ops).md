@@ -52,6 +52,8 @@ Talita Pereira | Discord: @talitaprp
 
 ***
 
+### Informações gerais - Squads de Produto 
+
 <br>
 
 Nessa página contém as informações gerais de todas as squads de produto. Essa tabela deve-se manter atualizada pois a mesma poderá ser usada futuramente para criar pontes entre squads. 
