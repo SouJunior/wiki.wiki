@@ -26,13 +26,11 @@ A equipe de Engenharia de Dados é responsável por desenvolver e manter a Plata
 
 ### Time:
 - Head: [Pedro Fogaça](https://www.linkedin.com/in/pedrohfogacas/)
-- Mentora: [Amanda Alves](https://www.linkedin.com/in/amandaalvespacheco/)
+- Mentora: -
 - Juniores:  
   - [Patrícia Queiroz](https://www.linkedin.com/in/patricia-queiroz-67467921a/)
   - [Gabriel Moscarde](https://www.linkedin.com/in/moscarde/)
-  - [Giovani Ribeiro](https://www.linkedin.com/in/giovani-ribeirob/)
-  - [Nickson Indiani](https://www.linkedin.com/in/nickson-indiani/)
-
+  
 ## 2. Business Intelligence (BI)
 
 ### Responsabilidades
@@ -57,10 +55,10 @@ A equipe de Business Intelligence foca em:
 
 ### Time:
 - Head: [Pedro Fogaça](https://www.linkedin.com/in/pedrohfogacas/)
-- Mentor: [Glayson Silva](https://www.linkedin.com/in/glayson-silva-38524890/)
+- Mentor: [Wallacy Pasqualini](https://www.linkedin.com/in/wallacypasqualini/)
 - Juniores:  
   - [Graziele Aparecida](https://www.linkedin.com/in/grazielejustina/)
-  - [Ana Carolina](https://www.linkedin.com/in/ana-carolina-vivian-reis/)
+  - [Bruna Silveira](https://www.linkedin.com/in/brunakarlaandradesilveira/)
 
 ## Contribuições
 
