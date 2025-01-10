@@ -8,7 +8,7 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 > Afonso Alves -  https://www.linkedin.com/in/afonso-alves-073a41137[Linkedin] https://github.com/AfonsoAlves1985[Github]
 
-> Bruna dos S Cardoso Mota- www.linkedin.com/in/bruna-cardoso-48236b2b0[Linkedin]
+> Bruna dos S Cardoso Mota- https://www.linkedin.com/in/bruna-cardoso-48236b2b0[Linkedin]
                    
 > Mentor(a): Emerson Silva- https://www.linkedin.com/in/emnsilva/[Linkedin]
 
@@ -31,7 +31,7 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 * Back-end
 
-> José Lázaro - https://www.linkedin.com/in/joselazaropassosjunior/ [Linkedin]  - https://github.com/joselazarojunior [Github]
+> José Lázaro - https://www.linkedin.com/in/joselazaropassosjunior/[Linkedin]  - https://github.com/joselazarojunior[Github]
  
 > 
 
