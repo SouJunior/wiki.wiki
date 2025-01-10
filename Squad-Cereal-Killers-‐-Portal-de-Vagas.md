@@ -6,52 +6,51 @@
 
 
 * Agilista/Scrum Master
-> Myrella da S. Pinto - [Linkedin](https://www.linkedin.com/in/mysilva/ )
+> Bruna dos S Cardoso Mota  - [Linkedin](www.linkedin.com/in/bruna-cardoso-48236b2b0 )
 
-> Robison Emmanuel  - [Linkedin](https://www.linkedin.com/in/robisonartur/) 
-
-> Mentor: Emerson Silva - [Linkedin](https://www.linkedin.com/in/emnsilva/ )
+> Mentor(a): Emerson Silva - [Linkedin](https://www.linkedin.com/in/emnsilva/ )
 
 * APM  
-> Camila Igne - [Linkedin](https://www.linkedin.com/in/camila-igne )
+> Bárbara Luz de Lima - [Linkedin](https://www.linkedin.com/in/barbaraluzz/ )
+> Pedro Henrique Martins Nunes - [Linkedin](https://https://www.linkedin.com/in/pedromnu/ )
+> Mentor(a):
+
  
 
 * Product Growth 
 > Gabriel Silva - [Linkedin](https://www.linkedin.com/in/gabriel-silvag/) - [Github](https://github.com/gabrielahau) 
 
-> Mentora: Jessica Castelo Branco Teixeira Azevedo - [Linkedin](https://www.linkedin.com/in/jessica-castelo-branco-18461387/)
+> Mentor(a):
 
 
 * UX
-> Liliane Soares - [Linkedin]( https://www.linkedin.com/in/soareslil/) - [Github](https://github.com/soareslil)
 
 > Isabella Alejandra - [Linkedin](https://www.linkedin.com/in/isabella-alejandra-f-153a11288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) - [Github](https://github.com/Isalejandraa)
 
-> Mentora: Bruna Graziele Duarte - [Linkedin](https://www.linkedin.com/in/brunagmsduarte/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+> Mentor(a): Bruna Graziele Duarte - [Linkedin](https://www.linkedin.com/in/brunagmsduarte/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
  
 
 * Frontend
  
-> Marley Martins - [Linkedin](https://br.linkedin.com/in/marley-martins-206829258) - [Github](https://github.com/marleypm16 )
+> 
 
-> João Victor Ragazzi - [Linkedin](https://www.linkedin.com/in/jvragazzi/) - [Github](https://github.com/jvragazzi )
+> 
 
-> Mentor: Marcelo Andre 
+> Mentor(a): 
  
 
 * Backend
 
-> Gabriel Santana - [Linkedin](https://www.linkedin.com/in/gabriel-santana0/) - [Github](https://github.com/gapesasi)
+> Lucas Oliveira de Paiva Bezerra - [Linkedin](https://https://www.linkedin.com/in/lucas-oliveira-06a233265/) - [Github](https://github.com/lucasopb)
  
-> Gustavo Nóbrega - [Linkedin](https://www.linkedin.com/in/gustavonobregab/) - [Github](https://github.com/Gustavonobregab)  
+> Raiane da Silva Oliveira  - [Linkedin](https://https://www.linkedin.com/in/raiane-oliveira-dev/) - [Github](https://github.com/raiane-oliveira)  
 
-> Mentor: Winston Spencer Sonnesen - [Linkedin](https://www.linkedin.com/in/winstonsonnesen/) - [Github](https://github.com/sonnesen) 
+> Mentor(a):  
 
 
 * QA
 
-> Aline Frecceiro - [Linkedin](https://www.linkedin.com/in/alinefrecceiro/) - [Github](https://github.com/Aline-Frecceiro )
-
+> 
 > Isadora Furtado Menezes -  [Linkedin](https://www.linkedin.com/in/isadora-furtado/) - [Github](https://github.com/isafurtado )
 
 > Mentora: Ariadna Morais - [Github](https://github.com/ariadnamorais) 
