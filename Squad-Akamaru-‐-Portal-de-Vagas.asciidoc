@@ -8,18 +8,16 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 > Afonso Alves -  https://www.linkedin.com/in/afonso-alves-073a41137[Linkedin] https://github.com/AfonsoAlves1985[Github]
 
-> Taciane França Condack - https://www.linkedin.com/in/tacianecondack/[Linkedin] - Github - Não Possui
+> Bruna dos S Cardoso Mota- www.linkedin.com/in/bruna-cardoso-48236b2b0 [Linkedin]
                    
-> Mentor: a definir
+> Mentor(a): Emerson Silva- https://www.linkedin.com/in/emnsilva/ [Linkedin]
 
 
 * Associate Product Manager (APM)
-
-> Luiz Guilherme França - https://www.linkedin.com/in/luizguilhermefranca[Linkedin] - Github: não possui
  
-> Giselle Pessanha  -  https://www.linkedin.com/in/giselle-pessanha/[Linkedin]  -  Github: não Possui
+> Giselle Pessanha  -  https://www.linkedin.com/in/giselle-pessanha/[Linkedin] 
 
-> Mentor - Adriano Laurindo - https://www.linkedin.com/in/adrianolaurindo/[Linkedin] - https://github.com/adrianoplaurindo[Github]
+> Mentor(a) - Vanessa Santana
 
 
 * Front-end
@@ -28,31 +26,31 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 > Vanilo dos Santos Ferreira - https://www.linkedin.com/in/vanilo-ferreira/[Linkedin] - https://github.com/vanilo-ferreira[Github]
     
-> Mentora: Van Reis 
+> Mentor(a):  
 
 
 * Back-end
 
-> Leticia Zalasik - https://www.linkedin.com/in/leticiazalasik/[Linkedin]  - https://github.com/leticiazalasik[Github]
+> José Lázaro - https://www.linkedin.com/in/joselazaropassosjunior/ [Linkedin]  - https://github.com/joselazarojunior [Github]
  
-> Guilherme Sanchez - https://www.linkedin.com/in/guilhermetds/[Linkedin]  - https://github.com/GuiTDS[Github]
+> 
 
-> Mentor: Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
+> Mentor(a): Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
 
 
 * QA 
 
-> Deys Sousa - https://www.linkedin.com/in/deys-sousa-9850a1ab/[Linkedin] -  https://github.com/deyssousa[Github]
+> 
   
-> Mentor: Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
+> Mentor(a): Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
 
 * UX
 
-> Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] - GitHub: Não possui
+> Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] 
   
-> Gabriel Ortunho - https://www.linkedin.com/in/gabrielortunho/[Linkedin] - GitHub: Não possui
+> 
 
-> Mentor: Eduardo Hessel - https://www.linkedin.com/in/eduardohessel/[Linkedin]
+> Mentor(a):
 
 ----
 
