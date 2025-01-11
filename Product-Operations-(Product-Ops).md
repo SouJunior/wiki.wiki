@@ -20,7 +20,7 @@
 **Mentor**
 * **Fernando Facini** - Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
 
-### Head
+**Head**
 * **Vanêssa Santana** - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 
