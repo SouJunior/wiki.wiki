@@ -11,7 +11,7 @@
 ((*Júnior*))
 
 * ((*Isabela Maria*)) | Discord @isabela.maria21 | https://www.linkedin.com/in/isabelamaria21[LinkedIn ]
-* ((*Rodrigo Baracho*)) | @rodrigobaracho. | https://www.linkedin.com/in/rodrigobaracho/[LinkedIn ]
+* ((*Rodrigo Baracho*)) | Discord @rodrigobaracho. | https://www.linkedin.com/in/rodrigobaracho/[LinkedIn ]
 
 ((*Mentor*))
 
@@ -27,7 +27,7 @@
 * https://www.figma.com/board/ZjdUTkddQGgyR4EUGLKFCG/SJ-Learning?node-id=0-1&t=u0TtRsqRrSwBIWd1-0[Figma] 
 
 == Reuniões
-Checkpoint Semanal | Quartas -feiras às 20h
+Checkpoint Semanal | Quartas-feiras às 20h
 
 == Principal contato da squad
-Isabela Maria | Discord: @isabela.maria21
+Isabela Maria | Discord @isabela.maria21
