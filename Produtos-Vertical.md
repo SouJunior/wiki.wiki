@@ -2,9 +2,7 @@
 
 A vertical de Produtos da SouJunior é responsável pela visão estratégica, tática e operacional da criação, mapeamento, refinamento e acompanhamento dos Produtos da marca SouJunior, além das atividades que se referem a organização dos processos da área, crescimento do produto e a visibilidade da marca SouJunior nas nossas principais Redes Sociais.
 
-A vertical é dividida em quatro principais pilares: Product Manager, Product Growth Marketing, Product Operations e Social Media, onde cada um deles tem um papel importante para o funcionamento do nosso ecossistema, através de um dos nossos objetivos que é entregar resultados que impacte positivamente agreagando valor.
-
-Essa documentação apresentará um pouco mais sobre como funciona a área de Produtos da SouJunior, descrevendo os nossos valores, papeis, eventos e responsabilidades da nossa equipe.
+Essa documentação apresentará um pouco mais sobre como funciona a área de Produtos da SouJunior, descrevendo os nossos valores, papeis, pilares, eventos e responsabilidades da nossa equipe.
 
 ***
 
@@ -87,4 +85,20 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa área ap
 * **Vitória Oliveira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 * **Zenith Carla** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 
+***
 
+## Nossos Pilares
+
+A vertical é dividida em quatro principais pilares: **Product Manager**, **Product Growth Marketing**, **Product Operations** e **Social Media**, onde cada um deles tem um papel importante para o funcionamento do nosso ecossistema e colaboram entre si para o alcance do nosso principal objetivo que é agregar valor na vida das pessoas através da entrega de produtos positivamente impactantes.
+
+### Product Manager:
+* 
+
+### Product Growth Marketing:
+* 
+
+### Product Operations:
+* 
+
+### Social Media:
+* 
