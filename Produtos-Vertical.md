@@ -14,22 +14,11 @@ A Vertical de Produtos foi criada sobre uma base sólida, onde desde já, podemo
 
 Conheça um pouco cada um deles.
 
-- **P**roatividade: Estar acessível e disponível para os juniores.
-- **R**esponsabilidade: Converter alinhamentos estratégicos em histórias e tarefas para serem desenvolvidas ao longo das sprints.
-- **O**rganização: Sugerir ideias e melhorias para os processos, sempre alinhadas com a estratégia.
-- **D**eterminação: Estar presente nas reuniões síncronas.
-- **U**nião: Conduzir reuniões individuais mensais com os juniores.
-- **C**omprometimento: Controlar a participação ou não participação de seus mentorados, reportando ao Head.
-- **T**ransparência: Controlar a participação ou não participação de seus mentorados, reportando ao Head.
+- **P**roatividade: Não esperar que as "coisas aconteçam". Sempre tomar a iniciativa para pesquisar, perguntar e procurar soluções para as nossas atividades.
+- **R**esponsabilidade: Tomar decisões conscientes, bem como assumir e aprender quando não fizer a melhor escolha. Caso tenhamos que errar, precisamos errar rápido para que o impacto negativo seja o menor possível.
+- **O**rganização: O produteiro precisa lidar com uma agenda repleta de eventos, entregas e encontros. Dessa forma, ter sempre o tempo e os artefatos organizados, bem como as atividades planejadas, é essencial para a execução de um bom trabalho.
+- **D**eterminação: O trabalho não é fácil. A área de produtos requer muito de habilidades técnicas e comportamentais. Dessa forma é importante que o profissional seja determinado e focado para alçancar os seus objetivos.
+- **U**nião: Uma premissa básica é que "não fazemos nada sozinhos". Um time verdadeiramente unido nos ajuda a fazer entreas cada vez melhores, além de proporcionar um ambiente agradável para trabalhar.
+- **C**omprometimento: Cumpra o que prometeu ou avise com o máximo de antecedência caso encontre um impedimento que impacte no prazo. A falta de cumprimento influencia não somente no trabalho de outras pessoas, como também na visão que elas terão de você.
+- **T**ransparência: Comunicação, seja ela verbal, escrita ou corporal é a chave de um bom profissional de Produtos. Na vertical nós prezamos pela transparência, seja ela para deixar de fácil acesso a todos em que estamos atuando, como na forma de trabalharmos constantemente para deixarmos a nossa comunicação clara e objetiva para o próximo.
 
-
-
-## Reuniões Síncronas Obrigatórias
-
-- **Plannings:** Acontecem às segundas-feiras a cada 15 dias, às 20h.
-- **Reviews e Retros:** Realizadas às quintas-feiras a cada 15 dias, às 20h.
-- **Alinhamento em Caso de Ausência:** Se não puder participar de uma Planning, o mentor deve agendar uma reunião logo antes ou depois para alinhar as tarefas com o time de juniores.
-- **1:1s:** Devem ser realizados uma vez ao mês em um horário conveniente para mentor e júnior.
-- **Workshop Hard Skills:** Ocorre uma vez ao mês, na quarta quarta-feira do mês.
-- **Workshop Soft Skills:** Realizado uma vez ao mês, na segunda quarta-feira do mês.
-- **Encontro para Networking (Opcional):** Acontece uma vez ao mês, na primeira quarta-feira do mês.
