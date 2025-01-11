@@ -6,7 +6,7 @@ Essa documentação apresentará um pouco mais sobre como funciona a área de Pr
 
 ***
 
-## Nossos Valores
+## 1. Nossos Valores
 
 A Vertical de Produtos foi criada sobre uma base sólida, onde desde já, podemos perceber os nossos valores. Eles nos ajudam a alcançar os objetivos da equipe com o melhor aproveitamento possível, para que possamos apoiar todas as demais verticais do Ecossistema.
 
@@ -22,72 +22,72 @@ Conheça um pouco cada um deles.
 
 ***
 
-## Nossa Equipe
+## 2. Nossa Equipe
 
-A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa área apresentaremos melhor as pessoas que tornam tudo isso possível:
+A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa área apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
-### Head:
-* **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+- **Head**:
+  - **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)<br><br>
 
-### Mentores:
-* **Adriano Laurindo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Amanda Murta** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Daniel Yehoshua** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Diane Dias** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Felipe Mozart** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Fernando Facini** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Gabriel Botelho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Jéssica de Jesus** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Jorge Improissi** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Juliana Carvalho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Manoela Albertoni** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Maria Júlia** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Rafael Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Samara Jalloul** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Talles Santos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Thiago Arruda** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Weuler Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+- **Mentores**:
+  - **Adriano Laurindo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Amanda Murta** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Daniel Yehoshua** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Diane Dias** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Felipe Mozart** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Fernando Facini** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Gabriel Botelho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Jéssica de Jesus** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Jorge Improissi** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Juliana Carvalho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Manoela Albertoni** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Maria Júlia** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Rafael Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Samara Jalloul** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Talles Santos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Thiago Arruda** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Weuler Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)<br><br>
 
-### Juniores:
-* **Alice Petry** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Aline Boechat** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Alyson Rodrigues** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Andrezza Zenith** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Bárbara Luz** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Belit Alencar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Camila Campanhole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Drew Roza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Estela Passos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Gabriel Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Gabriela Carmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Gabrielle Candido** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Giselle Pessanha** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Helica Alves** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Highlander Halfeld** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Iris Souza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Isabella Maria** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Joana Aguiar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **João Gabriel** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Jonathan Spada** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Juliana Marques** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Kellen Martins** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Livia Figueiredo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Maira Leitole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Mayara Siqueira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Milena Sena** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Olavo Anselmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Orlando Netto** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Pedro Henrique** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Rodrigo Baracho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Talita Pereira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Tamires Lima** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Tatiana Batista** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Vitória Oliveira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-* **Zenith Carla** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+- **Juniores**:
+  - **Alice Petry** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Aline Boechat** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Alyson Rodrigues** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Andrezza Zenith** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Bárbara Luz** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Belit Alencar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Camila Campanhole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Drew Roza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Estela Passos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Gabriel Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Gabriela Carmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Gabrielle Candido** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Giselle Pessanha** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Helica Alves** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Highlander Halfeld** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Iris Souza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Isabella Maria** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Joana Aguiar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **João Gabriel** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Jonathan Spada** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Juliana Marques** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Kellen Martins** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Livia Figueiredo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Maira Leitole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Mayara Siqueira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Milena Sena** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Olavo Anselmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Orlando Netto** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Pedro Henrique** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Rodrigo Baracho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Talita Pereira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Tamires Lima** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Tatiana Batista** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Vitória Oliveira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Zenith Carla** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 
 ***
 
-## Nossos Pilares
+## 3. Nossos Pilares
 
 A vertical é dividida em quatro principais pilares: **Product Manager**, **Product Growth Marketing**, **Product Operations** e **Social Media**, onde cada um deles tem um papel importante para o funcionamento do nosso ecossistema e colaboram entre si para o alcance do nosso principal objetivo que é agregar valor na vida das pessoas através da entrega de produtos positivamente impactantes.
 
