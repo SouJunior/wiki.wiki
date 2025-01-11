@@ -18,7 +18,7 @@
 * **Olavo Anselmo** - Discord: @olavo_anselmo | [LinkedIn](https://www.linkedin.com/in/olavo-anselmo-0278a072/) <br><br>
 
 **Mentor**
-* **Fernando Facini** - Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
+* **Fernando Facini** - Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/) <br><br>
 
 **Head**
 * **Vanêssa Santana** - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
