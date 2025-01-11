@@ -22,3 +22,34 @@ Conheça um pouco cada um deles.
 - **C**omprometimento: Cumpra o que prometeu ou avise com o máximo de antecedência caso encontre um impedimento que impacte no prazo. A falta de cumprimento influencia não somente no trabalho de outras pessoas, como também na visão que elas terão de você.
 - **T**ransparência: Comunicação, seja ela verbal, escrita ou corporal é a chave de um bom profissional de Produtos. Na vertical nós prezamos pela transparência, seja ela para deixar de fácil acesso a todos em que estamos atuando, como na forma de trabalharmos constantemente para deixarmos a nossa comunicação clara e objetiva para o próximo.
 
+***
+
+## Nossa Equipe
+
+A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa área apresentaremos melhor as pessoas que tornam tudo isso possível:
+
+### Head:
+* **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+
+### Mentores:
+* **Adriano Laurindo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Amanda Murta** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Daniel Yehoshua** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Diane Dias** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Felipe Mozart** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Fernando Facini** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Gabriel Botelho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Jéssica de Jesus** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Jorge Improissi** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Juliana Carvalho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Manoela Albertoni** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Maria Júlia** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Rafael Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Samara Jalloul** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Talles Santos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Thiago Arruda** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+* **Weuler Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+
+### Juniores:
+* **Talita Pereira** | [Product Operations] | Discord: @talitaprp | [LinkedIn](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/)
+
