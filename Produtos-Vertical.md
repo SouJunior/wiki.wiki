@@ -27,6 +27,7 @@ Conheça um pouco cada um deles.
 A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
 - **Head**:
+
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
 |**Vanêssa Santana** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
