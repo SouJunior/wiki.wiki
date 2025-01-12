@@ -31,6 +31,8 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
 |**Vanêssa Santana**    | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)<br>[Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))<br>[Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)|
+
+> **SAIBA MAIS SOBRE O PAPEL E RESPONSABILIDADES DO HEAD DE PRODUTOS EM:** [HEAD DE PRODUTOS](https://github.com/SouJunior/wiki/wiki/Head-de-Produtos)
 <br>
 
 - **Mentores**:
@@ -54,6 +56,8 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |**Talles Santos** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/)
 |**Thiago Arruda** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @zeico | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/)
 |**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/) |
+
+> **SAIBA MAIS SOBRE O PAPEL E RESPONSABILIDADES DO MENTOR DE PRODUTOS EM:** [MENTOR DE PRODUTOS](https://github.com/SouJunior/wiki/wiki/Mentores-de-Produtos)
 <br>
 
 - **Juniores**:
@@ -96,6 +100,8 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |**Vitória Oliveira** | [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 |**Zenith Carla** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 
+> **SAIBA MAIS SOBRE O PAPEL E RESPONSABILIDADES DO JÚNIOR DE PRODUTOS EM:** [JÚNIOR DE PRODUTOS](https://github.com/SouJunior/wiki/wiki/Juniores-de-Produtos)
+
 ***
 
 ## 3. Nossos Pilares
@@ -113,3 +119,58 @@ A vertical é dividida em quatro principais pilares: **Product Manager**, **Prod
 
 ### Social Media:
 * 
+
+***
+
+## 4. Nossos Eventos
+
+xxxxxx
+
+### Checkpoints:
+* 
+
+### Checkpoint Mentores <> Head:
+* 
+
+### Monthly:
+* 
+
+### Monthly Juniores <> Head:
+* 
+
+### Workshops:
+* 
+
+### PDI:
+* 
+
+### Product Day:
+* 
+
+***
+
+## 5. Nossos Artefatos
+
+xxxxxx
+
+### Roadmap do Produto:
+* 
+
+### PRD:
+* 
+
+### Backlog do Produto:
+* 
+
+### User Story:
+* 
+
+### Go-to-market:
+* 
+
+### Brandbook:
+* 
+
+### Template de Post - Redes Sociais:
+* 
+
