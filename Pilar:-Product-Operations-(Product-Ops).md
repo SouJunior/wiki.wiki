@@ -65,22 +65,22 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 
 
 
-| Nome da Squad | Produto | Responsável + Cargo | Associate Product Manager |
-|-------------|-------------|-------------|-------------|
-| Web Wizards     | Site SouJunior Core     |      |
-| Atomics     | Site SouJunior Labs     |      |
-| New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimidados | Dashboard | | 
-| Ilimidados | Engenharia | | 
-| Akamaru | Portal de vagas | | 
-| Cereal Killers | Portal de vagas | | 
-| Acompanhamento | Portal de vagas | | 
-| Admin | Portal de vagas | | 
-| SJ Learning | SJ Learning | | 
-| BackForce  | BackOffice RH  | | 
-| POps | Product Operations | | 
-| Product Growth Marketing | Product Growth Marketing | | 
-| Engaje | Social Media | | 
+| Nome da Squad | Produto | Mentor | Associate Product Manager | Responsável + Cargo | 
+|-------------|-------------|-------------|-------------|-------------|
+| Web Wizards     | Site SouJunior Core     |      |      |
+| Atomics     | Site SouJunior Labs     |      |      |
+| New Gen (TI)     | Portal de Mentorias     |    |      |
+| Ilimidados | Dados - Dashboard (BI) | |       |
+| Ilimidados | Dados - Engenharia | |       |
+| Akamaru | Portal de Vagas | |       |
+| Cereal Killers | Portal de Vagas | |       |
+| Acompanhamento | Portal de Vagas | |       |
+| Admin | Portal de Vagas | |       |
+| SJ Learning | SJ Learning | |       |
+| BackForce  | BackOffice RH  | |       |
+| POps | Product Operations | |       |
+| Product Growth Marketing | Product Growth Marketing | |      | 
+| Engaje | Social Media | |       |
 
 
 ***
