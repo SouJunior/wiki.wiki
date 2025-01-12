@@ -52,7 +52,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |**Samara Jalloul** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @samarafjds | [LinkedIn](https://www.linkedin.com/in/samara-jalloul-321547187/)
 |**Talles Santos** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/)
 |**Thiago Arruda** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @zeico | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/)
-|**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)<br><br>
+|**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 
 - **Juniores**:
   - **Alice Petry** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
