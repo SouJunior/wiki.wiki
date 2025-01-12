@@ -30,31 +30,29 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
-|**Vanêssa Santana** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) * [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) * [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+|**Vanêssa Santana** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)<br>[Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))<br>[Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 - **Mentores**:
 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
 |**Adriano Laurindo** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @adrianolaurindo | [LinkedIn](https://www.linkedin.com/in/adrianolaurindo/)
-
-
-  - **Amanda Murta** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta/)
-  - **Daniel Yehoshua** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @danieldefault | [LinkedIn](https://www.linkedin.com/in/danielyehoshua/)
-  - **Diane Dias** | Pilar: [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | Discord: @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/diane-ferreira-dias/)
-  - **Felipe Mozart** | Pilar: [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | Discord: @femozart_86514 | [LinkedIn](https://www.linkedin.com/in/felipemozart/)
-  - **Fernando Facini** | Pilar: [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
-  - **Gabriel Botelho** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @gabot1995 | [LinkedIn](https://www.linkedin.com/in/gabrielcbotelho/)
-  - **Jéssica de Jesus** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @jessdjds | [LinkedIn](https://www.linkedin.com/in/jessicadejesus99/)
-  - **Jorge Improissi** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @improissi1840 | [LinkedIn](https://www.linkedin.com/in/improissi/)
-  - **Juliana Carvalho** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
-  - **Manoela Albertoni** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @manuproduct | [LinkedIn](https://www.linkedin.com/in/manoela-albertoni/)
-  - **Maria Júlia** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @majudonda | [LinkedIn](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/)
-  - **Rafael Silva** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @xjoycex | [LinkedIn](https://www.linkedin.com/in/rafahh-arauj0-/)
-  - **Samara Jalloul** | Pilar: [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | Discord: @samarafjds | [LinkedIn](https://www.linkedin.com/in/samara-jalloul-321547187/)
-  - **Talles Santos** | Pilar: [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | Discord: @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/)
-  - **Thiago Arruda** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @zeico | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/)
-  - **Weuler Silva** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)<br><br>
+|**Amanda Murta** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta/)
+|**Daniel Yehoshua** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @danieldefault | [LinkedIn](https://www.linkedin.com/in/danielyehoshua/)
+|**Diane Dias** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/diane-ferreira-dias/)
+|**Felipe Mozart** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @femozart_86514 | [LinkedIn](https://www.linkedin.com/in/felipemozart/)
+|**Fernando Facini** | [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
+|**Gabriel Botelho** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @gabot1995 | [LinkedIn](https://www.linkedin.com/in/gabrielcbotelho/)
+|**Jéssica de Jesus** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @jessdjds | [LinkedIn](https://www.linkedin.com/in/jessicadejesus99/)
+|**Jorge Improissi** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @improissi1840 | [LinkedIn](https://www.linkedin.com/in/improissi/)
+|**Juliana Carvalho** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
+|**Manoela Albertoni** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @manuproduct | [LinkedIn](https://www.linkedin.com/in/manoela-albertoni/)
+|**Maria Júlia** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @majudonda | [LinkedIn](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/)
+|**Rafael Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @xjoycex | [LinkedIn](https://www.linkedin.com/in/rafahh-arauj0-/)
+|**Samara Jalloul** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @samarafjds | [LinkedIn](https://www.linkedin.com/in/samara-jalloul-321547187/)
+|**Talles Santos** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/)
+|**Thiago Arruda** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @zeico | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/)
+|**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)<br><br>
 
 - **Juniores**:
   - **Alice Petry** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
