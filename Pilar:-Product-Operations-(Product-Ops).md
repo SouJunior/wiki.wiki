@@ -67,7 +67,7 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 
 | Nome da Squad | Produto | Mentor      | Associate Product Manager     | Responsável + Cargo       | 
 |-------------|-------------|-------------|-------------|-------------|
-| Web Wizards     | Site SouJunior Core     |      |      |
+| Web Wizards     | Site SouJunior Core     |                        |                          |                             
 | Atomics     | Site SouJunior Labs     |      |      |
 | New Gen (TI)     | Portal de Mentorias     |    |      |
 | Ilimidados | Dados - Dashboard (BI) | |       |
@@ -81,7 +81,7 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 | POps | Product Operations | |       |
 | Product Growth Marketing | Product Growth Marketing | |      | 
 | Engaje | Social Media | |       |
-
+ 
 
 ***
 
