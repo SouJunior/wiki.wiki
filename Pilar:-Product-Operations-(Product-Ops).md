@@ -65,7 +65,7 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 
 
 
-| Nome da Squad | Produto | Mentor | Associate Product Manager | Responsável + Cargo | 
+| Nome da Squad | Produto | Mentor      | Associate Product Manager     | Responsável + Cargo       | 
 |-------------|-------------|-------------|-------------|-------------|
 | Web Wizards     | Site SouJunior Core     |      |      |
 | Atomics     | Site SouJunior Labs     |      |      |
