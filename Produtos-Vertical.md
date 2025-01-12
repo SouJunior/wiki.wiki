@@ -30,8 +30,9 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
-|**Vanêssa Santana** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)<br>[Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))<br>[Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
-<br><br>
+|**Vanêssa Santana**    | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)<br>[Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))<br>[Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)|
+<br>
+
 - **Mentores**:
 
 | Nome | Pilar | Discord | LinkedIn|
@@ -52,44 +53,47 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |**Samara Jalloul** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @samarafjds | [LinkedIn](https://www.linkedin.com/in/samara-jalloul-321547187/)
 |**Talles Santos** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/)
 |**Thiago Arruda** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @zeico | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/)
-|**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Weuler Silva** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/) |
+<br>
 
 - **Juniores**:
-  - **Alice Petry** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Aline Boechat** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Alyson Rodrigues** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Andrezza Zenith** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Bárbara Luz** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Belit Alencar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Camila Campanhole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Drew Roza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Estela Passos** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Gabriel Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Gabriela Carmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Gabrielle Candido** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Giselle Pessanha** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Helica Alves** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Highlander Halfeld** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Iris Souza** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Isabella Maria** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Joana Aguiar** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **João Gabriel** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Jonathan Spada** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Juliana Marques** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Kellen Martins** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Livia Figueiredo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Maira Leitole** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Mayara Siqueira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Milena Sena** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Olavo Anselmo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Orlando Netto** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Pedro Henrique** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Rodrigo Baracho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Talita Pereira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Tamires Lima** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Tatiana Batista** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Vitória Oliveira** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Zenith Carla** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+| Nome | Pilar | Discord | LinkedIn|
+|-------------|-------------|-------------|-------------|
+|**Alice Petry** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Aline Boechat** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Alyson Rodrigues** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Andrezza Zenith** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Bárbara Luz** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Belit Alencar** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Camila Campanhole** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Drew Roza** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Estela Passos** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Gabriel Silva** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Gabriela Carmo** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Gabrielle Candido** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Giselle Pessanha** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Helica Alves** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Highlander Halfeld** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Iris Souza** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Isabella Maria** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Joana Aguiar** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**João Gabriel** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Jonathan Spada** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Juliana Marques** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Kellen Martins** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Livia Figueiredo** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Maira Leitole** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Mayara Siqueira** | [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Milena Sena** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Olavo Anselmo** | [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Orlando Netto** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Pedro Henrique** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Rodrigo Baracho** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Talita Pereira** | [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Tamires Lima** | [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Tatiana Batista** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Vitória Oliveira** | [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+|**Zenith Carla** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 
 ***
 
