@@ -30,7 +30,12 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
   - **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)<br><br>
 
 - **Mentores**:
-  - **Adriano Laurindo** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @adrianolaurindo | [LinkedIn](https://www.linkedin.com/in/adrianolaurindo/)
+
+| Nome | Pilar | Discord | LinkedIn|
+|-------------|-------------|-------------|-------------|
+|**Adriano Laurindo** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @adrianolaurindo | [LinkedIn](https://www.linkedin.com/in/adrianolaurindo/)
+
+
   - **Amanda Murta** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta/)
   - **Daniel Yehoshua** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @danieldefault | [LinkedIn](https://www.linkedin.com/in/danielyehoshua/)
   - **Diane Dias** | Pilar: [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | Discord: @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/diane-ferreira-dias/)
