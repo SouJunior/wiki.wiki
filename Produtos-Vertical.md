@@ -58,7 +58,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 
 - **Juniores**:
 
-| Nome | Pilar | Discord | LinkedIn|
+| Nome | Pilar | Discord (atualizar) | LinkedIn (atualizar)|
 |-------------|-------------|-------------|-------------|
 |**Alice Petry** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
 |**Aline Boechat** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
