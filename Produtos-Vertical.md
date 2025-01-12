@@ -31,7 +31,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
 |**Vanêssa Santana** | [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)<br>[Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)<br>[Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))<br>[Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
-
+<br><br>
 - **Mentores**:
 
 | Nome | Pilar | Discord | LinkedIn|
