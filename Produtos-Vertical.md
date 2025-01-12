@@ -24,28 +24,28 @@ Conheça um pouco cada um deles.
 
 ## 2. Nossa Equipe
 
-A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa área apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
+A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
 - **Head**:
   - **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)<br><br>
 
 - **Mentores**:
-  - **Adriano Laurindo** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Amanda Murta** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Daniel Yehoshua** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Diane Dias** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Felipe Mozart** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Fernando Facini** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Gabriel Botelho** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Adriano Laurindo** | Discord: @adrianolaurindo | [LinkedIn](https://www.linkedin.com/in/adrianolaurindo/)
+  - **Amanda Murta** | Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Daniel Yehoshua** | Discord: @danieldefault | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Diane Dias** | Discord: @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Felipe Mozart** | Discord: @femozart_86514 | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Fernando Facini** | Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Gabriel Botelho** | Discord: @gabot1995 | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Jéssica de Jesus** | Discord: @jessdjds | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Jorge Improissi** | Discord: @improissi1840 | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Juliana Carvalho** | Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Manoela Albertoni** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Maria Júlia** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Manoela Albertoni** | Discord: @manuproduct | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Maria Júlia** | Discord: @majudonda | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Rafael Silva** | Discord: @xjoycex | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Samara Jalloul** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Samara Jalloul** | Discord: @samarafjds | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Talles Santos** | Discord: @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
-  - **Thiago Arruda** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
+  - **Thiago Arruda** | Discord: @zeico | [LinkedIn](https://www.linkedin.com/in/weulersilva/)
   - **Weuler Silva** | Discord: @weuler | [LinkedIn](https://www.linkedin.com/in/weulersilva/)<br><br>
 
 - **Juniores**:
