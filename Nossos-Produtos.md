@@ -19,7 +19,7 @@
 ***
 
 ## Site SouJunior Core
-- Conheça mais sobre o produto em: [Produto Site SJ Core]()
+- Conheça mais sobre o produto em: [Produto Site SJ Core](https://github.com/SouJunior/wiki/wiki/Produto:-Site-SouJunior-Core)
 - Quadro do Produto: [Board SJ Site](https://github.com/orgs/SouJunior/projects/9)  
 - A Squad:  
   - [Site SouJunior Core - Web Wizards](https://github.com/SouJunior/wiki/wiki/Squad-Web-Wizard-%E2%80%90-Site-SouJunior)
@@ -29,7 +29,7 @@
 ***
 
 ## Site SouJunior Labs
-- Conheça mais sobre o produto em: [Produto Site SJ Labs]()
+- Conheça mais sobre o produto em: [Produto Site SJ Labs](https://github.com/SouJunior/wiki/wiki/Produto:-Site-SouJunior-Labs)
 - Quadro do Produto: [Board Site SJ Labs](https://github.com/orgs/SouJunior/projects/36)
 - A Squad:  
   - [Site SouJunior Labs - Atomics](https://github.com/SouJunior/wiki/wiki/Squad-Atomics-%E2%80%90-SouJunior-Labs)
@@ -41,7 +41,7 @@
 ***
 
 ## Portal de Mentorias
-- Conheça mais sobre o produto em: [Produto Portal de Mentorias]()
+- Conheça mais sobre o produto em: [Produto Portal de Mentorias](https://github.com/SouJunior/wiki/wiki/Produto:-Portal-de-Mentorias)
 - Quadro do Produto: [Board Portal de Mentorias](https://github.com/orgs/SouJunior/projects/11)  
 - A Squad:  
   - [Portal de Mentorias - NewGen TI](https://github.com/SouJunior/wiki/wiki/Squad-NewGen-TI-%E2%80%90-Portal-de-Mentorias)
@@ -54,7 +54,7 @@
 ***
 
 ## BackOffice RH
-- Conheça mais sobre o produto em: [Produto BackOffice RH]()
+- Conheça mais sobre o produto em: [Produto BackOffice RH](https://github.com/SouJunior/wiki/wiki/Produto:-BackOffice-RH)
 - Quadro do Produto: [Board BackOffice RH](https://github.com/orgs/SouJunior/projects/33)  
 - A Squad:  
   - [BackOffice RH - BackForce](https://github.com/SouJunior/wiki/wiki/Squad-Backoffice-RH)
@@ -78,7 +78,7 @@
 ***
 
 ## Dados, Dashes & Engenharia
-- Conheça mais sobre o produto em: [Produto Dados, Dashes & Eng]( )
+- Conheça mais sobre o produto em: [Produto Dados, Dashes & Eng](https://github.com/SouJunior/wiki/wiki/Produto:-Dados,-Dashes-&-Engenharia)
 - Quadro do Produto: [Board Dados, Dashes & Eng](https://github.com/orgs/SouJunior/projects/14)  
 - As Squads:  
   - [Dados & Dashes - Ilimidados BI](https://github.com/SouJunior/wiki/wiki/Squad-IlimiDados-%E2%80%90-Business-Intelligence-(BI))
