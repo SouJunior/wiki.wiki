@@ -65,22 +65,22 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 
 
 
-| Nome da Squad | Produto(s) | Responsável + cargo |Associate Product Manager |
+| Nome da Squad | Produto | Responsável + Cargo | Associate Product Manager |
 |-------------|-------------|-------------|-------------|
-| Web Wizard     | Site SouJunior Core     |      |
-|Atomics     | Site SouJunior Labs     |      |
+| Web Wizards     | Site SouJunior Core     |      |
+| Atomics     | Site SouJunior Labs     |      |
 | New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimitados | Dashboard | | 
-|Ilimitados | Engenharia | | 
-| Akamaru | Portald e vagas | | 
-| Cerial Killers | Portal de vagas | | 
+| Ilimidados | Dashboard | | 
+| Ilimidados | Engenharia | | 
+| Akamaru | Portal de vagas | | 
+| Cereal Killers | Portal de vagas | | 
 | Acompanhamento | Portal de vagas | | 
-| Admin| Portal de vagas | | 
+| Admin | Portal de vagas | | 
 | SJ Learning | SJ Learning | | 
-| BackOffice  | BackOffice  | | 
+| BackForce  | BackOffice RH  | | 
 | POps | Product Operations | | 
-| Severines do Growth | Product Growth | | 
-| Posicionados | Product Marketing Manager | | 
+| Product Growth Marketing | Product Growth Marketing | | 
+| Engaje | Social Media | | 
 
 
 ***
