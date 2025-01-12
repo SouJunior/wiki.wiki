@@ -27,7 +27,9 @@ Conheça um pouco cada um deles.
 A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
 - **Head**:
-  - **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)<br><br>
+| Nome | Pilar | Discord | LinkedIn|
+|-------------|-------------|-------------|-------------|
+|**Vanêssa Santana** |[Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) [Product Growth Marketing](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing) [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)<br><br>
 
 - **Mentores**:
 
@@ -40,7 +42,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
   - **Daniel Yehoshua** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @danieldefault | [LinkedIn](https://www.linkedin.com/in/danielyehoshua/)
   - **Diane Dias** | Pilar: [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | Discord: @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/diane-ferreira-dias/)
   - **Felipe Mozart** | Pilar: [Social Media](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media) | Discord: @femozart_86514 | [LinkedIn](https://www.linkedin.com/in/felipemozart/)
-  - **Fernando Facini** | Pilar: [Product Operarions](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
+  - **Fernando Facini** | Pilar: [Product Operations](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops)) | Discord: @fernandofacini | [LinkedIn](https://www.linkedin.com/in/fernandofacini/)
   - **Gabriel Botelho** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @gabot1995 | [LinkedIn](https://www.linkedin.com/in/gabrielcbotelho/)
   - **Jéssica de Jesus** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @jessdjds | [LinkedIn](https://www.linkedin.com/in/jessicadejesus99/)
   - **Jorge Improissi** | Pilar: [Product Manager](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager) | Discord: @improissi1840 | [LinkedIn](https://www.linkedin.com/in/improissi/)
