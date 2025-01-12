@@ -12,13 +12,13 @@ A Vertical de Produtos foi criada sobre uma base sólida, onde desde já, podemo
 
 Conheça um pouco cada um deles.
 
-- **P**roatividade: Não esperar que as "coisas aconteçam". Sempre tomar a iniciativa para pesquisar, perguntar e procurar soluções para as nossas atividades.
-- **R**esponsabilidade: Tomar decisões conscientes, bem como assumir e aprender quando não fizer a melhor escolha. Caso tenhamos que errar, precisamos errar rápido para que o impacto negativo seja o menor possível.
-- **O**rganização: O produteiro precisa lidar com uma agenda repleta de eventos, entregas e encontros. Dessa forma, ter sempre o tempo e os artefatos organizados, bem como as atividades planejadas, é essencial para a execução de um bom trabalho.
-- **D**eterminação: O trabalho não é fácil. A área de produtos requer muito de habilidades técnicas e comportamentais. Dessa forma é importante que o profissional seja determinado e focado para alçancar os seus objetivos.
-- **U**nião: Uma premissa básica é que "não fazemos nada sozinhos". Um time verdadeiramente unido nos ajuda a fazer entreas cada vez melhores, além de proporcionar um ambiente agradável para trabalhar.
-- **C**omprometimento: Cumpra o que prometeu ou avise com o máximo de antecedência caso encontre um impedimento que impacte no prazo. A falta de cumprimento influencia não somente no trabalho de outras pessoas, como também na visão que elas terão de você.
-- **T**ransparência: Comunicação, seja ela verbal, escrita ou corporal é a chave de um bom profissional de Produtos. Na vertical nós prezamos pela transparência, seja ela para deixar de fácil acesso a todos em que estamos atuando, como na forma de trabalharmos constantemente para deixarmos a nossa comunicação clara e objetiva para o próximo.
+- **P**ROATIVIDADE: Não esperar que as "coisas aconteçam". Sempre tomar a iniciativa para pesquisar, perguntar e procurar soluções para as nossas atividades.
+- **R**ESPONSABILIDADE: Tomar decisões conscientes, bem como assumir e aprender quando não fizer a melhor escolha. Caso tenhamos que errar, precisamos errar rápido para que o impacto negativo seja o menor possível.
+- **O**RGANIZAÇÃO: O produteiro precisa lidar com uma agenda repleta de eventos, entregas e encontros. Dessa forma, ter sempre o tempo e os artefatos organizados, bem como as atividades planejadas, é essencial para a execução de um bom trabalho.
+- **D**ETERMINAÇÃO: O trabalho não é fácil. A área de produtos requer muito de habilidades técnicas e comportamentais. Dessa forma é importante que o profissional seja determinado e focado para alçancar os seus objetivos.
+- **U**NIÃO: Uma premissa básica é que "não fazemos nada sozinhos". Um time verdadeiramente unido nos ajuda a fazer entreas cada vez melhores, além de proporcionar um ambiente agradável para trabalhar.
+- **C**OMPROMETIMENTO: Cumpra o que prometeu ou avise com o máximo de antecedência caso encontre um impedimento que impacte no prazo. A falta de cumprimento influencia não somente no trabalho de outras pessoas, como também na visão que elas terão de você.
+- **T**RANSPARÊNCIA: Comunicação, seja ela verbal, escrita ou corporal é a chave de um bom profissional de Produtos. Na vertical nós prezamos pela transparência, seja ela para deixar de fácil acesso a todos em que estamos atuando, como na forma de trabalharmos constantemente para deixarmos a nossa comunicação clara e objetiva para o próximo.
 
 ***
 
@@ -26,7 +26,7 @@ Conheça um pouco cada um deles.
 
 A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
-- **Head**:
+- **HEAD**:
 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
@@ -35,7 +35,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 > **SAIBA MAIS SOBRE O PAPEL E RESPONSABILIDADES DO HEAD DE PRODUTOS EM:** [HEAD DE PRODUTOS](https://github.com/SouJunior/wiki/wiki/Head-de-Produtos)
 <br>
 
-- **Mentores**:
+- **MENTORES**:
 
 | Nome | Pilar | Discord | LinkedIn|
 |-------------|-------------|-------------|-------------|
@@ -60,7 +60,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 > **SAIBA MAIS SOBRE O PAPEL E RESPONSABILIDADES DO MENTOR DE PRODUTOS EM:** [MENTOR DE PRODUTOS](https://github.com/SouJunior/wiki/wiki/Mentores-de-Produtos)
 <br>
 
-- **Juniores**:
+- **JUNIORES**:
 
 | Nome | Pilar | Discord (atualizar) | LinkedIn (atualizar)|
 |-------------|-------------|-------------|-------------|
@@ -108,17 +108,33 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 
 A vertical é dividida em quatro principais pilares: **Product Manager**, **Product Growth Marketing**, **Product Operations** e **Social Media**, onde cada um deles tem um papel importante para o funcionamento do nosso ecossistema e colaboram entre si para o alcance do nosso principal objetivo que é agregar valor na vida das pessoas através da entrega de produtos positivamente impactantes.
 
-### Product Manager:
-* 
+- **PRODUCT MANAGER**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
 
-### Product Growth Marketing:
-* 
+> **SAIBA MAIS SOBRE O PILAR "PRODUCT MANAGER" EM:** [PRODUCT MANAGER](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Manager)
+<br>
 
-### Product Operations:
-* 
+- **PRODUCT GROWTH MARKETING**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
 
-### Social Media:
-* 
+> **SAIBA MAIS SOBRE O PILAR "PRODUCT GROWTH MARKETING" EM:** [PRODUCT GROWTH MARKETING](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)
+<br>
+
+- **PRODUCT OPERATIONS**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+> **SAIBA MAIS SOBRE O PILAR "PRODUCT OPERATIONS" EM:** [PRODUCT OPERATIONS](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))
+<br>
+
+- **SOCIAL MEDIA**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+> **SAIBA MAIS SOBRE O PILAR "SOCIAL MEDIA" EM:** [SOCIAL MEDIA](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media)
+<br>
 
 ***
 
@@ -126,26 +142,55 @@ A vertical é dividida em quatro principais pilares: **Product Manager**, **Prod
 
 xxxxxx
 
-### Checkpoints:
-* 
+- **CHECKPOINTS MENTORES <> JUNIORES**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
 
-### Checkpoint Mentores <> Head:
-* 
+<br>
 
-### Monthly:
-* 
+- **CHECKPOINT MENTORES <> HEAD**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
 
-### Monthly Juniores <> Head:
-* 
+<br>
 
-### Workshops:
-* 
+- **MONTHLY**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
 
-### PDI:
-* 
+<br>
 
-### Product Day:
-* 
+- **MONTHLY JUNIORES <> HEAD**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+<br>
+
+- **WORKSHOPS**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+<br>
+
+- **PDI**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+<br>
+
+- **PRODUCT DAY**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+<br>
+
+- **GAMIFICAÇÃO**:
+  - xxxxxxxxxxx
+  - xxxxxxxxxxx
+
+> **SAIBA MAIS SOBRE A GAMIFICAÇÃO DA VERTICAL DE PRODUTOS EM:** [PRODUCT GAMIFICATION](https://github.com/SouJunior/wiki/wiki/Product-Gamification)
+
+<br>
 
 ***
 
@@ -174,3 +219,8 @@ xxxxxx
 ### Template de Post - Redes Sociais:
 * 
 
+***
+
+## 6. Alinhamento 2025
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
