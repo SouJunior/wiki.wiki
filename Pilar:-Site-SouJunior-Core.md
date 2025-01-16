@@ -22,7 +22,7 @@ Kellen Martins  - Discord: @kellmartins__ | [LinkedIn](https://www.linkedin.com/
 
 **Mentor**
 
-Gabriel Botelho  - Discord: @gabot1995 | LinkedIn 
+Gabriel Botelho  - Discord: @gabot1995 | [LinkedIn](https://www.linkedin.com/in/gabrielcbotelho/) 
 
 
 **Head**
