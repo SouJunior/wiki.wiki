@@ -3,7 +3,9 @@
 **Nome da Squad:** Atomics
 
 **Objetivo:** A SouJunior enfrentava um desafio: atender todas as pessoas interessadas em aprender com a SJ. A solução encontrada por Brandão (CEO da Sou Junior) foi criar uma iniciativa voluntária que funcionasse de forma independente da Sou Junior e que fosse colaborativa. Assim nasceu o Labs.
+
 Com a missão de fomentar o desenvolvimento de novos produtos e fortalecer o background profissional de seus membros, o core business do Labs é oferecer um ambiente dinâmico e colaborativo para a concepção de produtos inovadores.
+
 Atualmente, o foco da squad Atomics é o desenvolvimento do site e do backoffice do Labs. O site tem como objetivo se tornar um produto que atue como um verdadeiro cartão de visitas da iniciativa Labs e que sirva como um canal de acesso para possíveis patrocinadores e parceiros. Já o backoffice será uma plataforma centralizada e organizada para realizar a gestão dos produtos desenvolvidos no Labs. 
 
 **Produto/Entregáveis:** Site SouJunior Labs e BackOffice
