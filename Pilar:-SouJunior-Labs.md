@@ -45,7 +45,3 @@ Checkpoint Semanal | Terças às 19h30
 Retro e Review *Quinzenal | Quintas às 19h30
 
 ### Principal contato da Squad
-
-Jhonatan Costa Amaral - Discord: @jhonny.exe | [LinkedIn](https://www.linkedin.com/in/jhonatancostaamaral/)
-
-Hellen Parpinelli - Discord: @hparpinelli_90451 | [LinkedIn](https://www.linkedin.com/in/hellenparpinelli/)
