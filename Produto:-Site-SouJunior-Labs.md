@@ -14,10 +14,6 @@ Já o backoffice é projetado para ser uma plataforma centralizada e organizada,
 
 A squad Atomics existe para dar suporte à missão do Labs, entregando soluções tecnológicas que potencializam a capacidade da SouJunior de impactar mais pessoas. Nosso trabalho fortalece a operação do Labs e visa gerar valor para a SouJunior, promovendo inovação, desenvolvimento de talentos e expansão de parcerias.
 
-
-***
-
-
 **Produto/Entregáveis:** Site SouJunior Labs e BackOffice
 
 
