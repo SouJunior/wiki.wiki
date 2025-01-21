@@ -6,7 +6,13 @@
 
 Com a missão de fomentar o desenvolvimento de novos produtos e fortalecer o background profissional de seus membros, o core business do Labs é oferecer um ambiente dinâmico e colaborativo para a concepção de produtos inovadores.
 
-Atualmente, o foco da squad Atomics é o desenvolvimento do site e do backoffice do Labs. O site tem como objetivo se tornar um produto que atue como um verdadeiro cartão de visitas da iniciativa Labs e que sirva como um canal de acesso para possíveis patrocinadores e parceiros. Já o backoffice será uma plataforma centralizada e organizada para realizar a gestão dos produtos desenvolvidos no Labs. 
+Atualmente, a squad Atomics desempenha um papel fundamental na estruturação e no crescimento do Labs, focando no desenvolvimento do **site oficial** e do **backoffice** da iniciativa.
+
+O site tem como objetivo se tornar um verdadeiro cartão de visitas da iniciativa Labs, consolidando sua identidade, atraindo possíveis patrocinadores e parceiros, e ampliando a visibilidade da iniciativa. 
+
+Já o backoffice é projetado para ser uma plataforma centralizada e organizada, permitindo a gestão eficiente dos produtos desenvolvidos no Labs e garantindo que a produção de inovação aconteça de forma estruturada e sustentável.
+
+A squad Atomics existe para dar suporte à missão do Labs, entregando soluções tecnológicas que potencializam a capacidade da SouJunior de impactar mais pessoas. Nosso trabalho fortalece a operação do Labs e visa gerar valor para a SouJunior, promovendo inovação, desenvolvimento de talentos e expansão de parcerias.
 
 **Produto/Entregáveis:** Site SouJunior Labs e BackOffice
 
