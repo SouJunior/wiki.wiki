@@ -14,7 +14,15 @@ Já o backoffice é projetado para ser uma plataforma centralizada e organizada,
 
 A squad Atomics existe para dar suporte à missão do Labs, entregando soluções tecnológicas que potencializam a capacidade da SouJunior de impactar mais pessoas. Nosso trabalho fortalece a operação do Labs e visa gerar valor para a SouJunior, promovendo inovação, desenvolvimento de talentos e expansão de parcerias.
 
+
+***
+
+
 **Produto/Entregáveis:** Site SouJunior Labs e BackOffice
+
+
+***
+
 
 ### Equipe
 
@@ -36,6 +44,10 @@ Amanda Murta - Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta
 
 Vanêssa Santana - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
+
+***
+
+
 ### Ferramentas
 
 [GitHub](https://github.com/orgs/SouJunior/projects/36)
@@ -44,6 +56,10 @@ Vanêssa Santana - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.co
 
 [Discord](https://discord.com/channels/1039135265966526525/1091434634203639828)
 
+
+***
+
+
 ### Reuniões
 
 Sprint Planning *Quinzenal | Segundas às 19h30
@@ -51,5 +67,9 @@ Sprint Planning *Quinzenal | Segundas às 19h30
 Checkpoint Semanal | Terças às 19h30
 
 Retro e Review *Quinzenal | Quintas às 19h30
+
+
+***
+
 
 ### Principal contato da Squad
