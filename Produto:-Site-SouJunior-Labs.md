@@ -69,3 +69,5 @@ Retro e Review *Quinzenal | Quintas às 19h30
 
 
 ### Principal contato da Squad
+
+Lívia Figueiredo - Discord: @liviafigueiredof | [LinkedIn](https://www.linkedin.com/in/livia-figueiredo/)
