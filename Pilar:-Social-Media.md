@@ -4,7 +4,7 @@
 
 **Objetivo:** _[descreva o objetivo do time de produto da squad Social Media]_
 
-**Produto/Entregáveis:** _[preencha aqui o produto que a squad trabalha. Pode ser preenchido as redes sociais que a squad usa, por exemplo] _
+**Produto/Entregáveis:** _[preencha aqui o produto que a squad trabalha. Pode ser preenchido as redes sociais que a squad usa, por exemplo]_
 
 
 ***
