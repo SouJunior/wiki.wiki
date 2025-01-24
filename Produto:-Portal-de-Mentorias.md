@@ -1,7 +1,7 @@
 # **Visão Geral**  
 **Nome da Squad:** Portal de Mentorias  
 
-<p align="justify"> **Objetivo:** O Portal de Mentorias da SouJunior visa conectar profissionais em início de carreira ou em transição profissional a mentores experientes e qualificados, criando um ambiente de troca de conhecimento e apoio mútuo. Por meio de uma plataforma gratuita e responsiva, mentores capacitados compartilham suas expertises de forma personalizada, ajudando os mentorados a esclarecer dúvidas, aprimorar habilidades e traçar caminhos profissionais mais assertivos. O objetivo principal é promover o desenvolvimento dos mentorados enquanto proporciona aos mentores uma experiência enriquecedora de contribuição e altruísmo, fortalecendo a comunidade profissional.</p>  
+<p align="justify"> Objetivo: O Portal de Mentorias da SouJunior visa conectar profissionais em início de carreira ou em transição profissional a mentores experientes e qualificados, criando um ambiente de troca de conhecimento e apoio mútuo. Por meio de uma plataforma gratuita e responsiva, mentores capacitados compartilham suas expertises de forma personalizada, ajudando os mentorados a esclarecer dúvidas, aprimorar habilidades e traçar caminhos profissionais mais assertivos. O objetivo principal é promover o desenvolvimento dos mentorados enquanto proporciona aos mentores uma experiência enriquecedora de contribuição e altruísmo, fortalecendo a comunidade profissional.</p>  
 
 
 ## Produto/Entregáveis  
