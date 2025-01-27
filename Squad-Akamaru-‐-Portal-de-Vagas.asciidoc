@@ -6,8 +6,6 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 * Agilista
 
 
-> Afonso Alves -  https://www.linkedin.com/in/afonso-alves-073a41137[Linkedin] https://github.com/AfonsoAlves1985[Github]
-
 > Bruna dos S Cardoso Mota- https://www.linkedin.com/in/bruna-cardoso-48236b2b0[Linkedin]
                    
 > Mentor(a): Emerson Silva- https://www.linkedin.com/in/emnsilva/[Linkedin]
@@ -16,8 +14,9 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 * Associate Product Manager (APM)
  
 > Giselle Pessanha  -  https://www.linkedin.com/in/giselle-pessanha/[Linkedin] 
+> Alice Petry - https://www.linkedin.com/in/alicepetry/[Linkedin]
 
-> Mentor(a) - Vanessa Santana
+> Mentor(a) - Adriano Laurindo - https://www.linkedin.com/in/adrianolaurindo/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app[Linkedin]
 
 
 * Front-end
@@ -32,24 +31,20 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 * Back-end
 
 > José Lázaro - https://www.linkedin.com/in/joselazaropassosjunior/[Linkedin]  - https://github.com/joselazarojunior[Github]
- 
-> 
 
 > Mentor(a): Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
 
 
 * QA 
 
-> 
-  
-> Mentor(a): Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
+> Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
+ 
+> Mentor(a):
 
 * UX
 
 > Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] 
-  
-> 
-
+ 
 > Mentor(a):
 
 ----
