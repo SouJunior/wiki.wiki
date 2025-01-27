@@ -16,7 +16,7 @@
 
 ### Mentor
 
-* ** Juliana Nobrega** - Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
+* **Juliana Nobrega** - Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
 
 
 ### Head
