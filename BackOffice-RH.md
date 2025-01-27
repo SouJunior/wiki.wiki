@@ -4,15 +4,15 @@
 
 **Objetivo:** O objetivo da squad de BackOffice visa otimizar as operações diárias no setor de Recursos Humanos da Sou Junior, oferecendo uma visão mais completa e detalhada da jornada de membros (júnior, mentor e apoiador) ao longo de seu período na organização. O sistema também permitirá a criação, acompanhamento e gestão das vagas de recrutamento de forma eficiente, além de centralizar dados e garantir históricos de cada membro. Com isso, será possível monitorar o progresso de cada processo seletivo. Esse projeto traz benefícios diretos para a equipe de RH e para os membros como um todo.
 
-**Produto/Entregáveis: Centralização de Dados | Gestão de Vagas | Relatórios Estratégicos |
+**Produto/Entregáveis:** Centralização de Dados | Gestão de Vagas | Relatórios Estratégicos |
 
 
 ***
 
 ### Equipe
 
-* ** Juliana Marques** - Discord: @julianamarques02| [LinkedIn](https://www.linkedin.com/in/juliana-marques/)
-* ** Estela Passos** - Discord: @estelapassos_66020 | [LinkedIn](https://www.linkedin.com/in/estela-passos/)
+* **Juliana Marques** - Discord: @julianamarques02| [LinkedIn](https://www.linkedin.com/in/juliana-marques/)
+* **Estela Passos** - Discord: @estelapassos_66020 | [LinkedIn](https://www.linkedin.com/in/estela-passos/)
 
 ### Mentor
 
