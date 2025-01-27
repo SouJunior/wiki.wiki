@@ -60,7 +60,9 @@ Vanêssa Santana - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.co
 
 Sprint Planning *Quinzenal | Segundas às 19h30
 
-Checkpoint Semanal | Terças às 19h30
+Checkpoint com a Squad *Quinzenal | Segundas às 19h30
+
+Checkpoint Semanal com Mentor | Terças às 19h30
 
 Retro e Review *Quinzenal | Quintas às 19h30
 
