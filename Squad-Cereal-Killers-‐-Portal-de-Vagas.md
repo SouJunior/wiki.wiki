@@ -34,7 +34,7 @@
 
 * Frontend
  
-> Guilherme Monteiro - [Linkedin] (https://www.linkedin.com/in/guilherme-monteiro-b38086194/ )
+> Guilherme Monteiro - [Linkedin](https://www.linkedin.com/in/guilherme-monteiro-b38086194/)
 
 > 
 
