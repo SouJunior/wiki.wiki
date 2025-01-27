@@ -14,6 +14,7 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 * Associate Product Manager (APM)
  
 > Giselle Pessanha  -  https://www.linkedin.com/in/giselle-pessanha/[Linkedin] 
+
 > Alice Petry - https://www.linkedin.com/in/alicepetry/[Linkedin]
 
 > Mentor(a) - Adriano Laurindo - https://www.linkedin.com/in/adrianolaurindo/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app[Linkedin]
