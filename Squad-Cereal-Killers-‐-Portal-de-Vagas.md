@@ -15,9 +15,9 @@
 
 > Pedro Henrique Martins Nunes - [Linkedin](https://https://www.linkedin.com/in/pedromnu/ )
 
-> Mentor(a):
+> Mentor(a): Jéssica de Jesus - [Linkedin](https://https://www.linkedin.com/in/jessicadejesus99/ )
+             Jorge Improissi - [Linkedin](https://https://www.linkedin.com/in/improissi/ )
 
- 
 
 * Product Growth 
 > Gabriel Silva - [Linkedin](https://www.linkedin.com/in/gabriel-silvag/) - [Github](https://github.com/gabrielahau) 
@@ -34,7 +34,7 @@
 
 * Frontend
  
-> 
+> Guilherme Monteiro - [Linkedin] (https://www.linkedin.com/in/guilherme-monteiro-b38086194/ )
 
 > 
 
