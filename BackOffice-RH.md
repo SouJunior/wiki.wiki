@@ -16,7 +16,7 @@
 
 ### Mentor
 
-* ** Juliana Nobrega - Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
+* ** Juliana Nobrega** - Discord: @jpnobregac | [LinkedIn](https://www.linkedin.com/in/juliana-nobrega-pm/)
 
 
 ### Head
@@ -29,7 +29,7 @@
 
 [Quadro Kanban](https://github.com/orgs/SouJunior/projects/33)
 
-Drive (https://docs.google.com/document/d/1_MK6SXn6msiz8AG5OVF_7W9_7I0vGCTeWUAVgGg58_U/edit?tab=t.0)
+[Drive](https://docs.google.com/document/d/1_MK6SXn6msiz8AG5OVF_7W9_7I0vGCTeWUAVgGg58_U/edit?tab=t.0)
 
 [Discord](https://discord.gg/QVe9BZX4)
 
