@@ -4,7 +4,7 @@
 
 **Objetivo:** A Squad de Acompanhamento tem como responsabilidade principal o gerenciamento do acompanhamento após a etapa de candidatura, fornecendo melhorias na experiência dos usuários. O foco é garantir um processo seletivo transparente, eficiente e colaborativo, abrangendo candidatos e empresas, desde a candidatura até a conclusão do processo.
 
-**Produto/Entregáveis:** Desenvolvimento das US | Condução, estruturação e análise de entrevistas | Etapas do processo seletivo | Feedbacks da empresa para o candidato e para a SouJunior | Gestão de candidaturas | Protótipos de baixa fidelidade |
+**Produto/Entregáveis:** Etapas do processo seletivo | Feedbacks da empresa para o candidato e para a SouJunior | Gestão de candidaturas 
 
 ***
 
@@ -25,13 +25,15 @@ Vanêssa Santana - Discord: @vanessasantana |[LinkedIn](https://www.linkedin.com
 
 ### Ferramentas 
 
-[[Quadro Kanban](https://github.com/orgs/SouJunior/projects/12/views/1)](https://github.com/orgs/SouJunior/projects/12/views/1)
+[[Quadro Kanban](https://github.com/orgs/SouJunior/projects/3/views/1?filterQuery=label%3A%22gest%C3%A3o+de+acompanhamento+-+vagas%22)
 
-[[Drive](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J)](https://drive.google.com/drive/folders/1zwX_n2_Tifto2mymRJ2uPWtLRdonni-J)
+[[Drive] (https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
 
-[[Discord](https://discord.gg/BnP3NvUd)](https://discord.gg/BnP3NvUd)
+[[Discord](https://discord.com/channels/1039135265966526525/1103736629748842558)
 
-[[Notion](https://www.notion.so/Acompanhamento-1534f3a67daa8046a256faf2617842e7?pvs=21)](https://www.notion.so/Acompanhamento-1534f3a67daa8046a256faf2617842e7?pvs=21)
+[[Notion](https://www.notion.so/mariajulia-donda/[Acompanhamento](https://www.notion.so/mariajulia-donda/Acompanhamento-1534f3a67daa8046a256faf2617842e7)-1534f3a67daa8046a256faf2617842e7)
+
+
 
 
 
