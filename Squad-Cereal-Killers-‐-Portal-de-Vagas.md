@@ -44,7 +44,7 @@
 
 > Lucas Oliveira de Paiva Bezerra - [Linkedin](https://https://www.linkedin.com/in/lucas-oliveira-06a233265/) - [Github](https://github.com/lucasopb)
  
-> Mentor(a): Mikael Melo - (https://www.linkedin.com/in/mikael-melo)[Linkedin]
+> Mentor(a): Mikael Melo - (https://www.linkedin.com/in/mikael-melo) [Linkedin]
  
 
 
