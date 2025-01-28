@@ -25,13 +25,13 @@ Vanêssa Santana - Discord: @vanessasantana |[LinkedIn](https://www.linkedin.com
 
 ### Ferramentas 
 
-[[Quadro Kanban](https://github.com/orgs/SouJunior/projects/3/views/1?filterQuery=label%3A%22gest%C3%A3o+de+acompanhamento+-+vagas%22)
+[Quadro Kanban](https://github.com/orgs/SouJunior/projects/3/views/1?filterQuery=label%3A%22gest%C3%A3o+de+acompanhamento+-+vagas%22)
 
-[[Drive](https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
+[Drive](https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
 
-[[Discord](https://discord.com/channels/1039135265966526525/1103736629748842558)
+[Discord](https://discord.com/channels/1039135265966526525/1103736629748842558)
 
-[[Notion](https://www.notion.so/mariajulia-donda/[Acompanhamento](https://www.notion.so/mariajulia-donda/Acompanhamento-1534f3a67daa8046a256faf2617842e7)-1534f3a67daa8046a256faf2617842e7)
+[Notion](https://www.notion.so/mariajulia-donda/[Acompanhamento](https://www.notion.so/mariajulia-donda/Acompanhamento-1534f3a67daa8046a256faf2617842e7)-1534f3a67daa8046a256faf2617842e7)
 
 
 
