@@ -30,7 +30,7 @@
 
 ### Ferramentas 
 
-[Quadro Kanban](https://github.com/orgs/SouJunior/projects/39) 
+[Quadro Kanban](https://github.com/orgs/SouJunior/projects/50/views/1) 
 
 [Drive](https://drive.google.com/drive/folders/12Rwms7hLUlyX-5uQqUG8ZqMeL_eCpel-) 
 
