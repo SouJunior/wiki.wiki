@@ -38,15 +38,15 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 * QA 
 
-> Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
+> 
  
-> Mentor(a):
+> Mentor(a): Isaac Meneguini https://www.linkedin.com/in/isaac-meneguini-a96200295[Linkedin]
 
 * UX
 
 > Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] 
  
-> Mentor(a):
+> Mentor(a): Eduardo Hessel - [Linkedin]https://www.linkedin.com/in/eduardohessel/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
 
 ----
 
