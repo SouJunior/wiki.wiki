@@ -45,8 +45,7 @@
 
 > Lucas Oliveira de Paiva Bezerra - [Linkedin](https://https://www.linkedin.com/in/lucas-oliveira-06a233265/) - [Github](https://github.com/lucasopb)
  
-> Raiane da Silva Oliveira  - [Linkedin](https://https://www.linkedin.com/in/raiane-oliveira-dev/) - [Github](https://github.com/raiane-oliveira)  
-
+> 
 > Mentor(a):  
 
 
