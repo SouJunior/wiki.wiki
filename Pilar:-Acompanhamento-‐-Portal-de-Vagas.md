@@ -43,6 +43,7 @@ Vanêssa Santana - Discord: @vanessasantana | [[LinkedIn](https://www.linkedin.c
 ### Reuniões
 
 Checkpoint Semanal - Equipe | Quartas-feiras às 19:30h
+
 Checkpoint Semanal - Produto | Quartas-feiras às 20h
 
 ***
