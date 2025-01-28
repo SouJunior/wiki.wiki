@@ -16,13 +16,14 @@
 > Pedro Henrique Martins Nunes - [Linkedin](https://https://www.linkedin.com/in/pedromnu/ )
 
 > Mentor(a): Jéssica de Jesus - [Linkedin](https://https://www.linkedin.com/in/jessicadejesus99/ )
+
              Jorge Improissi - [Linkedin](https://https://www.linkedin.com/in/improissi/ )
 
 
 * Product Growth 
 > Gabriel Silva - [Linkedin](https://www.linkedin.com/in/gabriel-silvag/) - [Github](https://github.com/gabrielahau) 
 
-> Mentor(a):
+> Mentor(a): Samara Jalloul - [Linkedin]https://www.linkedin.com/in/samara-jalloul-321547187/
 
 
 * UX
@@ -36,7 +37,7 @@
  
 > Guilherme Monteiro - [Linkedin](https://www.linkedin.com/in/guilherme-monteiro-b38086194/)
 
-> 
+> Arisson Lima Freire - [Linkedin](https://www.linkedin.com/in/arissonlima/)
 
 > Mentor(a): 
  
@@ -45,8 +46,8 @@
 
 > Lucas Oliveira de Paiva Bezerra - [Linkedin](https://https://www.linkedin.com/in/lucas-oliveira-06a233265/) - [Github](https://github.com/lucasopb)
  
-> 
-> Mentor(a):  
+> Mentor(a): Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
+ 
 
 
 * QA
