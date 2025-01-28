@@ -48,11 +48,7 @@ Checkpoint Semanal - Produto | Quartas-feiras às 20h
 
 
 ### Principal contato da Squad
-Aline Boechat
-
-Discord: @aline_nb
-
-Cel.: (21) 99303-9388
+Aline Boechat| Discord: @aline_nb | Cel.: (21) 99303-9388
 
 
 
