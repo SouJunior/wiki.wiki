@@ -50,7 +50,7 @@ Checkpoint Semanal | Quarta-feiras às 19:30h
 
 
 ### Principal contato da Squad
-Samara Jalloul | Discord: @samarafjds
+João Gabriel Ferreira | Discord: @ogabrieljoao
 
 
 
