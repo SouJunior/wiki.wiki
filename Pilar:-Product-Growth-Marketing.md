@@ -16,10 +16,10 @@
 * **João Gabriel Ferreia** - Discord: @ogabrieljoao | [LinkedIn](https://www.linkedin.com/in/jgsferreira/)
 * **Andrezza Resende** - Discord: @andrezza1564 | [LinkedIn](https://www.linkedin.com/in/andrezza-resende-zenith/)
 * **Mayara Siqueira** - Discord: @maaysiq | [LinkedIn](https://www.linkedin.com/in/may-siqueira/)
-* **Gabriel** - Discord: @... | [LinkedIn](...) <br><br>
+* **Gabriel** - Discord: @gabrielvinicius2290 | [LinkedIn](...) <br><br>
 
 **Mentor**
-* **Samara Jalloul** - Discord: @samarafjds | [LinkedIn](...) <br><br>
+* **Samara Jalloul** - Discord: @samarafjds | [LinkedIn](https://www.linkedin.com/in/samara-jalloul-321547187/) <br><br>
 * **Talles Henrique** - Discord: @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/) <br><br>
 
 **Head**
