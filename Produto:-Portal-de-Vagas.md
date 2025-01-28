@@ -12,13 +12,13 @@
 
 ### Equipe 
 
-**Associate Product Manager**
-(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)
+**Associate Product Manager** <br>
+(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)<br>
 
-**Mentor**
-(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)
+**Mentor**<br>
+(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)<br>
 
-**Head**
+**Head**<br>
 (nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)
 
 ***
