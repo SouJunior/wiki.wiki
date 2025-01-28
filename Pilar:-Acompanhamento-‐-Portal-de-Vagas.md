@@ -27,7 +27,7 @@ Vanêssa Santana - Discord: @vanessasantana |[LinkedIn](https://www.linkedin.com
 
 [[Quadro Kanban](https://github.com/orgs/SouJunior/projects/3/views/1?filterQuery=label%3A%22gest%C3%A3o+de+acompanhamento+-+vagas%22)
 
-[[Drive] (https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
+[[Drive](https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
 
 [[Discord](https://discord.com/channels/1039135265966526525/1103736629748842558)
 
