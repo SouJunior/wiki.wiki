@@ -1,10 +1,10 @@
 ### Visão Geral
 
-**Nome da Squad:** _[aqui você preenche o nome ou apelido da sua squad. O meu time por exemplo é um time de Product Ops, cujo apelido é POps]_
+**Nome da Squad:** Social Media 
 
 **Objetivo:** _[descreva o objetivo do time de produto da squad Social Media]_
 
-**Produto/Entregáveis:** _[preencha aqui o produto que a squad trabalha. Pode ser preenchido as redes sociais que a squad usa, por exemplo]_
+**Produto/Entregáveis:** LinkedIn | TikTok | Instagram | Blog
 
 
 ***
@@ -13,29 +13,33 @@
 ### Equipe 
 
 **Associate Product Managers:**
-* **_[nome da pessoa]** | Discord: [@ do discord] | [Link do LinkedIn da pessoa]_ <br><br>
+* **Milena Sena** | Discord: @amorinha4804 | [LinkedIn](https://www.linkedin.com/in/milena-cristina-rodrigues111/) <br><br>
 
-**Mentor**
-* **_[nome da pessoa]** | Discord: [@ do discord] | [Link do LinkedIn da pessoa]_ <br><br>
+**Mentores**
+* **Diane Dias** | Discord: @dianeferreiradias_58892 | [LinkedIn](https://www.linkedin.com/in/diane-ferreira-dias/) <br>
+* **Felipe Mozart** | Discord: @femozart_86514 | [LinkedIn](https://www.linkedin.com/in/felipemozart/) <br><br>
 
 **Head**
-* **_[nome da pessoa]** | Discord: [@ do discord] | [Link do LinkedIn da pessoa]_ <br><br>
+* **Vanêssa Santana** | Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/) <br><br>
 
 ***
 
 ### Ferramentas 
 
-_[Aqui você preenche as ferramentas que sua squad usa, como por exemplo o Github onde tem o quadro kanban ; a pasta do Drive onde tem os documentos e arquivos e o discord. Todas as ferramentas precisam estar com o link]_
+[Github](https://github.com/) <br> 
+[Canva](https://www.canva.com/pt_br/)<br> 
+[Adobe](https://www.adobe.com/br/creativecloud/campaign/pricing.html?gclid=CjwKCAiA-ty8BhA_EiwAkyoa3z6nF6yQ4ZYT2tfr4Jxpdhlkjq7opejw6FyL3TRctdD9jnCZjgWWjhoCWh0QAvD_BwE&sdid=2NVQC2QJ&mv=search&mv2=paidsearch&ef_id=CjwKCAiA-ty8BhA_EiwAkyoa3z6nF6yQ4ZYT2tfr4Jxpdhlkjq7opejw6FyL3TRctdD9jnCZjgWWjhoCWh0QAvD_BwE:G:s&s_kwcid=AL!3085!3!459896307784!e!!g!!adobe!188193342!10039593102&gad_source=1)<br> 
+[Drive](https://drive.google.com/drive/my-drive?hl=pt-br) <br>
 
 ***
 
 
 ### Reuniões
 
-_[Aqui você preenche as reuniões que sua squad faz, dias da semana e horário. Exemplo: checkpoint | toda segunda-feira às 19h]_
+Checkpoint | Toda quinta-feira às 20h30
 
 ***
 
 
 ### Principal contato da Squad
-_[nessa parte você preenche a pessoa que vai servir de "ponte" entre a squad de social mídia e as demais. Sempre que qualquer pessoa do projeto precisar de algo do Social, essa pessoa vai contatar o contato principal. Aqui você preenche o nome da pessoa + @ do discord. Ex: Talita Pereira | Discord: @talitaprp]_
+Vanêssa Santana | Discord: @vanessasantana
