@@ -11,17 +11,15 @@
 
 ### Equipe 
 
-**Associate Product Manager** <br>
-Aline Boechat - Discord: @aline_nb | [[LinkedIn](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/)](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/) [[Aline Boechat 🏳️‍🌈 | LinkedIn](https://www.linkedin.com/in/alineboechat/)](https://www.linkedin.com/in/alineboechat/)
-
-Tatiana C. Batista - Discord: @Tatianacbatista | [[LinkedIn](https://www.linkedin.com/in/vitoriapaula/)](https://www.linkedin.com/in/vitoriapaula/) [[Tatiana C. Batista | LinkedIn](https://www.linkedin.com/in/tatianacbatista/)](https://www.linkedin.com/in/tatianacbatista/)
-
+**Associate Product Manager** <br><br>
+Aline Boechat - Discord: @aline_nb |[LinkedIn](https://www.linkedin.com/in/alineboechat/)<br><br>
+Tatiana C. Batista - Discord: @Tatianacbatista | [LinkedIn](https://www.linkedin.com/in/tatianacbatista/)
 
 **Mentor**<br>
-Maria Julia Donda - Discord: @majudonda | [[LinkedIn](https://www.linkedin.com/in/fernandofacini/)](https://www.linkedin.com/in/fernandofacini/) [[Maria Júlia Donda | LinkedIn](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/)](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/)
+Maria Julia Donda - Discord: @majudonda |[LinkedIn](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/)
 
 **Head**<br>
-Vanêssa Santana - Discord: @vanessasantana | [[LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)](https://www.linkedin.com/in/vanessa-patricia/) [[Vanêssa Santana | LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)](https://www.linkedin.com/in/vanessa-patricia/)
+Vanêssa Santana - Discord: @vanessasantana |[LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 ***
 
@@ -53,8 +51,6 @@ Checkpoint Semanal - Produto | Quartas-feiras às 20h
 Aline Boechat
 
 Discord: @aline_nb
-
-[[LinkedIn](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/)](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/) [[Aline Boechat 🏳️‍🌈 | LinkedIn](https://www.linkedin.com/in/alineboechat/)](https://www.linkedin.com/in/alineboechat/)
 
 Cel.: (21) 99303-9388
 
