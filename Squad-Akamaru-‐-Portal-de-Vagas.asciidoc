@@ -46,7 +46,7 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 > Gustavo Oszpar - https://www.linkedin.com/in/gustavoszpar/[Linkedin] 
  
-> Mentor(a): Eduardo Hessel - [Linkedin]https://www.linkedin.com/in/eduardohessel/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+> Mentor(a): Eduardo Hessel - https://www.linkedin.com/in/eduardohessel/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app[Linkedin]
 
 ----
 
