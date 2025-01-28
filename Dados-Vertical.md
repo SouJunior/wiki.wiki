@@ -55,7 +55,7 @@ A equipe de Business Intelligence foca em:
 
 ### Time:
 - Head: [Pedro Fogaça](https://www.linkedin.com/in/pedrohfogacas/)
-- Mentor: [Wallacy Pasqualini](https://www.linkedin.com/in/wallacypasqualini/)
+- Mentor: -
 - Juniores:  
   - [Graziele Aparecida](https://www.linkedin.com/in/grazielejustina/)
   - [Bruna Silveira](https://www.linkedin.com/in/brunakarlaandradesilveira/)
