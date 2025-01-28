@@ -20,7 +20,7 @@
 
 **Mentor**
 * **Samara Jalloul** - Discord: @samarafjds | [LinkedIn](...) <br><br>
-* **Talles Henrique** - Discord: @talleshenrique.br | [LinkedIn](...) <br><br>
+* **Talles Henrique** - Discord: @talleshenrique.br | [LinkedIn](https://www.linkedin.com/in/talles-henrique-mkt/) <br><br>
 
 **Head**
 * **Vanêssa Santana** - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
