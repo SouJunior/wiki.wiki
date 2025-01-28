@@ -15,7 +15,7 @@
 **Product Growth Maketing:**
 * **João Gabriel Ferreia** - Discord: @ogabrieljoao | [LinkedIn](https://www.linkedin.com/in/jgsferreira/)
 * **Andrezza Resende** - Discord: @andrezza1564 | [LinkedIn](...)
-* **Mayara Siqueira** - Discord: @maaysiq | [LinkedIn](...)
+* **Mayara Siqueira** - Discord: @maaysiq | [LinkedIn](https://www.linkedin.com/in/may-siqueira/)
 * **Gabriel** - Discord: @... | [LinkedIn](...) <br><br>
 
 **Mentor**
