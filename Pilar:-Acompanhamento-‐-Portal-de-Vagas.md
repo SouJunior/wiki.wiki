@@ -51,6 +51,7 @@ Checkpoint Semanal - Produto | Quartas-feiras às 20h
 
 ### Principal contato da Squad
 Aline Boechat
+
 Discord: @aline_nb
 
 [[LinkedIn](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/)](https://www.linkedin.com/in/talita-pereira-rodrigues-pinto/) [[Aline Boechat 🏳️‍🌈 | LinkedIn](https://www.linkedin.com/in/alineboechat/)](https://www.linkedin.com/in/alineboechat/)
