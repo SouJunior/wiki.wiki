@@ -12,8 +12,9 @@
 
 ### Equipe 
 
-**Associate Product Managers:**<br>
-**Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
+**Associate Product Managers:**
+
+*** Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
