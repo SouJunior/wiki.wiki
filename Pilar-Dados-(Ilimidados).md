@@ -13,11 +13,11 @@
 ### Equipe 
 
 **Associate Product Managers**
-* **Zenith Carla** - Discord: @zenithcarla | [LinkedIn](http://linkedin.com/in/zenithcarla)
+* **Zenith Carla** - [Discord](https://github.com/ZenithCarla) | [LinkedIn](http://linkedin.com/in/zenithcarla)
 * **Juliana Albuquerque** - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
-* **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
+* **Thiago H Reis Arruda** - [Discord](https://github.com/ThiagoHArruda) | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
 
 **Head**
 * **Vanêssa Santana** - [Discord](https://github.com/Vanessavpcs) | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
