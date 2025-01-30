@@ -13,15 +13,15 @@
 ### Equipe 
 
 **Associate Product Manager** <br>
-Giselle Pessanha - (Discord: @Giselle Pessanha | www.linkedin.com/in/giselle-pessanha
+Giselle Pessanha - Discord: @Giselle Pessanha | www.linkedin.com/in/giselle-pessanha
 
-Alice Petry - (Discord: @Alice Petry | www.linkedin.com/in/alicepetry/
+Alice Petry - Discord: @Alice Petry | www.linkedin.com/in/alicepetry
 
 **Mentor**<br>
-Adriano Laurindo - (Discord:@Adriano Laurindo | www.linkedin.com/in/adrianolaurindo/
+Adriano Laurindo - Discord:@Adriano Laurindo | www.linkedin.com/in/adrianolaurindo
 
 **Head**<br>
-Vanêssa Santana - (Discord: @Vanêssa Santana | www.linkedin.com/in/vanessa-patricia/
+Vanêssa Santana - Discord: @Vanêssa Santana | www.linkedin.com/in/vanessa-patricia
 
 ***
 
@@ -47,7 +47,7 @@ Sprint Review/Retrospective | Quinta- feira às 19h (Quinzenalmente)
 
 
 ### Principal contato da Squad
-Giselle Pessanha | (Discord: @Giselle Pessanha
+Giselle Pessanha | Discord: @Giselle Pessanha
 
 
 
