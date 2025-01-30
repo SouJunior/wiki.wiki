@@ -12,8 +12,8 @@
 
 ### Equipe 
 
-**Ilimidados:**
-* **Orlando Netto* - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
+**Associate Product Managers:**<br>
+**Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
@@ -49,38 +49,4 @@ Checkpoint Semanal | Segundas-feiras às 19H
 ### Principal contato da Squad
 Orlando **Netto **| Discord: @netto_01
 
-
-
-***
-
-### Informações gerais - Squads de Produto 
-
-<br>
-
-Nessa página contém as informações gerais de todas as squads de produto. Essa tabela deve-se manter atualizada pois a mesma poderá ser usada futuramente para criar pontes entre squads. 
-
-
-<br>
-
-
-
-| Nome da Squad | Produto | Responsável + Cargo| Associate Product Manager|
-|-------------|-------------|-------------|-------------|
-| Web Wizards     | Site SouJunior Core     |                        |                          
-| Atomics     | Site SouJunior Labs     |      |
-| New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimidados | Dados - Dashboard (BI) | |
-| Ilimidados | Dados - Engenharia | |
-| Akamaru | Portal de Vagas | |
-| Cereal Killers | Portal de Vagas | |
-| Acompanhamento | Portal de Vagas | |
-| Admin | Portal de Vagas | |
-| SJ Learning | SJ Learning | |
-| BackForce  | BackOffice RH  | |
-| POps | Product Operations | | 
-| Product Growth Marketing | Product Growth Marketing | | 
-| Engaje | Social Media | |
- 
-
-***
 
