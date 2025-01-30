@@ -14,7 +14,7 @@
 
 **Associate Product Managers**
 * **Zenith Carla** - [Discord](https://github.com/ZenithCarla) | [LinkedIn](http://linkedin.com/in/zenithcarla)
-* **Juliana Albuquerque** - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
+* **Juliana Albuquerque** - [Discord](https://github.com/albuquerque-juliana) | [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
 * **Thiago H Reis Arruda** - [Discord](https://github.com/ThiagoHArruda) | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
@@ -23,7 +23,7 @@
 * **Vanêssa Santana** - [Discord](https://github.com/Vanessavpcs) | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 
-***
+***   
 
 ### Ferramentas 
 
