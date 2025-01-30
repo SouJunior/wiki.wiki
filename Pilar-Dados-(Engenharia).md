@@ -14,14 +14,14 @@
 
 **Associate Product Managers**
 
-* **Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
+* **Orlando Netto** - [Discord](https://github.com/Netto001) | [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
-* **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
+* **Thiago H Reis Arruda** - [Discord](https://github.com/ThiagoHArruda) | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
 
 **Head**
-* **Vanêssa Santana** - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+* **Vanêssa Santana** - [Discord](https://github.com/Vanessavpcs) | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 
 ***
