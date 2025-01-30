@@ -1,6 +1,6 @@
 ### Visão Geral
 
-**Nome da Squad:** Ilimidados
+**Nome da Squad:** Engenharia
 
 **Objetivo:** O objetivo da squad é criar uma base de dados inteligente com as plataformas existentes e popular um banco de dados para que o [time de Ilimidados](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Ilimidados)) possa usar nas visualizações criadas em BI. Atuamos com os Heads de cada área e com a área de marketing no geral para entender as necessidades e extração de dados necessária, junto com o cruzamento deles.
 
