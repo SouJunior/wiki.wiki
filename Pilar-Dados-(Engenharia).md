@@ -12,9 +12,9 @@
 
 ### Equipe 
 
-**Associate Product Managers:**
+**Associate Product Managers**
 
-*** Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
+* **Orlando Netto** - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
@@ -48,6 +48,6 @@ Checkpoint Semanal | Segundas-feiras às 19H
 
 
 ### Principal contato da Squad
-Orlando **Netto **| Discord: @netto_01
+Orlando Netto| Discord: @netto_01
 
 
