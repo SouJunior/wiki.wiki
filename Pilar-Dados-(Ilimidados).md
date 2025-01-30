@@ -17,7 +17,7 @@
 * **Juliana Albuquerque** - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
-* **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/fernandofacini/) <br><br>
+* **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
 
 **Head**
 * **Vanêssa Santana** - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
