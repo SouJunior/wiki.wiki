@@ -47,6 +47,6 @@ Checkpoint Semanal | Segundas-feiras às 20H
 
 
 ### Principal contato da Squad
-Zenith Carla | Discord: @zenithcarla 
+Zenith Carla | [Discord] (https://github.com/ZenithCarla) 
 
 
