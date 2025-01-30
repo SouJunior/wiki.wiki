@@ -4,7 +4,7 @@
 
 **Objetivo:** Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas interessadas em contratar pessoas com essa senioridade.
 
-**Produto/Entregáveis:** (aqui você preenche o produto que vocês trabalham)
+**Produto/Entregáveis:** Portal de Vagas - Gestão de Perfil
 
 
 ***
@@ -13,19 +13,21 @@
 ### Equipe 
 
 **Associate Product Manager** <br>
-(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)<br>
+Giselle Pessanha - (Discord: @Giselle Pessanha | www.linkedin.com/in/giselle-pessanha
+
+Alice Petry - (Discord: @Alice Petry | www.linkedin.com/in/alicepetry/
 
 **Mentor**<br>
-(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)<br>
+Adriano Laurindo - (Discord:@Adriano Laurindo | www.linkedin.com/in/adrianolaurindo/
 
 **Head**<br>
-(nome da pessoa) - (Discord: @da pessoa) | (link do linkedIn)
+Vanêssa Santana - (Discord: @Vanêssa Santana | www.linkedin.com/in/vanessa-patricia/
 
 ***
 
 ### Ferramentas 
 
-(nome da ferramenta + o link da ferramenta embutido) 
+Github - https://github.com/orgs/SouJunior/projects/3/views/29
 
 
 
@@ -34,14 +36,18 @@
 
 ### Reuniões
 
-(nome da reunião) | (dia e hora da reunião)
+Sprint Planning | Segunda- feira às 19h (Quinzenalmente)
+
+Weekly | Quarta-feira às 19h (Semanalmente)
+
+Sprint Review/Retrospective | Quinta- feira às 19h (Quinzenalmente)
 
 
 ***
 
 
 ### Principal contato da Squad
-(Nome) | (Discord: @ do discord da pessoa)
+Giselle Pessanha | (Discord: @Giselle Pessanha
 
 
 
