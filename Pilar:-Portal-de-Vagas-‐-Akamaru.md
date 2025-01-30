@@ -13,21 +13,20 @@
 ### Equipe 
 
 **Associate Product Manager** <br>
-Giselle Pessanha - Discord: @Giselle Pessanha | www.linkedin.com/in/giselle-pessanha
+Giselle Pessanha - Discord: @Giselle Pessanha | [LinkedIn](www.linkedin.com/in/giselle-pessanha)
 
-Alice Petry - Discord: @Alice Petry | www.linkedin.com/in/alicepetry
-
+Alice Petry - Discord: @Alice Petry | [LinkedIn](www.linkedin.com/in/alicepetry) 
 **Mentor**<br>
-Adriano Laurindo - Discord:@Adriano Laurindo | www.linkedin.com/in/adrianolaurindo
+Adriano Laurindo - Discord:@Adriano Laurindo | [LinkedIn](www.linkedin.com/in/adrianolaurindo)
 
 **Head**<br>
-Vanêssa Santana - Discord: @Vanêssa Santana | www.linkedin.com/in/vanessa-patricia
+Vanêssa Santana - Discord: @Vanêssa Santana | [LinkedIn](www.linkedin.com/in/vanessa-patricia)
 
 ***
 
 ### Ferramentas 
 
-Github - https://github.com/orgs/SouJunior/projects/3/views/29
+[Github](https://github.com/orgs/SouJunior/projects/3/views/29)
 
 
 
