@@ -2,7 +2,7 @@
 
 **Nome da Squad:** Ilimidados
 
-**Objetivo:** O objetivo da squad é criar visualizações sobre dados das redes sociais e ferramentas internas da SouJr utilizando dashboard feitos em BI. Atuamos com os Heads de cada área e com a área de marketing no geral para entender as necessidades e transforma-las em visualizações para criação de estratégias para a SouJr.
+**Objetivo:** O objetivo da squad é criar visualizações sobre dados das redes sociais e ferramentas internas da SouJr utilizando dashboard feitos em BI. Atuamos com os Heads de cada área e com a área de marketing no geral para entender as necessidades e transforma-las em visualizações para criação de estratégias para a SouJr. Este time atua em conjunto para entender as necessidades levantadas com o [time de Engenharia](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Engenharia))
 
 **Produto/Entregáveis:** Dashboards em BI | Análise de dados
 
