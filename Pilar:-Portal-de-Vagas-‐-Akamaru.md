@@ -15,7 +15,8 @@
 **Associate Product Manager** <br>
 Giselle Pessanha - Discord: @Giselle Pessanha | [LinkedIn](www.linkedin.com/in/giselle-pessanha)
 
-Alice Petry - Discord: @Alice Petry | [LinkedIn](www.linkedin.com/in/alicepetry) 
+Alice Petry - Discord: @Alice Petry | [LinkedIn](www.linkedin.com/in/alicepetry)
+ 
 **Mentor**<br>
 Adriano Laurindo - Discord:@Adriano Laurindo | [LinkedIn](www.linkedin.com/in/adrianolaurindo)
 
