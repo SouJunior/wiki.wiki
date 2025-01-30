@@ -12,9 +12,9 @@
 
 ### Equipe 
 
-**Ilimidados:**
-* **Zenith Carla* - Discord: @zenithcarla | [LinkedIn](http://linkedin.com/in/zenithcarla)
-* **Juliana Albuquerque* - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
+**Associate Product Managers**
+* **Zenith Carla** - Discord: @zenithcarla | [LinkedIn](http://linkedin.com/in/zenithcarla)
+* **Juliana Albuquerque** - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
 * **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/fernandofacini/) <br><br>
@@ -48,40 +48,5 @@ Checkpoint Semanal | Segundas-feiras às 20H
 
 ### Principal contato da Squad
 Zenith Carla | Discord: @zenithcarla 
-
-
-
-***
-
-### Informações gerais - Squads de Produto 
-
-<br>
-
-Nessa página contém as informações gerais de todas as squads de produto. Essa tabela deve-se manter atualizada pois a mesma poderá ser usada futuramente para criar pontes entre squads. 
-
-
-<br>
-
-
-
-| Nome da Squad | Produto | Responsável + Cargo| Associate Product Manager|
-|-------------|-------------|-------------|-------------|
-| Web Wizards     | Site SouJunior Core     |                        |                          
-| Atomics     | Site SouJunior Labs     |      |
-| New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimidados | Dados - Dashboard (BI) | |
-| Ilimidados | Dados - Engenharia | |
-| Akamaru | Portal de Vagas | |
-| Cereal Killers | Portal de Vagas | |
-| Acompanhamento | Portal de Vagas | |
-| Admin | Portal de Vagas | |
-| SJ Learning | SJ Learning | |
-| BackForce  | BackOffice RH  | |
-| POps | Product Operations | | 
-| Product Growth Marketing | Product Growth Marketing | | 
-| Engaje | Social Media | |
- 
-
-***
 
 
