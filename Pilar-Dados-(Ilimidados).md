@@ -13,8 +13,8 @@
 ### Equipe 
 
 **Ilimidados:**
-* **Nome* - Discord: @user | [LinkedIn](link/)
-
+* **Zenith Carla* - Discord: @zenithcarla | [LinkedIn](http://linkedin.com/in/zenithcarla)
+* **Juliana Albuquerque* - Discord: @u.liana.albuquerque| [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
 * **Thiago H Reis Arruda** - Discord: @zeico| [LinkedIn](https://www.linkedin.com/in/fernandofacini/) <br><br>
@@ -47,7 +47,7 @@ Checkpoint Semanal | Segundas-feiras às 20H
 
 
 ### Principal contato da Squad
-Zenith Carla | Discord: @user
+Zenith Carla | Discord: @zenithcarla 
 
 
 
