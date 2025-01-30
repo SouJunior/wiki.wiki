@@ -48,6 +48,6 @@ Checkpoint Semanal | Segundas-feiras às 19H
 
 
 ### Principal contato da Squad
-Orlando Netto| Discord: @netto_01
+Orlando Netto| [Discord](https://github.com/Netto001)
 
 
