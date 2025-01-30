@@ -13,7 +13,7 @@
 ### Equipe 
 
 **Ilimidados:**
-* **Nome* - Discord: @user | [LinkedIn](link/)
+* **Orlando Netto* - Discord: @netto_01| [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
@@ -47,7 +47,7 @@ Checkpoint Semanal | Segundas-feiras às 19H
 
 
 ### Principal contato da Squad
-Orlando **Netto **| Discord: @user
+Orlando **Netto **| Discord: @netto_01
 
 
 
