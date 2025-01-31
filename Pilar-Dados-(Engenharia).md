@@ -14,14 +14,14 @@
 
 **Associate Product Managers**
 
-* **Orlando Netto** - [Discord](https://github.com/Netto001) | [LinkedIn](https://www.linkedin.com/in/nettoborges/)
+* **Orlando Netto** - Discord: @Netto | [LinkedIn](https://www.linkedin.com/in/nettoborges/)
 
 
 **Mentor**
-* **Thiago H Reis Arruda** - [Discord](https://github.com/ThiagoHArruda) | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
+* **Thiago H Reis Arruda** - Discord: @Thiago H Arruda | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
 
 **Head**
-* **Vanêssa Santana** - [Discord](https://github.com/Vanessavpcs) | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+* **Vanêssa Santana** - Discord: @Vanêssa Santana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 
 ***
@@ -48,6 +48,6 @@ Checkpoint Semanal | Segundas-feiras às 19H
 
 
 ### Principal contato da Squad
-Orlando Netto| [Discord](https://github.com/Netto001)
+Orlando Netto| Discord: @Netto
 
 
