@@ -4,7 +4,7 @@
 
 **Objetivo:** Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas interessadas em contratar pessoas com essa senioridade.
 
-**Produto/Entregáveis:** Portal de Vagas
+**Produto/Entregáveis:** Portal de Vagas - Gestão de Vagas/Área não logada
 
 
 ***
@@ -34,6 +34,8 @@ Vanêssa Santana - Discord: @Vânessa Santana | [Linkedin](https://www.linkedin.
 [Discord](https://discord.com/channels/1039135265966526525/1082309902808129616)
 
 [GitHub](https://github.com/orgs/SouJunior/projects/3)
+
+[Drive](https://drive.google.com/drive/folders/1srl-MvfvbBuT4HbHNyOVegFd0SEa4X8Q)
 
 
 ***
