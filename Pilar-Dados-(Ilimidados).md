@@ -13,7 +13,7 @@
 ### Equipe 
 
 **Associate Product Managers**
-* **Zenith Carla** - [Discord](https://github.com/ZenithCarla) | [LinkedIn](http://linkedin.com/in/zenithcarla)
+* **Zenith Carla** - [Discord](@zenithcarla) | [LinkedIn](http://linkedin.com/in/zenithcarla)
 * **Juliana Albuquerque** - [Discord](https://github.com/albuquerque-juliana) | [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
