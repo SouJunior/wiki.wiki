@@ -13,14 +13,14 @@
 ### Equipe 
 
 **Associate Product Managers**
-* **Zenith Carla** - [Discord](@zenithcarla) | [LinkedIn](http://linkedin.com/in/zenithcarla)
-* **Juliana Albuquerque** - [Discord](https://github.com/albuquerque-juliana) | [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
+* **Zenith Carla** - Discord:@zenithcarla | [LinkedIn](http://linkedin.com/in/zenithcarla)
+* **Juliana Albuquerque** - Discord: @Juliana Albuquerue | [LinkedIn](https://www.linkedin.com/in/juliana-albuquerque1/)
 
 **Mentor**
-* **Thiago H Reis Arruda** - [Discord](https://github.com/ThiagoHArruda) | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
+* **Thiago H Reis Arruda** - Discord: @Thiago H Arruda | [LinkedIn](https://www.linkedin.com/in/thiago-henrique-reis-arruda/) <br><br>
 
 **Head**
-* **Vanêssa Santana** - [Discord](https://github.com/Vanessavpcs) | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+* **Vanêssa Santana** - Discord: @Vanêssa Santana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
 
 
 ***   
@@ -47,6 +47,6 @@ Checkpoint Semanal | Segundas-feiras às 20H
 
 
 ### Principal contato da Squad
-Zenith Carla | [Discord](https://github.com/ZenithCarla) 
+Zenith Carla | Discord: @zenithcarla
 
 
