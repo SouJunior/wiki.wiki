@@ -32,6 +32,7 @@ Vanêssa Santana - Discord: @Vânessa Santana | [Linkedin](https://www.linkedin.
 ### Ferramentas 
 
 [Discord](https://discord.com/channels/1039135265966526525/1082309902808129616)
+
 [GitHub](https://github.com/orgs/SouJunior/projects/3)
 
 
