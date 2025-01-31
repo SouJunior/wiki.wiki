@@ -4,7 +4,7 @@
 
 **Objetivo:** Desenvolvimento do portal de vagas na plataforma da SJ. Conectando candidatos juniores que buscam sua inserção no mercado de trabalho a empresas interessadas em contratar pessoas com essa senioridade.
 
-**Produto/Entregáveis:** (preencher aqui os produtos e entregáveis da squad Cereal)
+**Produto/Entregáveis:** Portal de Vagas
 
 
 ***
@@ -13,24 +13,26 @@
 ### Equipe 
 
 **Associate Product Managers:**<br>
-(nome da pessoa) - Discord: (@da pessoa no discord) | (link do LinkedIn)
+Bárbara Luz de Lima - Discord: @Barbara Luz | [Linkedin](https://www.linkedin.com/in/barbaraluzz/)
+
+Pedro Henrique Martins Nunes - Discord: @Pedro Henrique | [Linkedin](https://https://www.linkedin.com/in/pedromnu/)
 
 
 **Mentor**<br>
- (nome da pessoa) - Discord: (@da pessoa no discord) | (link do LinkedIn)<br><br>
+Jéssica de Jesus - Discord: @Jéssica de Jesus | [Linkedin](https://https://www.linkedin.com/in/jessicadejesus99/ )
+
+Jorge Improissi - Discord: @JorgeImproissi     |  [Linkedin](https://https://www.linkedin.com/in/improissi/ )
 
 **Head**<br>
-(nome da pessoa) - Discord: (@da pessoa no discord) | (link do LinkedIn)
+Vanêssa Santana - Discord: @Vânessa Santana | [Linkedin](https://www.linkedin.com/in/vanessa-patricia/)
 
 
 ***
 
 ### Ferramentas 
 
-[Quadro Kanban](https://github.com/orgs/SouJunior/projects/3/views/1) 
-
-[Discord](https://discord.gg/BnP3NvUd)
-
+[Discord](https://discord.com/channels/1039135265966526525/1082309902808129616)
+[GitHub](https://github.com/orgs/SouJunior/projects/3)
 
 
 ***
@@ -38,14 +40,17 @@
 
 ### Reuniões
 
-(Nome da reunião) | (dia da semana e hora)
+Sprint Planning | Segunda- feira às 20h (Quinzenalmente)
 
+Weekly | Segundas e Quintas às 20h (Semanalmente)
+
+Sprint Review/Retrospective | Quinta- feira às 20h (Quinzenalmente)
 
 ***
 
 
 ### Principal contato da Squad
-(nome da pessoa) | Discord: (@ do discord da pessoa) 
+Barbara Luz | Discord: @Barbara Luz
 
 
 
