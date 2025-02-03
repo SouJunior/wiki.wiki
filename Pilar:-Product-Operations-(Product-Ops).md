@@ -70,7 +70,7 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 | Web Wizards     | Site SouJunior Core     |                        |                          
 | Atomics     | Site SouJunior Labs     |      |
 | New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimidados | Dados - Dashboard (BI) | |
+| Ilimidados | Dados - Dashboard (BI) |Zenith Carla | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Ilimidados)
 | Ilimidados | Dados - Engenharia |Orlando Netto |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Engenharia))
 | Akamaru | Portal de Vagas | |
 | Cereal Killers | Portal de Vagas | |
