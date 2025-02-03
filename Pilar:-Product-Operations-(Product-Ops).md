@@ -67,8 +67,8 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 
 | Nome da Squad | Produto | Contato principal| Link da Wiki|
 |-------------|-------------|-------------|-------------|
-| Web Wizards     | Site SouJunior Core     |                        |                          
-| Atomics     | Site SouJunior Labs     |      |
+| Web Wizards     | Site SouJunior Core     | Marilene Arquimimo| [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Site-SouJunior-Core)                         
+| Atomics     | Site SouJunior Labs     | Lívia Figueiredo |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Produto:-Site-SouJunior-Labs)
 | New Gen (TI)     | Portal de Mentorias     | Jonathan Spada   |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Portal-de-Mentorias)
 | Ilimidados | Dados - Dashboard (BI) |Zenith Carla | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Ilimidados))
 | Ilimidados | Dados - Engenharia |Orlando Netto |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Engenharia))
@@ -76,11 +76,11 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 | Cereal Killers | Portal de Vagas |Bárbara Luz  |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:--Portal-de-Vagas-%E2%80%90-Cereal-Killers)
 | Acompanhamento | Portal de Vagas |Aline Boechat | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Portal-de-Vagas-%E2%80%90-Acompanhamento)
 | Admin | Portal de Vagas |Gabrielle Cândido |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Portal-de-Vagas-%E2%80%90-Admin)
-| SJ Learning | SJ Learning | |
-| BackForce  | BackOffice RH  | |
-| POps | Product Operations | | 
+| SJ Learning | SJ Learning |Isabel Maria |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Produto:-e%E2%80%90Learning)
+| BackForce  | BackOffice RH  |Juliana Marques |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-BackOffice-RH)
+| POps | Product Operations |Talita Pereira | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Operations-(Product-Ops))
 | Product Growth Marketing | Product Growth Marketing |João Gabriel Ferreira | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)
-| Engaje | Social Media | |
+| Engaje | Social Media |Vanêssa Santana |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Social-Media)
  
 
 ***
