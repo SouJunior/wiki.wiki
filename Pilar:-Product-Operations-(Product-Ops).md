@@ -69,17 +69,17 @@ Nessa página contém as informações gerais de todas as squads de produto. Ess
 |-------------|-------------|-------------|-------------|
 | Web Wizards     | Site SouJunior Core     |                        |                          
 | Atomics     | Site SouJunior Labs     |      |
-| New Gen (TI)     | Portal de Mentorias     |    |
-| Ilimidados | Dados - Dashboard (BI) |Zenith Carla | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Ilimidados)
+| New Gen (TI)     | Portal de Mentorias     | Jonathan Spada   |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Portal-de-Mentorias)
+| Ilimidados | Dados - Dashboard (BI) |Zenith Carla | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Ilimidados))
 | Ilimidados | Dados - Engenharia |Orlando Netto |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar-Dados-(Engenharia))
-| Akamaru | Portal de Vagas | |
-| Cereal Killers | Portal de Vagas | |
-| Acompanhamento | Portal de Vagas | |
-| Admin | Portal de Vagas | |
+| Akamaru | Portal de Vagas |Giselle Pessanha |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Portal-de-Vagas-%E2%80%90-Akamaru)
+| Cereal Killers | Portal de Vagas |Bárbara Luz  |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:--Portal-de-Vagas-%E2%80%90-Cereal-Killers)
+| Acompanhamento | Portal de Vagas |Aline Boechat | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Portal-de-Vagas-%E2%80%90-Acompanhamento)
+| Admin | Portal de Vagas |Gabrielle Cândido |[Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Portal-de-Vagas-%E2%80%90-Admin)
 | SJ Learning | SJ Learning | |
 | BackForce  | BackOffice RH  | |
 | POps | Product Operations | | 
-| Product Growth Marketing | Product Growth Marketing | | 
+| Product Growth Marketing | Product Growth Marketing |João Gabriel Ferreira | [Link Wiki](https://github.com/SouJunior/wiki/wiki/Pilar:-Product-Growth-Marketing)
 | Engaje | Social Media | |
  
 
