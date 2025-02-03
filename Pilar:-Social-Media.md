@@ -2,7 +2,7 @@
 
 **Nome da Squad:** Social Media 
 
-**Objetivo:**Social Media tem como objetivo criar e evoluir soluções que impulsionem o engajamento, alcance e interações dos usuários nas plataformas sociais. Focado em entender as necessidades dos usuários e tendências de mercado, a equipe entrega funcionalidades que promovem conexões, criam valor para os clientes e maximizam o impacto da presença digital.
+**Objetivo:** Social Media tem como objetivo criar e evoluir soluções que impulsionem o engajamento, alcance e interações dos usuários nas plataformas sociais. Focado em entender as necessidades dos usuários e tendências de mercado, a equipe entrega funcionalidades que promovem conexões, criam valor para os clientes e maximizam o impacto da presença digital.
 
 **Produto/Entregáveis:** LinkedIn | TikTok | Instagram | Blog
 
