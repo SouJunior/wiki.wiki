@@ -14,8 +14,7 @@
 
 * APM  
 > Orlando Neto https://www.linkedin.com/in/nettoborges/ < Netto APM[Linkedin]
-> Juliana Albuquerque https://www.linkedin.com/in/brunakarlaandradesilveira?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app[Linkedin]
-
+> Juliana Albuquerque 
 > Mentor: Thiago Reis
  
 
@@ -24,7 +23,7 @@
 > Gabriel Moscarde https://www.linkedin.com/in/moscarde[Linkedin]
 > Patricia Queiroz https://www.linkedin.com/in/patricia-queiroz-67467921a | engenheira de dados[Linkedin]
 
-> Mentor: Diego Pugia
+> Mentor: Diego Puglia
 
 Engenharia de dados Instagram
 >
@@ -38,6 +37,6 @@ Engenharia de dados Instagram
 
 
 
-**Board:** 
+**Board:** https://github.com/orgs/SouJunior/projects/46/views/1
 
 **Reuniões:** Segundas e quintas-feiras a definir
