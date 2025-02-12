@@ -54,4 +54,4 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 * Quadro/Board: https://github.com/orgs/SouJunior/projects/3/views/29
 
-* Cerimônias e eventos: Segundas e quintas-feiras às 19:00 (quinzenalmente) / Quartas- feiras às 19:30 (semanalmente)
+* Cerimônias e eventos: Segundas e quintas-feiras às 19:00 (quinzenalmente) / Quartas- feiras às 19:00 (semanalmente)
