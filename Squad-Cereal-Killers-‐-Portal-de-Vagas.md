@@ -35,7 +35,6 @@
  
 > Guilherme Monteiro - [Linkedin](https://www.linkedin.com/in/guilherme-monteiro-b38086194/)
 
-> Arisson Lima Freire - [Linkedin](https://www.linkedin.com/in/arissonlima/)
 
 > Mentor(a): 
  
@@ -50,10 +49,7 @@
 
 * QA
 
-> 
-> Isadora Furtado Menezes -  [Linkedin](https://www.linkedin.com/in/isadora-furtado/) - [Github](https://github.com/isafurtado )
 
-> Mentora: Ariadna Morais - [Github](https://github.com/ariadnamorais) 
    
 
 
