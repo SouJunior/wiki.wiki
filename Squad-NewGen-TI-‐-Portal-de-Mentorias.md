@@ -13,7 +13,7 @@
 
 >**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ | GitHub: https://github.com/DanielDefault1     
 
->Highlander - Linkedin:
+>Highlander Halfeld - Linkedin:
 
 >Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/ | GitHub: https://github.com/jonspada
 
