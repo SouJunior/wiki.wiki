@@ -1,36 +1,36 @@
-
-
 >**Objetivo Geral:** Criar um site de relacionamento para conectar os mentores com os junior.
 
-> * **Agilista:**   
->Isabella França  - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ GitHub: https://github.com/IsabellaF
->André Nascimento - https://www.linkedin.com/in/andrevmpnascimento/ GitHub: https://github.com/Cruddiest
+> * **Agilista:**  
+**Mentor:** Juan Florian - Linkedin: | GitHub:
+>Isabella França  - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ | GitHub: https://github.com/IsabellaF
+>André Nascimento - https://www.linkedin.com/in/andrevmpnascimento/ | GitHub: https://github.com/Cruddiest
 
 >* **APM:** 
->**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ GitHub: https://github.com/DanielDefault1     
-Lorena Carvalho - https://www.linkedin.com/in/lorena-carvalho-4a5444179/       
-Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/
+>**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ | GitHub: https://github.com/DanielDefault1     
+>Highlander - Linkedin:
+>Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/ | GitHub: https://github.com/jonspada
 
 >* **Frontend:**  
->**Mentor:** Ricardo Lima -https://www.linkedin.com/in/ricardo-pereira-lima/  Github: https://github.com/limaricardo    
->Hudson Viana - https://www.linkedin.com/in/hudson-viana/  GitHub https://github.com/hudson-viana
+>**Mentor:** Alex Branco - Linkedin: https://www.linkedin.com/in/alex-branco-08449b1b7/ | GitHub: https://github.com/alexbranco85     
+>Marcone Boff - Linkedin: https://www.linkedin.com/in/marcone-lentz-boff | GitHub: https://github.com/m4rcone
+>Ari: 
 
 >* **Backend:** 
 >**Mentor:** Thiago - Linkedin (não possui) Github (não possui)
+>Jorge Netto - LinkedIn: https://LinkedIn.com/in/jorgenettodev | Github: https://github.com/jorgenettodev
+>Lucas Aguilar - LinkedIn: https://www.linkedin.com/in/lucasaguilardesenvolvedor/ | Github: https://github.com/LucasSAguilar
 
 >* **Portal de Mentorias:** 
->**Mentor:**  João Gabriel Ferreira - https://www.linkedin.com/in/jgsferreira/  GitHub: https://github.com/ogabrieljoao
+>**Mentor:**  João Gabriel Ferreira - https://www.linkedin.com/in/jgsferreira/ | GitHub: https://github.com/ogabrieljoao
   
 >* **QA:**   
->**Mentor:** Heitor Rosani - https://www.linkedin.com/in/heitor-rosani/                                                      
->Mayra Comelli - https://www.linkedin.com/in/mayracomelli/
->Gabriele Ferreira - https://www.linkedin.com/in/mgabrielef/GitHub: https://github.com/mgabrielef/
+>**Mentor:**                                                      
 
 >* **Board:** https://github.com/orgs/SouJunior/projects/11/views/1
 
 >**Repositórios do projeto:** https://github.com/orgs/SouJunior/repositories
 
->**Reunião:** Segunda-feira | Sexta feira quinzenalmente. Horário: 20h00 
+>**Reunião:** Planning: Segunda-feira | Review/Retrospectiva: Sexta feira . As cerimônias acontecem quinzenalmente as segundas e as sextas de forma alternada. Horário: 19:30 
                             
 
 
