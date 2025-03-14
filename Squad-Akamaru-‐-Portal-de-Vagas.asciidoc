@@ -7,6 +7,7 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 
 > Bruna dos S Cardoso Mota- https://www.linkedin.com/in/bruna-cardoso-48236b2b0[Linkedin]
+> Claudia Rodrigues - https://www.linkedin.com/in/claudiaprodrigues/[Linkedin]
                    
 > Mentor(a): Emerson Silva- https://www.linkedin.com/in/emnsilva/[Linkedin]
 
@@ -26,13 +27,14 @@ Objetivo: Desenvolvimento do portal de vagas na plataforma da SJ. Conectando can
 
 > Vanilo dos Santos Ferreira - https://www.linkedin.com/in/vanilo-ferreira/[Linkedin] - https://github.com/vanilo-ferreira[Github]
     
-> Mentor(a):  
+> Mentor(a): Hugo Ladeira - https://www.linkedin.com/in/hugo-ladeira/[Linkedin]  
 
 
 * Back-end
 
 > José Lázaro - https://www.linkedin.com/in/joselazaropassosjunior/[Linkedin]  - https://github.com/joselazarojunior[Github]
 
+> Larissa Sarapio - https://www.linkedin.com/in/larissa-sarapio/[Linkedin]
 > Mentor(a): Mikael Melo - https://www.linkedin.com/in/mikael-melo[Linkedin]
 
 
