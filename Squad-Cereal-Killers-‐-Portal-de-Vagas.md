@@ -57,7 +57,7 @@
 
 **Board:** https://github.com/orgs/SouJunior/projects/3/views/1 
 
-**Reuniões:** Segundas e quintas-feiras às 20:00 
+**Reuniões:** Segundas e quintas-feiras às 20:30 
 ​
 
 
