@@ -12,6 +12,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
+> [Clara]
+
 > Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
 
 * APM
@@ -21,16 +23,15 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * UX
 
->
+> [Fernanda Sampaio]
+
+> [Hilary]
  
 * Frontend
 
-
-> [Leonardo Laranja ](https://github.com//LeoLaranja) - [LinkedIn ](https://www.linkedin.com/in/leonardo-hansen-laranja-970382a6/)
-
-> [Antônio Mendes](https://github.com/Antmendes) - [LinkedIn ](https://www.linkedin.com/in/antonio-mendes-junior)
-
 > [Ricardo Ribeiro](https://github.com/RicardoRibeiroJunior) - [LinkedIn ](https://linkedin.com/in/ricardoribeiroj7)
+
+> [ Diego]
 
 > Mentor - Cassio Takarada
 
@@ -39,6 +40,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Kaique Santiago](https://github.com/kSantiagoP) - [LinkedIn ](https://www.linkedin.com/in/kaiquesantiagop/)
 
+> [Igor]
 
 * QA
 
