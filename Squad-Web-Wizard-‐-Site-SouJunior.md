@@ -10,29 +10,18 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Agilistas
 
-> Mariana Montenegro - [Linkedln ](https://www.linkedin.com/in/mariana-montenegro-7a661b15a)
-
-> [Flavio Sinfroni](https://github.com/sinfroni) - [LinkedIn ](http://www.linkedin.com/in/flaviosinfroni)
-> 
-
 > [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
 
 > Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
 
 * APM
 
-> `[Kellen Martins](https://github.com/kewng)``- [LinkedIn ](https://www.linkedin.com/in/kewmartins/)
-
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
-Mentor - Gabriel Botelho
 
+* UX
 
-
-* Product Growth
-
-> [Sergio Gravello Jr](https://github.com/SergioGravelloJr) - [LinkedIn ](https://www.linkedin.com/in/sergio-augusto-gravello-junior)
-
+>
  
 * Frontend
 
@@ -53,18 +42,13 @@ Mentor - Gabriel Botelho
 
 * QA
 
-> [Cryslaine Gomes ](github.com/CryslaineGomes ) - [Linkedln](https://www.linkedin.com/in/cryslaine-gomes-pereira-318ab61b6 )
-
-> [Thyago Augusto](https://github.com/thyagof)  - [LinkedIn ](https://www.linkedin.com/in/thyago-augusto/)
-
-
 > Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
 
 
 
 **Board**:  https://github.com/orgs/SouJunior/projects/9/views/1
 
-**Reuniões** : Segundas e Quintas-feiras 21:00 h
+**Reuniões** : Segundas e Quintas-feiras 20:00 h
 
 
 
