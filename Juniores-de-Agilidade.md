@@ -23,4 +23,15 @@ Fonte - [Cargos e Atribuições](https://github.com/SouJunior/wiki/wiki/Cargos-&
 * Manter a comunicação ativa com mentor(a) durante a jornada de aprendizado e execução das atividades na Sou Junior
 * Apontar no mínimo 5hs semanais de atividades na ferramenta Clockify 
 
+**Reuniões Síncronas**
+
+* **Cerimônias** de follow up, weekly, planning, review e retrospective da Squad de sua responsabilidade, em caso de necessidade de ausência é obrigatório comunicar ao mentor e na falta deste alinhar com head.
+* **Agendas quinzenais da Vertical**– Obrigatório no mínimo uma vez ao mês.
+* **Workshops de assuntos diversos** – Opcional 
+
+Tendo em vista que, o maior interessado em seu desenvolvimento é o junior, entende-se que a presença nas **mentorias** ao vivo é de sua total responsabilidade.
+
+**Interação Assíncrona**
+
+O agilista junior tem a obrigação de se comunicar com sua squad _exclusivamente_ através do **Discord** e, todas as combinações sobre o andamento do trabalho deverão ser registradas na mesma ferramenta. 
 
