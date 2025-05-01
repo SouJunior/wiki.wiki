@@ -21,5 +21,6 @@ Fonte - [Cargos e Atribuições](https://github.com/SouJunior/wiki/wiki/Cargos-&
 * Mencionar os profissionais do time sempre que estiverem sem responder no grupo da Squad por 5 dias
 * Reportar a gestão sobre quaisquer dificuldades que tenha com o time, mentor de agilidade ou qualquer outro mentor ou head da SouJunior
 * Manter a comunicação ativa com mentor(a) durante a jornada de aprendizado e execução das atividades na Sou Junior
+* Apontar no mínimo 5hs semanais de atividades na ferramenta Clockify 
 
 
