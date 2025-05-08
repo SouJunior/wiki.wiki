@@ -11,11 +11,11 @@
 > Mentor(a): Emerson Silva - [Linkedin](https://www.linkedin.com/in/emnsilva/ )
 
 * APM  
-> Bárbara Luz de Lima - [Linkedin](https://www.linkedin.com/in/barbaraluzz/ )
+> Aline Boechat - [Linkedin](https://www.linkedin.com/in/alineboechat/ )
 
-> Pedro Henrique Martins Nunes - [Linkedin](https://https://www.linkedin.com/in/pedromnu/ )
+> Tatiana C Batista - [Linkedin](https://www.linkedin.com/in/tatianacbatista/ )
 
-> Mentor(a): Jéssica de Jesus - [Linkedin](https://https://www.linkedin.com/in/jessicadejesus99/ )Jorge Improissi - [Linkedin](https://https://www.linkedin.com/in/improissi/ )
+> Mentor(a): Maria Júlia Donda - [Linkedin](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/ )
 
 
 * Product Growth 
@@ -26,7 +26,7 @@
 
 * UX
 
-> Isabella Alejandra - [Linkedin](https://www.linkedin.com/in/isabella-alejandra-f-153a11288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) - [Github](https://github.com/Isalejandraa)
+> xxx - [Linkedin]() - [Github]()
 
 > Mentor(a): Bruna Graziele Duarte - [Linkedin](https://www.linkedin.com/in/brunagmsduarte/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
  
@@ -41,7 +41,7 @@
 
 * Backend
 
-> Lucas Oliveira de Paiva Bezerra - [Linkedin](https://https://www.linkedin.com/in/lucas-oliveira-06a233265/) - [Github](https://github.com/lucasopb)
+> 
  
 > Mentor(a): Mikael Melo - [Linkedin](https://www.linkedin.com/in/mikael-melo)
  
@@ -57,7 +57,7 @@
 
 **Board:** https://github.com/orgs/SouJunior/projects/3/views/1 
 
-**Reuniões:** Segundas e quintas-feiras às 20:30 
+**Reuniões:** Segundas e quintas-feiras às 20:00 
 ​
 
 
