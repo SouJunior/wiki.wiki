@@ -3,13 +3,13 @@
 
 ***
 ### Propósito da gameficação
-> A gameficação foi criada não só para engajar os juniores com as atividades da SouJunior, mas também para acelerar seu aprendizado técnico e prático neste projeto. O propósito da gameficação é engajar e desafiar os juniores a dar o melhor de si em cada atividade realizada. A cada paço dado, o junior terá um aprendizado concreto que levara consigo em sua carreira. 
+> A gameficação foi criada não só para engajar os juniores com as atividades da SouJunior, mas também para acelerar seu aprendizado técnico e prático neste projeto. O propósito da gameficação é engajar e desafiar os juniores a dar o melhor de si em cada atividade realizada. A cada passo dado, o junior terá um aprendizado concreto que levara consigo em sua carreira. 
 
 
 ***
 ### Como funciona a jornada 
 > **A Montanha do Impacto**<br>
-> A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha. Para cegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo: 
+> A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha, com um saquinho de semente em mãos. Para cegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo: 
 > 1. **Semeador de oportunidades**: Essa etapa vai de 0 a 149 pontos.
 > 2. **Desbravador de caminhos**: Essa etapa vai de 150 a 299 pontos. 
 > 3. **Explorador de possibilidades**: Essa etapa vai de 300 a 449 pontos.
@@ -23,4 +23,4 @@
 
 ***
 ### Quais os benefícios 
-> A gameficação fornece aos juniores uma forma estruturada de aprendizado contínuo. A cada etapa, a cada desafio, o conhecimento do júnior se consolida. Os desafios fortalecem o conhecimento do júnior e o deixa mais robusto para o mercado. Além disso, também há premiação para o júnior que atinge primeiro o topo da montanha, que serve como reconhecimento pelo seu árduo esforço e crescimento. 
+> A gameficação fornece aos juniores uma forma estruturada de aprendizado contínuo. A cada etapa, a cada desafio, o conhecimento do júnior se consolida. Os desafios fortalecem o conhecimento do júnior e o deixa mais robusto para o mercado. Além disso, também há premiação para o júnior que atingir o topo da montanha primeiro, que serve como reconhecimento pelo seu árduo esforço e crescimento. 
