@@ -9,7 +9,7 @@
 ***
 ### Como funciona a jornada 
 > **A Montanha do Impacto**<br>
-> A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha, com um saquinho de semente em mãos. Para cegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo: 
+> A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha, com um saquinho de semente em mãos. Para chegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo: 
 > 1. **Semeador de oportunidades**: Essa etapa vai de 0 a 149 pontos.
 > 2. **Desbravador de caminhos**: Essa etapa vai de 150 a 299 pontos. 
 > 3. **Explorador de possibilidades**: Essa etapa vai de 300 a 449 pontos.
