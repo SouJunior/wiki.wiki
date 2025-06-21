@@ -11,20 +11,17 @@
 > **A Montanha do Impacto**<br>
 > A jornada de um júnior é composta por diversos mundos, cada um com uma proposta e desafios a serem cumpridos. Conheça um pouco mais de cada mundo dessa incrível jornada:
 
-**Primeiro Mundo: A Montanha do Impacto**
-A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha, com um saquinho de semente em mãos. Para chegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo:
+> **Primeiro Mundo: A Montanha do Impacto**<br>
+A jornada se inicia na Montanha do impacto onde todos os juniores se encontram na base da montanha, com um saquinho de semente em mãos. Para chegar ao topo da montanha, o júnior deverá avançar 7 níveis, sendo:<br><br>
+> **Semeador de oportunidades:** Essa etapa vai de 0 a 149 pontos.<br>
+**Desbravador de caminhos:** Essa etapa vai de 150 a 299 pontos.<br>
+**Explorador de possibilidades:** Essa etapa vai de 300 a 449 pontos.<br>
+**Mente inovadora:** Essa etapa vai de 450 a 599 pontos.<br>
+**Guardião da montanha:** Essa etapa vai de 600 a 749 pontos.<br>
+**Referência júnior:** Essa etapa vai de 750 a 999 pontos.<br>
+**Topo da montanha:** Essa etapa é acima de 1000 pontos. <br>
 
-**Semeador de oportunidades:** Essa etapa vai de 0 a 149 pontos.
-**Desbravador de caminhos:** Essa etapa vai de 150 a 299 pontos.
-**Explorador de possibilidades:** Essa etapa vai de 300 a 449 pontos.
-**Mente inovadora:** Essa etapa vai de 450 a 599 pontos.
-**Guardião da montanha:** Essa etapa vai de 600 a 749 pontos.
-**Referência júnior:** Essa etapa vai de 750 a 999 pontos.
-**Topo da montanha:** Essa etapa é acima de 1000 pontos.
-
-Para que o júnior passe de um nível para o outro ele terá que ultrapassar a pontuação máxima e **escolher um dos desafios propostos para execução**. Esse desafio é como se fosse o "chefão" de um videogame para passar para a próxima etapa. Haverão um total de 7 desafios a serem cumpridos, sendo o desafio final o mais difícil.
-
-> Para que o júnior passe de um nível para o outro ele terá que ultrapassar a pontuação máxima e fazer o desafio para passar de nível. Esse desafio é como se fosse o "chefão" de um videogame para passar para a próxima etapa. Haverão um total de 7 desafios a serem cumpridos, sendo o desafio final o mais difícil. 
+> Para que o júnior passe de um nível para o outro ele terá que ultrapassar a pontuação máxima e escolher um dos desafios propostos para execução. Esse desafio é como se fosse o "chefão" de um videogame para passar para a próxima etapa. Haverão um total de 7 desafios a serem cumpridos, sendo o desafio final o mais difícil. 
 
 
 ***
