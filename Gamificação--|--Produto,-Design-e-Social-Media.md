@@ -19,7 +19,7 @@ A jornada se inicia na Montanha do impacto onde todos os juniores se encontram n
 **Guardião da montanha:** Essa etapa vai de 600 a 749 pontos.<br>
 **Referência júnior:** Essa etapa vai de 750 a 999 pontos.<br>
 **Topo da montanha:** Essa etapa é acima de 1000 pontos. <br><br>
-> Para que o júnior passe de um nível para o outro ele terá que ultrapassar a pontuação máxima e escolher um dos desafios propostos para execução. Esse desafio é como se fosse o "chefão" de um videogame para passar para a próxima etapa. Haverão um total de 7 desafios a serem cumpridos, sendo o desafio final o mais difícil.<br>br>
+> Para que o júnior passe de um nível para o outro ele terá que ultrapassar a pontuação máxima e escolher um dos desafios propostos para execução. Esse desafio é como se fosse o "chefão" de um videogame para passar para a próxima etapa. Haverão um total de 7 desafios a serem cumpridos, sendo o desafio final o mais difícil.<br><br>
 >Para informações mais detalhadas sobre os desafios, acesse o Notion por [este link](https://www.notion.so/Gamifica-o-SouJunior-Soutop-Program-2157d197fc20805d969ae824bfb63ecc).
 
 
