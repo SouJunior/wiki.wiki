@@ -7,7 +7,7 @@
 ## 1. Instalar o Prettier
 
 ```bash
-yarn add --dev --exact prettier
+yarn add --dev prettier
 ```
 
 ### Criar o arquivo `.prettierrc`
@@ -19,7 +19,7 @@ yarn add --dev --exact prettier
   "printWidth": 80,
   "trailingComma": "all",
   "singleQuote": true,
-  "tabWidth": 4,
+  "tabWidth": 2,
   "semi": true,
   "plugins": ["prettier-plugin-tailwindcss"]
 }
@@ -28,90 +28,10 @@ yarn add --dev --exact prettier
 
 ---
 
-## 2. Instalar `eslint-config-prettier`
+## 2. Instalar e configurar ESLint
 
 ```bash
-yarn add -D eslint-config-prettier
-
-```
-
----
-
-## 3. Instalar Husky e Lint-Staged
-
-```bash
-yarn add --dev husky lint-staged
-npx husky init
-
-```
-
-### Criar `.lintstagedrc`
-
-```json
-{
-    "*.{js,jsx,ts,tsx}": ["prettier --write", "eslint --fix"],
-    "*.{json,scss,css,md}": ["prettier --write"]
-}
-
-```
-
-### Ajustar `.husky/pre-commit`
-
-```bash
-yarn lint-staged
-yarn test
-
-```
-
-### Conferir `.huskyrc`
-
-```json
-{
-  "hooks": {
-    "pre-commit": "yarn lint-staged"
-  }
-}
-
-```
-
----
-
-## 4. Configurar extensões do VS Code
-
-Criar pasta `.vscode` e os arquivos:
-
-**`extensions.json`**
-
-```json
-{
-  "recommendations": [
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode",
-    "bradlc.vscode-tailwindcss"
-  ]
-}
-
-```
-
-**`settings.json`**
-
-```json
-{
-    "editor.formatOnSave": true,
-    "editor.codeActionsOnSave": {
-        "source.fixAll.eslint": "explicit",
-        "source.sortImports": "explicit"
-    },
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-}
-```
-
----
-
-## 5. Instalar e configurar ESLint
-
-```bash
-yarn add --dev eslint @eslint/js typescript typescript-eslint eslint-plugin-import eslint-plugin-react-hooks eslint-plugin-react-refresh eslint-plugin-react
+yarn add -D @eslint/js eslint eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-react-refresh typescript-eslint eslint-plugin-import
 
 ```
 
@@ -196,6 +116,81 @@ export default tseslint.config(
 
 ---
 
+## 3. Configurar extensões do VS Code
+
+Criar pasta `.vscode` e os arquivos:
+
+**`extensions.json`**
+
+```json
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss"
+  ]
+}
+
+```
+
+**`settings.json`**
+
+```json
+{
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit",
+        "source.sortImports": "explicit"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
+```
+
+---
+
+## 4. Instalar o git-commit-msg-linter
+
+```bash
+yarn add git-commit-msg-linter -D
+
+```
+
+---
+
+## 5. Instalar Husky e Lint-Staged
+
+```bash
+yarn add --dev husky lint-staged
+npx husky init
+
+```
+
+### Criar `.lintstagedrc`
+
+```json
+{
+    "*.{js,jsx,ts,tsx}": ["prettier --write", "eslint --fix"],
+    "*.{json,scss,css,md}": ["prettier --write"]
+}
+
+```
+
+### Ajustar `.husky/pre-commit`
+
+```bash
+npx lint-staged
+
+```
+
+### Ajustar `.husky/commit-msg`
+
+```bash
+.git/hooks/commit-msg $1
+
+```
+
+---
+
 ## 6. Criar ou ajustar `tsconfig.json`
 
 ```json
@@ -234,21 +229,6 @@ export default tseslint.config(
     "exclude": ["node_modules", "build", "dist"]
 }
 
-```
-
----
-
-## 7. Instalar e configurar git-commit-msg-linter
-
-```bash
-yarn add git-commit-msg-linter -D
-
-```
-
-Adicionar na pasta .husky o arquivo  {commit-msg}:
-
-```jsx
-.git/hooks/commit-msg $1
 ```
 
 ---
