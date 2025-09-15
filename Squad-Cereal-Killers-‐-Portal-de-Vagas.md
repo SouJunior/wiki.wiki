@@ -6,42 +6,44 @@
 
 
 * Agilista/Scrum Master
-> Bruna dos S Cardoso Mota  - [Linkedin](www.linkedin.com/in/bruna-cardoso-48236b2b0 )
 
-> Mentor(a): Emerson Silva - [Linkedin](https://www.linkedin.com/in/emnsilva/ )
+> Bruna dos S Cardoso Mota  - [Linkedin](www.linkedin.com/in/bruna-cardoso-48236b2b0 )
+> Claudia Rodrigues -  [Linkedin](https://www.linkedin.com/in/claudiaprodrigues/)
+
+> Mentor(a): Juan Florian - [Linkedin] (https://www.linkedin.com/in/juandflorian/)
+> Camila Timm - [Linkedin] (https://www.linkedin.com/in/camilatimm/)
 
 * APM  
-> Aline Boechat - [Linkedin](https://www.linkedin.com/in/alineboechat/ )
 
-> Tatiana C Batista - [Linkedin](https://www.linkedin.com/in/tatianacbatista/ )
+> Giselle Pessanha - [Linkedin](https://www.linkedin.com/in/giselle-pessanha/)
 
 > Mentor(a): Maria Júlia Donda - [Linkedin](https://www.linkedin.com/in/maria-j%C3%BAlia-donda-82966416a/ )
 
-
-* Product Growth 
-> Gabriel Silva - [Linkedin](https://www.linkedin.com/in/gabriel-silvag/) - [Github](https://github.com/gabrielahau) 
-
-> Mentor(a): Samara Jalloul - [Linkedin](https://www.linkedin.com/in/samara-jalloul-321547187/)
-
-
 * UX
 
-> xxx - [Linkedin]() - [Github]()
+> Larissa Rodrigues - [Linkedin](https://www.linkedin.com/in/larissa-rodrigues-g/)
 
-> Mentor(a): Bruna Graziele Duarte - [Linkedin](https://www.linkedin.com/in/brunagmsduarte/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+> Adriellen Martins-  [Linkedin] 
+
+> Mentor(a): Camila Tavares - [Linkedin] (https://www.linkedin.com/in/tavares-camila/)
  
 
 * Frontend
  
 > Guilherme Monteiro - [Linkedin](https://www.linkedin.com/in/guilherme-monteiro-b38086194/)
 
+> Vanilo Ferreira- [Linkedin] (https://www.linkedin.com/in/vanilo-ferreira/)
 
-> Mentor(a): 
+> Mentor(a): Bruno Barreiras - [Linkedin] (https://www.linkedin.com/in/brunobarreiras/)
  
 
 * Backend
 
-> 
+> Leidejane da Rosa - [Linkedin] (https://www.linkedin.com/in/leidejane/)
+
+> Lucas Emanuel - [Linkedin] (https://www.linkedin.com/in/lucaserib/)
+
+> Lázaro Bodevan -  [Linkedin] (https://www.linkedin.com/in/lazaro-bodevan/)
  
 > Mentor(a): Mikael Melo - [Linkedin](https://www.linkedin.com/in/mikael-melo)
  
