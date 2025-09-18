@@ -30,7 +30,7 @@ A equipe de Back-End é responsável por:
 
 ***
 
-## 2. Nossa Equipe
+## Nossa Equipe
 
 A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
@@ -40,6 +40,22 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |-------------|-------------|-------------|
 |**Ricardo L. Machado**    |  @ricardolmachado| [LinkedIn](https://www.linkedin.com/in/ricardolmachado/)|
 |**Lucas Rigon**    |  @lucasrigon| [LinkedIn](https://www.linkedin.com/in/ricardolmachado/)|
+
+- **MENTORES**:
+
+| Nome | Discord | LinkedIn|
+|-------------|-------------|-------------|
+|**Patrick Otero** | @patrickotero | [LinkedIn](https://www.linkedin.com/in/patrickdarochaotero/)|
+|**Diego Braun** | @diegobraun| [LinkedIn](https://www.linkedin.com/in/diego-braun/)|
+|**Mikael Melo** | @dev_mikaelmelo| [LinkedIn](https://www.linkedin.com/in/mikael-melo/)|
+|**Marcos Wagner** | @monitormarcoswagner| [LinkedIn](https://www.linkedin.com/in/marcos-wagner9/)|
+|**Vanessa Toledo** | @vanessa4294| [LinkedIn]()|
+
+- **JUNIORES**:
+
+| Nome | Discord (atualizar) | LinkedIn (atualizar)|
+|-------------|-------------|-------------|
+|**Ricardo L. Machado**    |  @ricardolmachado| [LinkedIn](https://www.linkedin.com/in/ricardolmachado/)|
 
 ***
 
