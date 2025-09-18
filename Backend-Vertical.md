@@ -34,9 +34,47 @@ A equipe de Back-End é responsável por:
 
 A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção apresentaremos melhor as pessoas que tornam tudo isso possível:<br><br>
 
-- **HEAD**:
+- **HEAD/VICE**:
 
 | Nome | Discord | LinkedIn|
 |-------------|-------------|-------------|
 |**Ricardo L. Machado**    |  @ricardolmachado| [LinkedIn](https://www.linkedin.com/in/ricardolmachado/)|
+|**Lucas Rigon**    |  @lucasrigon| [LinkedIn](https://www.linkedin.com/in/ricardolmachado/)|
+
+***
+
+## Eventos de Formação e Acompanhamento
+
+### Workshop (Sessão Técnica)
+- **Descrição:** Encontro mensal para compartilhamento de conhecimento técnico sobre Back-End (arquitetura, APIs, bancos de dados, mensageria e boas práticas).  
+- **Periodicidade:** 1x por mês (de acordo com a agenda do mentor/Head).  
+- **Duração:** A partir de 1h.  
+
+### Mentoria
+- **Descrição:** Encontro voltado para preparar os juniores para entrevistas técnicas em Back-End, organização de LinkedIn e GitHub.  
+- **Periodicidade:** 1x por semana, para cada júnior participante.  
+- **Duração:** 30 minutos.  
+
+### Encontro Quinzenal
+- **Descrição:** Reunião entre o Head e os mentores para alinhar objetivos, discutir progresso técnico e desafios enfrentados pela equipe de Back-End.  
+- **Periodicidade:** 15 em 15 dias.  
+- **Duração:** 30 a 60 minutos.  
+
+### PDI (Plano de Desenvolvimento Individual)
+- **Descrição:** Reunião 1:1 entre o mentor e o júnior para acompanhar o desenvolvimento, revisar aprendizados técnicos e definir metas de evolução.  
+- **Ferramenta:** Planilha de planejamento de desenvolvimento.  
+- **Periodicidade:** 1x por mês.  
+- **Duração:** 1 hora.  
+
+***
+
+## Como Contribuir
+
+Se você deseja contribuir para a equipe de Back-End, considere as seguintes formas de envolvimento:
+
+- Dedicação semanal de 4h ~ 5h.  
+- Participação em reuniões de mentoria e workshops.  
+- Sugestão de melhorias em arquitetura, performance ou segurança.  
+- Colaboração em projetos de desenvolvimento de novos microsserviços, APIs ou integrações.  
+- Documentação de processos, padrões de código e boas práticas de desenvolvimento Back-End.  
 
