@@ -12,43 +12,43 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Clara]
 
-> Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
+> Mentor
 
 * APM
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
+> Mentor
 
 * UX
 
 > [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
 > [Rilary Leppos](https://github.com/rilaryleppos) - [LinkedIn ](https://www.linkedin.com/in/rilaryleppos/)
- 
+
+> Mentor
+
 * Frontend
 
-> [Ricardo Ribeiro](https://github.com/RicardoRibeiroJunior) - [LinkedIn ](https://linkedin.com/in/ricardoribeiroj7)
+> [Diego Fagundes](https://github.com/dev-fagundes01) - [LinkedIn ](https://www.linkedin.com/in/diego-fagundes-da-silva/)
 
-> [ Diego]
+> [Bianca Andrade](https://github.com/biandradee) - - [LinkedIn ](https://www.linkedin.com/in/bianca-andrade-81436627b/)
 
-> Mentor - Cassio Takarada
+> Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
 
 * Backend
-
-> [Kaique Santiago](https://github.com/kSantiagoP) - [LinkedIn ](https://www.linkedin.com/in/kaiquesantiagop/)
-
-> [Igor]
+> Mentor - 
 
 * QA
 
-> Mentor - [Isaac Meneguini](https://github.com//IsaacMeneguini) - [Linkedln](https://www.linkedin.com/in/isaac-meneguini-a96200295 )
+> Mentor
 
 
 
 **Board**:  https://github.com/orgs/SouJunior/projects/9/views/1
 
-**Reuniões** : Segundas e Quintas-feiras 20:00 h
+**Reuniões** : Segundas e Quintas-feiras às 20:00 Horas
 
 
 
