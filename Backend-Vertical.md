@@ -49,7 +49,7 @@ A Vertical de Produtos é formada pelo Head, Mentores e Juniores. Nessa seção 
 |**Diego Braun** | @diegobraun| [LinkedIn](https://www.linkedin.com/in/diego-braun/)|
 |**Mikael Melo** | @dev_mikaelmelo| [LinkedIn](https://www.linkedin.com/in/mikael-melo/)|
 |**Marcos Wagner** | @monitormarcoswagner| [LinkedIn](https://www.linkedin.com/in/marcos-wagner9/)|
-|**Vanessa Toledo** | @vanessa4294| [LinkedIn]()|
+|**Vanessa Toledo** | @vanessa4294| [LinkedIn](https://www.linkedin.com/in/vanessa-dev/)|
 
 - **JUNIORES**:
 
