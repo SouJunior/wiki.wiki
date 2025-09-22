@@ -10,8 +10,6 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 * Agilistas
 
-> [Marilene Arquimimo](https://github.com//MariArquimimo) - [Linkedln](https://www.linkedin.com/in/marilene-arquimimo-santos-9083a357/)
-
 > [Clara]
 
 > Mentor - [Rodrigo Maciel](https://github.com/orgs/SouJunior/teams/projeto-site) - [LinkedIn ](https://www.linkedin.com/in/01rodrigomaciel)
@@ -20,14 +18,12 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
-> Grazi
-
 
 * UX
 
-> [Fernanda Sampaio]
+> [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
-> [Hilary]
+> [Rilary Leppos](https://github.com/rilaryleppos) - [LinkedIn ](https://www.linkedin.com/in/rilaryleppos/)
  
 * Frontend
 
