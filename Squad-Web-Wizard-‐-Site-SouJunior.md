@@ -8,7 +8,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 *TEAM*
 
 
-* Agilista
+* Agilista (Agilidade)
 
 > [Clara Mayrink](https://github.com/claramayrink) - [LinkedIn ](https://www.linkedin.com/in/claramayrink/)
 
@@ -16,7 +16,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [LinkedIn ]
 
-* APM
+* APM (Produto)
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
@@ -24,7 +24,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Heitor Andrade](https://github.com/andheitor) - [LinkedIn ]
 
-* UX/UI
+* UX/UI (Designer)
 
 > [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
@@ -32,7 +32,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Thiago Almeida](https://github.com/thiagosid) - [LinkedIn ](https://www.linkedin.com/in/thiagoalmeidadesigner/)
 
-* Frontend
+* Desenvolvimento Frontend
 
 > [Bianca Andrade](https://github.com/biandradee) - - [LinkedIn ](https://www.linkedin.com/in/bianca-andrade-81436627b/)
 
@@ -40,7 +40,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
-* Backend
+* Desenvolvimento Backend
 
 > 
 
@@ -48,7 +48,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [João Palagio](https://github.com/palagio) - [LinkedIn ](https://www.linkedin.com/in/joaopalagio/)
 
-* QA
+* QA (Qualidade)
 
 > 
 
