@@ -20,6 +20,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
+> 
+
 > Mentor - [Heitor Andrade]
 
 * UX
@@ -40,9 +42,18 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 
 * Backend
+
+> 
+
+> 
+
 > Mentor - [João Palagio](https://github.com/palagio) - [LinkedIn ](https://www.linkedin.com/in/joaopalagio/)
 
 * QA*
+
+> 
+
+> 
 
 > Mentor - [Vitão]
 
