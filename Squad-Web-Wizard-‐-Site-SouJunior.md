@@ -20,7 +20,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
-> Mentor
+> Mentor - [Heitor Andrade]
 
 * UX
 
@@ -28,22 +28,23 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [Rilary Leppos](https://github.com/rilaryleppos) - [LinkedIn ](https://www.linkedin.com/in/rilaryleppos/)
 
-> Mentor
+> Mentor - [Thiago Almeida](https://github.com/thiagosid) - [LinkedIn ](https://www.linkedin.com/in/thiagoalmeidadesigner/)
 
 * Frontend
 
 > [Bianca Andrade](https://github.com/biandradee) - - [LinkedIn ](https://www.linkedin.com/in/bianca-andrade-81436627b/)
+
 > [Diego Fagundes](https://github.com/dev-fagundes01) - [LinkedIn ](https://www.linkedin.com/in/diego-fagundes-da-silva/)
 
 > Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
 
 * Backend
-> Mentor - 
+> Mentor - [João Palagio](https://github.com/palagio) - [LinkedIn ](https://www.linkedin.com/in/joaopalagio/)
 
 * QA*
 
-> Mentor
+> Mentor - [Vitão]
 
 
 
