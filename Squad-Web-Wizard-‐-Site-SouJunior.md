@@ -54,7 +54,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > 
 
-> Mentor - [Victor Gomes (Vitão)] - [LinkedIn ](https://www.linkedin.com/in/victor-luiz-08/)
+> Mentor - [Victor Gomes - Vitão] - [LinkedIn ](https://www.linkedin.com/in/victor-luiz-08/)
 
 * Quadro Kanban (Board):
 > https://github.com/orgs/SouJunior/projects/9/views/1
