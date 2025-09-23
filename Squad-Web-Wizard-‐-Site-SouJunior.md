@@ -24,7 +24,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Heitor Andrade](https://github.com/andheitor) - [LinkedIn ]
 
-* UX
+* UX/UI
 
 > [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
