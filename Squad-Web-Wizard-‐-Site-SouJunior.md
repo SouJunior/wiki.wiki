@@ -8,7 +8,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 *TEAM*
 
 
-* Agilistas*
+* Agilistas
 
 > [Clara Mayrink](https://github.com/claramayrink) - [LinkedIn ](https://www.linkedin.com/in/claramayrink/)
 
@@ -16,13 +16,13 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - 
 
-* APM*
+* APM
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
 > Mentor
 
-* UX*
+* UX
 
 > [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
@@ -30,7 +30,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor
 
-* Frontend*
+* Frontend
 
 > [Bianca Andrade](https://github.com/biandradee) - - [LinkedIn ](https://www.linkedin.com/in/bianca-andrade-81436627b/)
 > [Diego Fagundes](https://github.com/dev-fagundes01) - [LinkedIn ](https://www.linkedin.com/in/diego-fagundes-da-silva/)
@@ -38,7 +38,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 > Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
 
-* Backend*
+* Backend
 > Mentor - 
 
 * QA*
