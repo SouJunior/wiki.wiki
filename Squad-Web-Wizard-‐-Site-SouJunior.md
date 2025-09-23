@@ -1,14 +1,14 @@
 
-**Objetivo:** 
+*Objetivo:*
 O site SouJunior tem como objetivo ser a porta de entrada na iniciativa, mostrando quem somos, nossas áreas de atuação e a possibilidade
  de outras pessoas se candidatar para esta iniciativa Open Source.
 
 Visa democratizar as informações e atingir positivamente ações de voluntariado para o desenvolvimento pessoal e profissional, usando habilidades tecnológicas.
 
-**TEAM**
+*TEAM*
 
 
-** Agilistas**
+* Agilistas*
 
 > [Clara Mayrink](https://github.com/claramayrink) - [LinkedIn ](https://www.linkedin.com/in/claramayrink/)
 
@@ -16,13 +16,13 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - 
 
-** APM**
+* APM*
 
 > [Gabriela Carmo](https://github.com/Gcarmo11)  - [LinkedIn ](https://www.linkedin.com/in/gabrielaccarmo/)``
 
 > Mentor
 
-*** UX**
+* UX*
 
 > [Fernanda Sampaio](https://github.com/fealmeis) - [LinkedIn ](https://www.linkedin.com/in/fernandalmeis/)
 
@@ -30,7 +30,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor
 
-** Frontend**
+* Frontend*
 
 > [Bianca Andrade](https://github.com/biandradee) - - [LinkedIn ](https://www.linkedin.com/in/bianca-andrade-81436627b/)
 > [Diego Fagundes](https://github.com/dev-fagundes01) - [LinkedIn ](https://www.linkedin.com/in/diego-fagundes-da-silva/)
@@ -38,18 +38,18 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 > Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
 
-** Backend**
+* Backend*
 > Mentor - 
 
-** QA**
+* QA*
 
 > Mentor
 
 
 
-**Board**:  https://github.com/orgs/SouJunior/projects/9/views/1
+*Board*:  https://github.com/orgs/SouJunior/projects/9/views/1
 
-**Reuniões** : Segundas e Quintas-feiras às 20:00 Horas
+*Reuniões* : Segundas e Quintas-feiras às 20:00 Horas
 
 
 
