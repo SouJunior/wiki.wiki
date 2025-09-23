@@ -56,6 +56,8 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Vitão] - [LinkedIn ]
 
-*Board: https://github.com/orgs/SouJunior/projects/9/views/1
+* Quadro Kanban (Board):
+> https://github.com/orgs/SouJunior/projects/9/views/1
 
-*Reuniões: Segundas e Quintas-feiras às 20:00 Horas
+* Reuniões:
+> Segundas e Quintas-feiras às 20:00 Horas
