@@ -2,48 +2,55 @@
 
 
 > * **Agilista:**  
-**Mentor:** Juan Florian - Linkedin: | GitHub:
+**Mentor:** Juan Florian - Linkedin:https://www.linkedin.com/in/juandflorian/ | GitHub:
 
 >Isabella França  - https://www.linkedin.com/in/isabella-ferreira-fran%C3%A7a/ | GitHub: https://github.com/IsabellaF
 
->André Nascimento - https://www.linkedin.com/in/andrevmpnascimento/ | GitHub: https://github.com/Cruddiest
+>Bruno S Mendes - https://www.linkedin.com/in/brunosmendes8 | GitHub: https://github.com/brunosmendes8
 
 
 >* **APM:** 
 
 >**Mentor:** Daniel Yehoshua - https://www.linkedin.com/in/danielyehoshua/ | GitHub: https://github.com/DanielDefault1     
 
->Highlander Halfeld - Linkedin:
+>Wesley Meras - Linkedin:https://www.linkedin.com/in/wesleymeras/ | GitHub:
 
->Jonathan Spada  - https://www.linkedin.com/in/jonathan-spada/ | GitHub: https://github.com/jonspada
+>Ana Vicente  - https://www.linkedin.com/in/anacvicente/ | GitHub: https://github.com/anacvicente
 
 
 >* **Frontend:**  
 
->**Mentor:** Alex Branco - Linkedin: https://www.linkedin.com/in/alex-branco-08449b1b7/ | GitHub: https://github.com/alexbranco85     
+>**Mentor:** Guilherme Reis - Linkedin:  | GitHub:     
 
->Marcone Boff - Linkedin: https://www.linkedin.com/in/marcone-lentz-boff | GitHub: https://github.com/m4rcone
+>--------: - Linkedin:  | GitHub: 
 
->Ari: 
+>--------: - Linkedin:  | GitHub:  
 
 
 >* **Backend:** 
 
->**Mentor:** Thiago - Linkedin (não possui) Github (não possui)
+>**Mentor:** Patrick Otero - Linkedin:https://www.linkedin.com/in/patrickdarochaotero/ | Github:
 
->Jorge Netto - LinkedIn: https://LinkedIn.com/in/jorgenettodev | Github: https://github.com/jorgenettodev
+>Adriano Allef Pereira - LinkedIn: https://www.linkedin.com/in/adriano-allef-pereira/ | Github:
 
->Lucas Aguilar - LinkedIn: https://www.linkedin.com/in/lucasaguilardesenvolvedor/ | Github: https://github.com/LucasSAguilar
+>Alexander Pereira - LinkedIn: https://www.linkedin.com/in/alexnderp/ | Github:
 
-
->* **Portal de Mentorias:** 
-
->**Mentor:**  João Gabriel Ferreira - https://www.linkedin.com/in/jgsferreira/ | GitHub: https://github.com/ogabrieljoao
-  
 
 >* **QA:**   
 
->**Mentor:**  N/A                                                    
+>**Mentor:** Anselmo Nunes: Linkedin: - https://www.linkedin.com/in/anselmo-n-de-oliveira/ | GitHub:
+
+>Mylena - LinkedIn: https://www.linkedin.com/in/mylenacao/ | Github:
+
+>------ - LinkedIn: | Github:
+
+>* **UX:**
+
+>**Mentor:** Gustavo Wascheck: Linkedin: - https://www.linkedin.com/in/gustavowascheck/ | GitHub:
+
+>Liniker Totolo: - Linkedin: - https://www.linkedin.com/in/linikertotoloux/ | GitHub:
+
+>Julia Lima: - Linkedin: - https://www.linkedin.com/in/julia-ca-lima | GitHub: https://github.com/julia-c-lima                                                     
 
 
 >* **Board:** https://github.com/orgs/SouJunior/projects/11/views/1
