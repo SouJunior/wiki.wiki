@@ -8,7 +8,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 *TEAM*
 
 
-* Agilistas
+* Agilista
 
 > [Clara Mayrink](https://github.com/claramayrink) - [LinkedIn ](https://www.linkedin.com/in/claramayrink/)
 
