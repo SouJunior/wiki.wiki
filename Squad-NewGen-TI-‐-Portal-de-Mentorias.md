@@ -20,7 +20,7 @@
 
 >* **Frontend:**  
 
->**Mentor:** Guilherme Reis - Linkedin:  | GitHub:     
+>**Mentor:** Guilherme Reis - Linkedin: https://www.linkedin.com/in/guireiss/ | GitHub:     
 
 >--------: - Linkedin:  | GitHub: 
 
@@ -29,7 +29,7 @@
 
 >* **Backend:** 
 
->**Mentor:** Patrick Otero - Linkedin:https://www.linkedin.com/in/patrickdarochaotero/ | Github:
+>**Mentor:** Patrick Otero - Linkedin:https://www.linkedin.com/in/patrickdarochaotero/ | Github: https://github.com/PatrickOtero
 
 >Adriano Allef Pereira - LinkedIn: https://www.linkedin.com/in/adriano-allef-pereira/ | Github:
 
@@ -38,7 +38,7 @@
 
 >* **QA:**   
 
->**Mentor:** Anselmo Nunes: Linkedin: - https://www.linkedin.com/in/anselmo-n-de-oliveira/ | GitHub:
+>**Mentor:** Anselmo Nunes: Linkedin: - https://www.linkedin.com/in/anselmo-n-de-oliveira/ | GitHub: https://github.com/AnselmoQA
 
 >Mylena - LinkedIn: https://www.linkedin.com/in/mylenacao/ | Github:
 
