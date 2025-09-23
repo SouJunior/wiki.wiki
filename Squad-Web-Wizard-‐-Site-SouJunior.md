@@ -55,7 +55,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > 
 
-> Mentor - [Vitão]
+> Mentor - [Vitão] - [LinkedIn ]
 
 
 
