@@ -14,7 +14,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > [André Momesso](https://github.com/andremomesso) - [LinkedIn ](https://www.linkedin.com/in/andremomesso/)
 
-> Mentor - 
+> Mentor - [LinkedIn ]
 
 * APM
 
