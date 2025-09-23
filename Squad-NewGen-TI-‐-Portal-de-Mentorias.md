@@ -46,7 +46,7 @@
 
 >* **UX:**
 
->**Mentor:** Gustavo Wascheck: Linkedin: - https://www.linkedin.com/in/gustavowascheck/ | GitHub:
+>**Mentor:** Gustavo Wascheck: Linkedin: - https://www.linkedin.com/in/gustavowascheck/ | GitHub:https://github.com/gustavowascheck
 
 >Liniker Totolo: - Linkedin: - https://www.linkedin.com/in/linikertotoloux/ | GitHub:
 
