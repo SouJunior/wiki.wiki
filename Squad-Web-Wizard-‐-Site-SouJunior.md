@@ -22,7 +22,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > 
 
-> Mentor - [Heitor Andrade]
+> Mentor - [Heitor Andrade](https://github.com/andheitor) - [LinkedIn ]
 
 * UX
 
