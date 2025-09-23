@@ -40,7 +40,6 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Cassio Takarada](https://github.com/cassiotakarada) - [LinkedIn ](https://www.linkedin.com/in/cassio-takarada/)
 
-
 * Backend
 
 > 
@@ -49,7 +48,7 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [João Palagio](https://github.com/palagio) - [LinkedIn ](https://www.linkedin.com/in/joaopalagio/)
 
-* QA*
+* QA
 
 > 
 
@@ -57,13 +56,6 @@ Visa democratizar as informações e atingir positivamente ações de voluntaria
 
 > Mentor - [Vitão] - [LinkedIn ]
 
+*Board: https://github.com/orgs/SouJunior/projects/9/views/1
 
-
-*Board*:  https://github.com/orgs/SouJunior/projects/9/views/1
-
-*Reuniões* : Segundas e Quintas-feiras às 20:00 Horas
-
-
-
-
- 
+*Reuniões: Segundas e Quintas-feiras às 20:00 Horas
