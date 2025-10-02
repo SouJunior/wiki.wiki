@@ -1,3 +1,7 @@
+
+<img width="1414" height="340" alt="image" src="https://github.com/user-attachments/assets/11acafd0-992d-4543-97f8-66d3784d2406" /> Sobre a Sou Junior
+
+
 ## Index
 * [HEADS](https://github.com/SouJunior/wiki/wiki/HEADS)
 * [Squad](https://github.com/SouJunior/wiki/wiki/Squad)
@@ -40,6 +44,9 @@ SouJunior é:
 - Mentores com objetivo de ajudar as novas mentes criativas a encontrar seu caminho no mar de informação atual.
 
 Somos um HUB de criação, desenvolvimento e implantação de projetos, com diversas areas envolvidas,com muita vontade de somar na realidade brasileira para que todos tenham oportunidade de aprender na pratica.
+
+
+
 
 ## Para quem é o projeto SouJunior?
 - Para pessoas com experiencia na area de tecnologia, que querem fazer trabalho voluntario.
