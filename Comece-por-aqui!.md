@@ -9,13 +9,13 @@ Eu, Wouerner cresci nessa cultura acreditando que o correto era ajudar as pessoa
 
 Mas o mundo é muito dinâmico, e na area de tecnologia tudo é ainda mais acelerado, por isso uma coisa me incomodou nos anos recentes, que mudança da cultura do "cola nesse grupo e-mail, lá todos vão te ajudar." para uma concentração de influencer TECH que tem a única finalidade de parecer que vai te ajudar e no fim venderão um curso para você. Vender cursos não seria o problema se o preço não fosse um absurdo completo.  
 
-Outro ponto interessante é quantidade de pessoas sem treino, skin in the game e paixão na area que de repente viram grandes referencias na area de tecnologia, e a única coisa que tem a oferecer é um bom video editado no YouTube.  
+Outro ponto interessante é quantidade de pessoas sem treino, skin in the game e paixão na area que de repente viram grandes referencias na área de tecnologia, e a única coisa que tem a oferecer é um bom video editado no YouTube.  
 
 O código aberto também conhecido como opensource é praticamente inexistente em alguns círculos, a colaboração foi esquecida.  
 
 Então como não tenho perfil para ficar reclamando em rede socias,vamos iniciar um resgate de alguns valores que parecem a vezes estarem escondidos do grande publico, principalmente dos iniciantes na area de tecnologia.  
 
-**⚡ ## Problema identificado**
+## ⚡Problema identificado
 
 Profissionais juniores enfrentam barreiras de entrada no mercado de tecnologia, principalmente por falta de experiência prática.
 
@@ -23,7 +23,7 @@ O mercado busca talentos, mas existe um desencontro entre empresas e iniciantes,
 
 Falta de espaços seguros e colaborativos para aprendizado prático, networking e desenvolvimento de carreira.
 
-**## ✅ Então o que é o SouJunior?**
+## ✅ Então o que é o SouJunior?
 
 Somos uma iniciativa **EdTech **que tem como objetivo derrubar as barreiras de entrada para profissionais juniores no mundo da tecnologia. Criando oportunidades que **facilitem o encontro entre empresas** em busca de talentos em início de carreira e **profissionais juniores** em busca de oportunidades de desenvolvimento e crescimento.
 
@@ -49,7 +49,7 @@ Buscamos **inspirar, educar e capacitar** nossos participantes, transformando su
 - Não somos uma escola/bootcamp/empresa de ensino de areas TECH.
 - Não somos uma empresa de RH.
 
-🌍 ** Qual a nossa visão?
+## 🌍 Qual a nossa visão?
 Ser um movimento de **transformação na tecnologia**, criando pontes para que profissionais juniores conquistem espaço no mercado, desenvolvam suas carreiras e impulsionem a nova geração tech no Brasil.
 
 
