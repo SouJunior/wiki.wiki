@@ -34,11 +34,11 @@ Somos um **projeto colaborativo e open source** desenvolvido por profissionais j
 Buscamos **inspirar, educar e capacitar** nossos participantes, transformando suas carreiras e impulsionando o desenvolvimento da nova geração tech. 
 
 
-## Para quem é o projeto SouJunior?
+## 👤 Para quem é o projeto SouJunior?
 * Para pessoas com experiência na área de tecnologia, que querem fazer trabalho voluntario como mentor(a)
 * Para pessoas que estão na busca pela primeira vaga no mercado de trabalho ou está fazendo migração para a carreira de tecnologia como junior
 
-## Porque entrar no SouJunior?
+## 🤔 Porque entrar no SouJunior?
 - Você irá trabalha em projetos reais, adquirindo prática
 - Exercitará seu pensamento critico, criativo e outras habilidades que são essenciais
 - Fará networking com diferentes profissionais e iniciativas
