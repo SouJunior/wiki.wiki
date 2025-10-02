@@ -1,6 +1,5 @@
 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1339d61a-d638-449e-bf74-76c9df8e79f2" /> 
-## Sobre a Sou Junior
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1339d61a-d638-449e-bf74-76c9df8e79f2" /> ## Index
 
 
 ## Index
