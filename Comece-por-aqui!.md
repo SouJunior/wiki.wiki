@@ -1,14 +1,5 @@
 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1339d61a-d638-449e-bf74-76c9df8e79f2" /> ## Index
-
-
-## Index
-* [HEADS](https://github.com/SouJunior/wiki/wiki/HEADS)
-* [Squad](https://github.com/SouJunior/wiki/wiki/Squad)
-* [Vertical](https://github.com/SouJunior/wiki/wiki/Vertical)
-* [Produtos](https://github.com/SouJunior/wiki/wiki/Produtos)
-
-
+Vem entender como a Sou Junior surgiu...
 
 ## A Cultura no mercado de TI
 
