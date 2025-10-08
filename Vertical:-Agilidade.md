@@ -2,6 +2,7 @@
 Ainda bem que você veio, tenho vários itens para te apresentar!
 
 Seja bem-vindo (a) ao capítulo de Agilidade da SouJunior😊
+
 💙Como Agilista Junior aqui você terá acesso a uma experiência totalmente prática, é mão na massa mesmo: conduzir eventos Scrum, controlar o quadro Kanban, zelar pelo andamento do projeto no Board, fazer reports para Head e muito mais.
 
 \o. Como Mentor de Agile você terá um ou dois mentorados para ajudar a conduzir os eventos, indicar melhores práticas baseadas na sua experiência, eventos com Head para alinhamento das diretrizes. Aqui seu principal objetivo é ajudar o Junior a se desenvolver como profissional de agilidade e conseguir o SIM.
