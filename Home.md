@@ -25,7 +25,7 @@ Falta de espaços seguros e colaborativos para aprendizado prático, networking 
 
 ## ✅ Então o que é o SouJunior?
 
-Somos uma iniciativa **EdTech **que tem como objetivo derrubar as barreiras de entrada para profissionais juniores no mundo da tecnologia. Criando oportunidades que **facilitem o encontro entre empresas** em busca de talentos em início de carreira e **profissionais juniores** em busca de oportunidades de desenvolvimento e crescimento.
+Somos uma iniciativa **EdTech**que tem como objetivo derrubar as barreiras de entrada para profissionais juniores no mundo da tecnologia. Criando oportunidades que **facilitem o encontro entre empresas** em busca de talentos em início de carreira e **profissionais juniores** em busca de oportunidades de desenvolvimento e crescimento.
 
 Nossa **missão** é fornecer um ambiente acolhedor e propício para que esses profissionais possam** interagir, colaborar e adquirir experiência**, visando a evolução de suas habilidades técnicas e de relacionamento. 
 
@@ -46,7 +46,7 @@ Buscamos **inspirar, educar e capacitar** nossos participantes, transformando su
 
 ## ❌ O que o SouJunior não é?
 - Não somos uma empresa, todo trabalho no projeto e voluntario.
-- Não somos uma escola/bootcamp/empresa de ensino de areas TECH.
+- Não somos uma escola/bootcamp/empresa de ensino de áreas TECH.
 - Não somos uma empresa de RH.
 
 ## 🌍 Qual a nossa visão?
@@ -60,8 +60,8 @@ Para entrar no projeto **como Junior**, requisitos:
   * Estagio remunerado ou obrigatório.
   * Emprego CLT ou PJ
   * Freelancer
-* **Pode** ter experiência em outras areas(transição de carreira).
-* **Pode** ter experiência em outras areas tech, exemplo: hoje é desenvolvedor e quer migrar para scrum master.
+* **Pode** ter experiência em outras áreas(transição de carreira).
+* **Pode** ter experiência em outras áreas tech, exemplo: hoje é desenvolvedor e quer migrar para scrum master.
 * **Precisa** ter experiência na tecnologia, exemplo React, precisa ter pelo menos um curso.
 
 Para entrar no projeto **como Mentor**:
