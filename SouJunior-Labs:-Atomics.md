@@ -1,7 +1,6 @@
-Visão Geral
-Nome da Squad: Atomics
+*🎯 Contexto* 
 
-Objetivo: A SouJunior enfrentava um desafio: atender todas as pessoas interessadas em aprender com a SJ. A solução encontrada por Brandão (CEO da Sou Junior) foi criar uma iniciativa voluntária que funcionasse de forma independente da Sou Junior e que fosse colaborativa. Assim nasceu o Labs.
+A SouJunior enfrentava um desafio: atender todas as pessoas interessadas em aprender com a SJ. A solução encontrada por Brandão (CEO da Sou Junior) foi criar uma iniciativa voluntária que funcionasse de forma independente da Sou Junior e que fosse colaborativa. Assim nasceu o Labs.
 
 Com a missão de fomentar o desenvolvimento de novos produtos e fortalecer o background profissional de seus membros, o core business do Labs é oferecer um ambiente dinâmico e colaborativo para a concepção de produtos inovadores.
 
@@ -14,41 +13,29 @@ Já o backoffice é projetado para ser uma plataforma centralizada e organizada,
 A squad Atomics existe para dar suporte à missão do Labs, entregando soluções tecnológicas que potencializam a capacidade da SouJunior de impactar mais pessoas. Nosso trabalho fortalece a operação do Labs e visa gerar valor para a SouJunior, promovendo inovação, desenvolvimento de talentos e expansão de parcerias.
 
 Produto/Entregáveis: Site SouJunior Labs e BackOffice
+**🖥️ Board**: https://github.com/orgs/SouJunior/projects/36
 
-Equipe
-Associate Product Manager
+**📲 Discord**: https://discord.com/channels/1039135265966526525/1091434634203639828
 
-Lívia Figueiredo - Discord: @liviafigueiredof | [LinkedIn](https://www.linkedin.com/in/livia-figueiredo/)
+**🗓️ Reuniões**
+* Sprint Planning *Quinzenal | Segundas às 19h30
 
-Alyson Rodrígues Maximo de Sousa - Discord: @alysonmaximo | [LinkedIn](https://www.linkedin.com/in/alysonrodrigues/)
+* Checkpoint com a Squad *Quinzenal | Segundas às 19h30
 
-Product Growth
+* Checkpoint Semanal com Mentor | Terças às 19h30
 
-Andrezza Resende Zenith - Discord: @andrezza1564 | [LinkedIn](https://www.linkedin.com/in/andrezza-resende-zenith/)
+* Retro e Review *Quinzenal | Quintas às 19h30
 
-Mentora
+**👥 Time** 
 
-Amanda Murta - Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta/)
+**Associate Product Manager**
+>Lívia Figueiredo - Discord: @liviafigueiredof | [LinkedIn](https://www.linkedin.com/in/livia-figueiredo/)
 
-Head
+>Alyson Rodrígues Maximo de Sousa - Discord: @alysonmaximo | [LinkedIn](https://www.linkedin.com/in/alysonrodrigues/)
 
-Vanêssa Santana - Discord: @vanessasantana | [LinkedIn](https://www.linkedin.com/in/vanessa-patricia/)
+**Product Growth**
 
-Ferramentas
-[GitHub](https://github.com/orgs/SouJunior/projects/36)
+>Andrezza Resende Zenith - Discord: @andrezza1564 | [LinkedIn](https://www.linkedin.com/in/andrezza-resende-zenith/)
 
-[Google Drive](https://drive.google.com/drive/folders/1uEsE27UAMXXPPCDfrxC3c1ZOTbvrli-9?usp=drive_link)
-
-[Discord](https://discord.com/channels/1039135265966526525/1091434634203639828)
-
-Reuniões
-Sprint Planning *Quinzenal | Segundas às 19h30
-
-Checkpoint com a Squad *Quinzenal | Segundas às 19h30
-
-Checkpoint Semanal com Mentor | Terças às 19h30
-
-Retro e Review *Quinzenal | Quintas às 19h30
-
-Principal contato da Squad
-Lívia Figueiredo - Discord: @liviafigueiredof | [LinkedIn](https://www.linkedin.com/in/livia-figueiredo/)
+**Mentora**
+>Amanda Murta - Discord: @_amurta | [LinkedIn](https://www.linkedin.com/in/amurta/)
