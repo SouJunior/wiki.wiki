@@ -7,34 +7,39 @@ Seja bem-vindo (a) ao capítulo de Agilidade da SouJunior😊
 
 \o. Como Mentor de Agile você terá um ou dois mentorados para ajudar a conduzir os eventos, indicar melhores práticas baseadas na sua experiência, eventos com Head para alinhamento das diretrizes. Aqui seu principal objetivo é ajudar o Junior a se desenvolver como profissional de agilidade e conseguir o SIM.
 
-Ferramentas de Trabalho
-Discord – Canal oficial de comunicação entre todos os membros Junior ou Mentor(a).
+**Ferramentas de Trabalho**
 
-Clokify – Ferramenta para apontamento de horas do trabalho voluntário. Pré-requisito para certificado a permanência e lançamentos de horas por 3 meses. O 💙Junior também é responsável pela conferência dos apontamentos de horas dos membros de sua Squad.
+* Discord – Canal oficial de comunicação entre todos os membros Junior ou Mentor(a).
 
-GitHub – Ferramenta na qual fica disponibilizado o Board (quadro Kanban) da Squad onde são criadas as User Stories e as Tasks para registro do trabalho em andamento no projeto. O 💙Junior é responsável por inspecionar a gestão do fluxo através do Board, da direita para esquerda, para zelar por sua atualização.
+* Clokify – Ferramenta para apontamento de horas do trabalho voluntário. Pré-requisito para certificado a permanência e lançamentos de horas por 3 meses. O 💙Junior também é responsável pela conferência dos apontamentos de horas dos membros de sua Squad.
 
-Premissas pós Onboarding
+* GitHub – Ferramenta na qual fica disponibilizado o Board (quadro Kanban) da Squad onde são criadas as User Stories e as Tasks para registro do trabalho em andamento no projeto. O 💙Junior é responsável por inspecionar a gestão do fluxo através do Board, da direita para esquerda, para zelar por sua atualização.
+
+*Premissas pós Onboarding*
 Após ser liberado do Onboarding o profissional é alocado no canal Sala de Espera do Discord no qual Head é mencionado, momento de primeiro contato dentro da nossa ferramenta.
 
-Acessos
+**Acessos**
 
-Configuração de perfil no Discord
-Acesso ao Clokify
-Acesso ao GitHub
-Ingressar nos grupos da Squad e agilidade-vip
-Ser apresentado(a) ao par e mentor (a)
-Quem providencia? Head.
+* Configuração de perfil no Discord
+* Acesso ao Clokify
+* Acesso ao GitHub
+* Ingressar nos grupos da Squad e agilidade-vip
+* Ser apresentado(a) ao par e mentor (a)
+* Quem providencia? Head.
 
-Atividades iniciais
-Bate papo com mentor (a)
+**Atividades iniciais**
 
-Acompanhamento dos eventos junto com o par
+* Bate papo com mentor (a)
 
-Metodologias
-Scrum
-Kanban
-Vamos começar com pé direito
+* Acompanhamento dos eventos junto com o par
+
+**Metodologias**
+* Scrum
+* Kanban
+
+
+**Vamos começar com pé direito**
+
 Estamos cientes de que hoje não temos uma ferramenta de gestão de projetos tradicional de mercado, por isso quero convidá-los a seguir uma premissa do Kanban: comece com o que você tem. Este é o seu primeiro desafio.
 
 Uma das coisas mais importantes do trabalho do Agilista 💙Junior é aplicar os pilares do Scrum transparência, inspeção e adaptação com respeito e seriedade, ao longo do caminho junto ao time.
