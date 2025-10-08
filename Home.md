@@ -1,5 +1,5 @@
 
-Vem entender como o Sou Junior surgiu...
+Vem entender como o SouJunior surgiu...
 
 ## A Cultura no mercado de TI
 
